@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updatedAt": "2026-11-29T03:01:22.244Z",
+    "updatedAt": "2026-11-29T07:42:26.925Z",
     "source": "gemini-briefing-cache"
   },
   "items": [
@@ -2198,7 +2198,36 @@
         "generatedBy": "local-rules",
         "model": null
       },
-      "updatedAt": "2026-11-29T03:00:41.755Z"
+      "updatedAt": "2026-11-29T07:41:56.827Z"
+    },
+    {
+      "key": "a8dff65b5b74e50ccf5c6dbe",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-인터엑스",
+        "ipoId": "인터엑스",
+        "companyName": "인터엑스",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "IPO 일정 확인 대상 기업",
+        "body": "인터엑스는 IPO 일정 확인 대상 기업입니다. 12.09 일정 기준으로 청약 시작 전 일정이라 원문 일정, 환불일 확인, 변경 여부를 함께 확인합니다.",
+        "points": [
+          "청약 시작·마감일 확인",
+          "환불일 확인",
+          "정정 공시 여부 확인"
+        ],
+        "sourceLabels": [
+          "DART 일정",
+          "환불일 확인",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-11-29T07:42:01.107Z"
     }
   ]
 }

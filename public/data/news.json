@@ -1,11 +1,77 @@
 {
   "metadata": {
     "source": "search-api",
-    "updatedAt": "2026-11-28T03:51:22.458Z",
+    "updatedAt": "2026-11-29T02:58:59.498Z",
     "notice": "최신 IPO 관련 뉴스입니다.",
     "queryCount": 12
   },
   "items": [
+    {
+      "id": "c7e465fce6ceb2d9",
+      "keyword": "KTE",
+      "companyName": "KTE",
+      "title": "이달만 6곳 공모 철회·3년10개월 만에 청약 미달…IPO 한파",
+      "description": "최근 증시 변동성이 커지면서 IPO(기업공개)를 추진하던 기업들이 잇따라 공모 일정을 접거나 미루고... 1~2일 공모청약을 진행한다. 상장 예정일은 오는 12월 11일이다. 대표주관사는 신영증권이다. 엔키화이트햇은...",
+      "link": "https://n.news.naver.com/mnews/article/008/0005447825?sid=101",
+      "originallink": "https://www.mt.co.kr/stock/2026/11/29/2026112716393768640",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-11-29T01:30:00.000Z"
+    },
+    {
+      "id": "532231497eeba3b0",
+      "keyword": "에이엔에이치스트럭쳐",
+      "companyName": "에이엔에이치스트럭쳐",
+      "title": "두 달새 IPO 10곳 줄철회… 연말 공모시장 찬바람",
+      "description": "26일에는 에이엔에이치스트럭쳐(ANH스트럭쳐)가 남은 공모 일정을 취소했다. 항공·방산 전문기업인 ANH스트럭쳐는 지난 19~25일 기관 수요예측을 진행했다. 당초 27일과 30일 일반청약을 거쳐 연내 코스닥에 상장할...",
+      "link": "https://www.m-i.kr/news/articleView.html?idxno=2024568",
+      "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2024568",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-11-29T01:00:00.000Z"
+    },
+    {
+      "id": "be3d750604c987fa",
+      "keyword": "KTE",
+      "companyName": "KTE",
+      "title": "유캐스트 상장·엔키화이트햇 일반청약[증시캘린더]",
+      "description": "다음 주(11월 30~12월 4일) 기업공개(IPO) 시장에서는 유캐스트·신영스팩12호가 코스닥 상장에 나선다. 인터엑스·다비오·KTE·데스틴파워·제논·태석광학·엠디에스코리아가 수요예측을, 엔키화이트햇...",
+      "link": "https://n.news.naver.com/mnews/article/018/0006416947?sid=101",
+      "originallink": "https://www.edaily.co.kr/News/Read?newsId=01230006645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-11-29T00:02:00.000Z"
+    },
+    {
+      "id": "6f7a6d55b7325f47",
+      "keyword": "KTE",
+      "companyName": "KTE",
+      "title": "[공모주달력]IPO 한파에도 연말 상장 도전 줄줄이...10곳 수요예측",
+      "description": "공모주 시장의 투자심리가 얼어붙었지만 연말 기업공개(IPO) 일정은 빼곡해요. 11월에만 6개 기업이... 상장 첫날에는 1200~8000원 범위에서 거래될 수 있어요.잇따른 공모 철회…일반청약 2곳뿐 이번 주 일반청약을...",
+      "link": "https://n.news.naver.com/mnews/article/648/0000053070?sid=101",
+      "originallink": "https://news.bizwatch.co.kr/article/market/2026/11/27/0018",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-11-28T23:00:00.000Z"
+    },
+    {
+      "id": "4528102f49a56034",
+      "keyword": "KTE",
+      "companyName": "KTE",
+      "title": "[이번주 IPO]12월 첫째 주 수요예측·청약 일정",
+      "description": "코스닥 상장을 목표로 하고 있다. 주관사는 한국투자증권, BNK투자증권이다. ◆데스틴파워= 2012년... 11~14일 공모 청약을 받는다. 주관사는 한국투자증권이다. ◆KTE=케이티이는 1979년 설립 이후 선박과 함정에...",
+      "link": "https://n.news.naver.com/mnews/article/277/0005849131?sid=101",
+      "originallink": "https://view.asiae.co.kr/article/2026112811094112297",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-11-28T23:00:00.000Z"
+    },
+    {
+      "id": "c451b9a4969756ca",
+      "keyword": "제논",
+      "companyName": "제논",
+      "title": "잇따른 상장 철회 속 수요예측⋯데스틴파워·MDS코리아 등 9社 [IPO 돋보...",
+      "description": "이번 주(11월30일~12월4일) 기업공개(IPO) 시장에서는 LTE·통신장비 제조 기업인 유캐스트가 코스닥에 입성한다. 최근 일반 청약 전 상장을 철회하는 기업이 속속 등장하는 가운데 데스틴파워·엠디에스코리아·제논...",
+      "link": "https://n.news.naver.com/mnews/article/031/0001079302?sid=101",
+      "originallink": "http://www.inews24.com/view/2031369",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-11-28T21:01:00.000Z"
+    },
     {
       "id": "3bc6bb654a066cec",
       "keyword": "KTE",
@@ -19,10 +85,10 @@
     },
     {
       "id": "55553d081f9a6d4e",
-      "keyword": "KTE",
-      "companyName": "KTE",
+      "keyword": "마더스제약",
+      "companyName": "마더스제약",
       "title": "공모주 냉기 속 이어지는 연말 IPO…다음 주 8곳 기관 평가",
-      "description": "공모주 시장에서 청약 미달과 상장 철회가 잇따르는 가운데 다음 주에도 기업들의 공모 절차가... 국내 기업공개(IPO) 시장에서 일반청약 미달 사례가 나온 것은 약 3년 10개월 만이다. 화이트해커 솔루션 자동화...",
+      "description": "이노보테라퓨틱스는 12월 2일, 마더스제약은 3일 수요예측을 마감한다. 희망 공모가는 각각 2만~2만4000원, 1만1000~1만4500원이다. 공모주 투자심리가 가라앉으면서 예정된 일정을 변경하거나 상장 추진을 중단하는...",
       "link": "https://n.news.naver.com/mnews/article/014/0005611000?sid=101",
       "originallink": "https://www.fnnews.com/news/202611281001389053",
       "provider": "뉴스 검색",
@@ -30,135 +96,14 @@
     },
     {
       "id": "8ccd79f2486d57c8",
-      "keyword": "KTE",
-      "companyName": "KTE",
+      "keyword": "우리투자제1호기업인수목적",
+      "companyName": "우리투자제1호기업인수목적",
       "title": "유캐스트·신영스팩12호 코스닥 입성…엔키화이트햇 일반청약 [주간 IPO...",
-      "description": "이투데이=김효숙 기자 | 다음 주(11월 30일~12월 4일) 코스닥 시장에서는 유캐스트와 신영스팩12호가 새로 상장한다. 엔키화이트햇과 우리투자제1호스팩은 일반투자자를 대상으로 공모청약에 나선다. 28일...",
+      "description": "다음 달 3일에는 기업인수목적회사(SPAC)인 신영스팩12호가 상장한다. 공모가는 2000원으로 총 공모금액은... 전문기업이다. 희망 공모가는 1만3000~1만6500원으로 상장 주관사는 신영증권이다. 우리투자제1호스팩은 2...",
       "link": "https://www.etoday.co.kr/news/view/2654146",
       "originallink": "https://www.etoday.co.kr/news/view/2654146",
       "provider": "뉴스 검색",
       "publishedAt": "2026-11-28T00:02:00.000Z"
-    },
-    {
-      "id": "8652ee7dfb09668b",
-      "keyword": "KTE",
-      "companyName": "KTE",
-      "title": "[IPO챗] 연말 IPO 한파 속 내주 8개사 수요예측 예정",
-      "description": "코스닥시장에 상장한다. 공모가는 희망 범위(1만9천∼2만3천원) 최하단인 1만9천원이다. 앞서 유캐스트는 지난 18∼19일 진행한 일반청약에서 미달을 기록했다. 국내 IPO 시장에서 일반청약 미달이 발생한 것은...",
-      "link": "https://n.news.naver.com/mnews/article/001/0016468636?sid=101",
-      "originallink": "https://www.yna.co.kr/view/AKR20261127122000008?input=1195m",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-11-28T00:00:00.000Z"
-    },
-    {
-      "id": "d43b67aadc803e28",
-      "keyword": "마더스제약",
-      "companyName": "마더스제약",
-      "title": "약가개편에 현금 챙기는 제약사…바이오는 투자 한파에 신음",
-      "description": "이번 주 제약바이오업계에서는 현금 확보와 자금조달 문제가 주요 화두로 떠올랐습니다. 제약사들이... 확보와 공모가 산정에 부담을 겪을 가능성이 제기된다. 관련기사 IPO 시장 덮친 한파... 상장 앞둔 마더스제약...",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81179",
-      "originallink": "https://www.hitnews.co.kr/news/articleView.html?idxno=81179",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-11-27T21:12:00.000Z"
-    },
-    {
-      "id": "0cb0166dd4f0968b",
-      "keyword": "에이엔에이치스트럭쳐",
-      "companyName": "에이엔에이치스트럭쳐",
-      "title": "씨아이에스케미칼, 공모 일정 내년 1월로 연기…희망 공모가도 낮춰",
-      "description": "이달 들어 기관 수요예측 후 일반 공모청약을 취소한 기업만 △제이앤티지 △씨앤엠 △에스에프씨 △아델 △케이엠에프 △에이엔에이치스트럭쳐 총 6곳이 발생했다. 오는 30일 상장하는 유캐스트는 지난 18~19일...",
-      "link": "https://n.news.naver.com/mnews/article/008/0005447519?sid=101",
-      "originallink": "https://www.mt.co.kr/stock/2026/11/27/2026112716505277627",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-11-27T07:51:00.000Z"
-    },
-    {
-      "id": "b151093bb5960529",
-      "keyword": "에이엔에이치스트럭쳐",
-      "companyName": "에이엔에이치스트럭쳐",
-      "title": "IPO시장 '한파' 4000억원 공모 무산···증권사 IB 실적 '변수'",
-      "description": "현대경제신문 강나연 기자 | 국내 기업공개(IPO) 시장에서 증시 변동성 확대와 기관투자자 투자심리 위축... 전문기업 에이엔에이치스트럭쳐는 전날 철회신고서를 제출하고 코스닥 상장 절차를 중단했다. 희망 공모가...",
-      "link": "http://www.finomy.com/news/articleView.html?idxno=268190",
-      "originallink": "http://www.finomy.com/news/articleView.html?idxno=268190",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-11-27T07:00:00.000Z"
-    },
-    {
-      "id": "c3ef143220dd60a2",
-      "keyword": "엔키화이트햇",
-      "companyName": "엔키화이트햇",
-      "title": "엔키화이트햇, 공모가 밴드 상단 유력…될 곳은 된다",
-      "description": "오펜시브(Offensive, 공격형) 보안 기업 엔키화이트햇이 코스닥 상장을 향한 9부 능선을 넘었다. 공모가를... 예비 상장사들의 기업공개(IPO) 철회가 잇따르는 가운데서도 시장 흐름과 맞닿은 사업 모델을 갖춘 기업에는...",
-      "link": "https://www.the-stock.kr/news/articleView.html?idxno=33944",
-      "originallink": "https://www.the-stock.kr/news/articleView.html?idxno=33944",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-11-27T04:28:00.000Z"
-    },
-    {
-      "id": "df91051d7a0ddeb1",
-      "keyword": "KTE",
-      "companyName": "KTE",
-      "title": "[범한메카텍 IPO] FI 계약에 주관사 부진까지…연내 완주 '먹구름'",
-      "description": "만에 상장했다. 유캐스트는 일반 공모청약에서 3년 10개월 만에 미달됐다. NH투자증권은 4분기 래블업 IPO를... 다음 달 수요예측을 앞둔 KTE도 3분기 실적 둔화와 비교기업 주가 하락으로 몸값 부담이 커졌다. 두 증권사...",
-      "link": "https://www.the-stock.kr/news/articleView.html?idxno=33943",
-      "originallink": "https://www.the-stock.kr/news/articleView.html?idxno=33943",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-11-27T02:08:00.000Z"
-    },
-    {
-      "id": "57ca243d7bd07e7c",
-      "keyword": "엠디에스코리아",
-      "companyName": "엠디에스코리아",
-      "title": "[MDS코리아 IPO] 외형 성장 정체…공모주 한파 극복할까",
-      "description": "식품 제조기업 엠디에스(MDS)코리아의 기업공개(IPO)를 앞두고 긴장감이 감돌고 있다. 외형 성장이 수년째... 극복하고 공모에서 흥행했다. 엠디에스코리아의 경우 상장 이후 3개년 배당 성향 약 12%를 유지하겠다는...",
-      "link": "https://www.the-stock.kr/news/articleView.html?idxno=33917",
-      "originallink": "https://www.the-stock.kr/news/articleView.html?idxno=33917",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-11-25T03:50:00.000Z"
-    },
-    {
-      "id": "9562ec31b7f6b627",
-      "keyword": "다비오",
-      "companyName": "다비오",
-      "title": "'이익률 50%'도 못 막았다…케이엠에프, 공모 철회",
-      "description": "주가가 공모가 아래에서 거래되고 있다. 이처럼 상장 후 차익을 장담하기 어려워지면서 기관들이 수요예측에서 몸을 사리고 있다는 분석이다. 케이엠에프 IPO가 미뤄지면서 IBK투자증권의 투자금 회수(엑시트)도...",
-      "link": "https://www.the-stock.kr/news/articleView.html?idxno=33895",
-      "originallink": "https://www.the-stock.kr/news/articleView.html?idxno=33895",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-11-23T04:48:00.000Z"
-    },
-    {
-      "id": "0a9881b85b825cad",
-      "keyword": "데스틴파워",
-      "companyName": "데스틴파워",
-      "title": "[더벨][데스틴파워 IPO] 데이터센터 규제를 기회로…연료전지 인버터 수...",
-      "description": "기업공개(IPO)를 추진하고 있는 데스틴파워가 미국 데이터센터 규제 압력을 새로운 사업 기회로 타깃하고... 납입기일은 16일이다. 공모주식 수는 220만주, 희망공모가는 8000~1만1000원이며 상장주관사는 한국투자증권이다.",
-      "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611201346054240108788",
-      "originallink": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202611201346054240108788",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-11-20T06:02:00.000Z"
-    },
-    {
-      "id": "4e2002cb82ca5be8",
-      "keyword": "제논",
-      "companyName": "제논",
-      "title": "[Invest]앤트로픽은 잘나갔는데…'청약에 5조원 몰려도 상장일 약세' 국...",
-      "description": "유가증권시장 상장을 추진하던 에스에프씨도 수요예측을 마친 뒤 지난 17일 공모를 철회했다. 제논은 당초 이달 24~25일로 잡았던 일반청약을 다음 달로 미뤘다. [인베스트조선 유료서비스 2026년 11월20일 14:18 게재]",
-      "link": "https://www.investchosun.com/site/data/html_dir/2026/11/20/2026112080121.html",
-      "originallink": "https://www.investchosun.com/site/data/html_dir/2026/11/20/2026112080121.html",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-11-20T05:20:00.000Z"
-    },
-    {
-      "id": "c1044d827d3a7fe9",
-      "keyword": "태석광학",
-      "companyName": "태석광학",
-      "title": "[태석광학 IPO] 실적 피크아웃 우려에도…대주주는 167억 현금화",
-      "description": "20일 투자은행(IB) 업계에 따르면 태석광학은 이번 IPO에서 247만8000주를 공모한다. 공모 주식의 약 67... 지난 7월 프리IPO(상장 전 지분투자) 과정에서도 보유 주식 일부를 투자자들에게 넘겨 약 20억원을 확보했다....",
-      "link": "https://www.the-stock.kr/news/articleView.html?idxno=33883",
-      "originallink": "https://www.the-stock.kr/news/articleView.html?idxno=33883",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-11-20T02:24:00.000Z"
     },
     {
       "id": "cd7a33f398d51db0",
@@ -192,17 +137,6 @@
       "originallink": "https://www.seoulfn.com/news/articleView.html?idxno=642173",
       "provider": "뉴스 검색",
       "publishedAt": "2026-11-08T00:00:00.000Z"
-    },
-    {
-      "id": "ff72e90c1bf09d93",
-      "keyword": "인터엑스",
-      "companyName": "인터엑스",
-      "title": "[블루웨이브 쇼크] 증시 급락에…공모주 시장 덮친 한파 우려",
-      "description": "인터엑스, 씨아이에스케미칼, 데스틴파워, KTE 등이 줄줄이 대기하고 있다. 급락장이 공모주 시장을 얼어붙게... 인제니아테라퓨틱스는 공모에서는 고전했으나 상장 후에는 공모가를 상회하는 주가 수준을 유지하고 있다....",
-      "link": "https://dealsite.co.kr/articles/172273",
-      "originallink": "https://dealsite.co.kr/articles/172273",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-11-06T08:48:00.000Z"
     },
     {
       "id": "e4b08103ae4d3991",

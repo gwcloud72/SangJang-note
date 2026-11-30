@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updatedAt": "2026-11-30T03:21:06.676Z",
+    "updatedAt": "2026-11-30T08:41:54.660Z",
     "source": "gemini-briefing-cache"
   },
   "items": [
@@ -2172,64 +2172,6 @@
       "updatedAt": "2026-11-24T10:06:39.848Z"
     },
     {
-      "key": "423d05eb10222d2e6c2d73b2",
-      "model": "gemini-2.5-flash",
-      "briefing": {
-        "id": "briefing-다비오",
-        "ipoId": "다비오",
-        "companyName": "다비오",
-        "sector": "IPO 일정 확인 대상 기업",
-        "ipoStage": "청약 예정",
-        "underwriter": "주관사 확인",
-        "basisTimeLabel": "오늘 09:30 기준",
-        "oneLine": "IPO 일정 확인 대상 기업",
-        "body": "다비오는 IPO 일정 확인 대상 기업입니다. 12.09 일정 기준으로 청약 시작 전 일정이라 원문 일정, 환불일 12.14, 변경 여부를 함께 확인합니다.",
-        "points": [
-          "청약 시작·마감일 확인",
-          "환불일 확인",
-          "정정 공시 여부 확인"
-        ],
-        "sourceLabels": [
-          "DART 일정",
-          "환불일 12.14",
-          "주관사 확인"
-        ],
-        "competition": null,
-        "generatedBy": "local-rules",
-        "model": null
-      },
-      "updatedAt": "2026-11-29T07:41:56.827Z"
-    },
-    {
-      "key": "a8dff65b5b74e50ccf5c6dbe",
-      "model": "gemini-2.5-flash",
-      "briefing": {
-        "id": "briefing-인터엑스",
-        "ipoId": "인터엑스",
-        "companyName": "인터엑스",
-        "sector": "IPO 일정 확인 대상 기업",
-        "ipoStage": "청약 예정",
-        "underwriter": "주관사 확인",
-        "basisTimeLabel": "오늘 09:30 기준",
-        "oneLine": "IPO 일정 확인 대상 기업",
-        "body": "인터엑스는 IPO 일정 확인 대상 기업입니다. 12.09 일정 기준으로 청약 시작 전 일정이라 원문 일정, 환불일 확인, 변경 여부를 함께 확인합니다.",
-        "points": [
-          "청약 시작·마감일 확인",
-          "환불일 확인",
-          "정정 공시 여부 확인"
-        ],
-        "sourceLabels": [
-          "DART 일정",
-          "환불일 확인",
-          "주관사 확인"
-        ],
-        "competition": null,
-        "generatedBy": "local-rules",
-        "model": null
-      },
-      "updatedAt": "2026-11-29T07:42:01.107Z"
-    },
-    {
       "key": "3e7277bac109309d151264f3",
       "model": "gemini-2.5-flash",
       "briefing": {
@@ -2256,7 +2198,7 @@
         "generatedBy": "local-rules",
         "model": null
       },
-      "updatedAt": "2026-11-30T03:18:57.516Z"
+      "updatedAt": "2026-11-30T08:39:57.669Z"
     },
     {
       "key": "11781cf93dffe7cddb303b15",
@@ -2285,7 +2227,65 @@
         "generatedBy": "local-rules",
         "model": null
       },
-      "updatedAt": "2026-11-30T03:20:42.591Z"
+      "updatedAt": "2026-11-30T08:41:40.530Z"
+    },
+    {
+      "key": "423d05eb10222d2e6c2d73b2",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-다비오",
+        "ipoId": "다비오",
+        "companyName": "다비오",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "IPO 일정 확인 대상 기업",
+        "body": "다비오는 IPO 일정 확인 대상 기업입니다. 12.09 일정 기준으로 청약 시작 전 일정이라 원문 일정, 환불일 12.14, 변경 여부를 함께 확인합니다.",
+        "points": [
+          "청약 시작·마감일 확인",
+          "환불일 확인",
+          "정정 공시 여부 확인"
+        ],
+        "sourceLabels": [
+          "DART 일정",
+          "환불일 12.14",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-11-30T08:41:44.946Z"
+    },
+    {
+      "key": "a8dff65b5b74e50ccf5c6dbe",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-인터엑스",
+        "ipoId": "인터엑스",
+        "companyName": "인터엑스",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "IPO 일정 확인 대상 기업",
+        "body": "인터엑스는 IPO 일정 확인 대상 기업입니다. 12.09 일정 기준으로 청약 시작 전 일정이라 원문 일정, 환불일 확인, 변경 여부를 함께 확인합니다.",
+        "points": [
+          "청약 시작·마감일 확인",
+          "환불일 확인",
+          "정정 공시 여부 확인"
+        ],
+        "sourceLabels": [
+          "DART 일정",
+          "환불일 확인",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-11-30T08:41:49.145Z"
     },
     {
       "key": "5945aedb32bcb229109a79bb",
@@ -2314,7 +2314,7 @@
         "generatedBy": "local-rules",
         "model": null
       },
-      "updatedAt": "2026-11-30T03:21:06.675Z"
+      "updatedAt": "2026-11-30T08:41:54.659Z"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updatedAt": "2026-11-29T07:42:26.925Z",
+    "updatedAt": "2026-11-30T03:21:06.676Z",
     "source": "gemini-briefing-cache"
   },
   "items": [
@@ -2228,6 +2228,93 @@
         "model": null
       },
       "updatedAt": "2026-11-29T07:42:01.107Z"
+    },
+    {
+      "key": "3e7277bac109309d151264f3",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-에이엔에이치스트럭쳐",
+        "ipoId": "에이엔에이치스트럭쳐",
+        "companyName": "에이엔에이치스트럭쳐",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 진행중",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "IPO 일정 확인 대상 기업",
+        "body": "에이엔에이치스트럭쳐는 IPO 일정 확인 대상 기업입니다. 11.27 일정 기준으로 청약 진행중 단계라 원문 일정과 변경 여부를 함께 확인합니다.",
+        "points": [
+          "청약 시작·마감일 확인",
+          "환불일 확인",
+          "정정 공시 여부 확인"
+        ],
+        "sourceLabels": [
+          "DART 일정",
+          "환불일 확인",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-11-30T03:18:57.516Z"
+    },
+    {
+      "key": "11781cf93dffe7cddb303b15",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-마더스제약",
+        "ipoId": "마더스제약",
+        "companyName": "마더스제약",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "IPO 일정 확인 대상 기업",
+        "body": "마더스제약은 IPO 일정 확인 대상 기업입니다. 12.08 일정 기준으로 청약 시작 전 일정이라 원문 일정, 환불일 12.11, 변경 여부를 함께 확인합니다.",
+        "points": [
+          "청약 시작·마감일 확인",
+          "환불일 확인",
+          "정정 공시 여부 확인"
+        ],
+        "sourceLabels": [
+          "DART 일정",
+          "환불일 12.11",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-11-30T03:20:42.591Z"
+    },
+    {
+      "key": "5945aedb32bcb229109a79bb",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-데스틴파워",
+        "ipoId": "데스틴파워",
+        "companyName": "데스틴파워",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "IPO 일정 확인 대상 기업",
+        "body": "데스틴파워는 IPO 일정 확인 대상 기업입니다. 12.11 일정 기준으로 청약 시작 전 일정이라 원문 일정, 환불일 확인, 변경 여부를 함께 확인합니다.",
+        "points": [
+          "청약 시작·마감일 확인",
+          "환불일 확인",
+          "정정 공시 여부 확인"
+        ],
+        "sourceLabels": [
+          "DART 일정",
+          "환불일 확인",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-11-30T03:21:06.675Z"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
   "metadata": {
     "source": "gemini-briefings-mixed",
-    "generatedAt": "2026-11-29T07:42:26.927Z",
+    "generatedAt": "2026-11-30T03:21:06.677Z",
     "model": "gemini-2.5-flash",
     "itemCount": 8,
-    "geminiUsed": 2,
-    "cacheUsed": 1,
+    "geminiUsed": 3,
+    "cacheUsed": 2,
     "policy": "회사 설명, IPO 단계, 일정, 경쟁률 뉴스 언급, 원문 확인 포인트만 표시합니다. 투자 판단 표현은 제외합니다."
   },
   "items": [
@@ -27,12 +27,11 @@
       "sourceLabels": [
         "DART 일정",
         "환불일 확인",
-        "뉴스 검색",
         "주관사 확인"
       ],
       "competition": null,
-      "generatedBy": "local-rules",
-      "model": null
+      "generatedBy": "gemini",
+      "model": "gemini-2.5-flash"
     },
     {
       "id": "briefing-엔키화이트햇",
@@ -102,11 +101,12 @@
       "sourceLabels": [
         "DART 일정",
         "환불일 확인",
+        "뉴스 검색",
         "주관사 확인"
       ],
       "competition": null,
-      "generatedBy": "gemini-cache",
-      "model": "gemini-2.5-flash"
+      "generatedBy": "local-rules",
+      "model": null
     },
     {
       "id": "briefing-마더스제약",
@@ -126,12 +126,11 @@
       "sourceLabels": [
         "DART 일정",
         "환불일 12.11",
-        "뉴스 검색",
         "주관사 확인"
       ],
       "competition": null,
-      "generatedBy": "local-rules",
-      "model": null
+      "generatedBy": "gemini",
+      "model": "gemini-2.5-flash"
     },
     {
       "id": "briefing-다비오",
@@ -154,7 +153,7 @@
         "주관사 확인"
       ],
       "competition": null,
-      "generatedBy": "gemini",
+      "generatedBy": "gemini-cache",
       "model": "gemini-2.5-flash"
     },
     {
@@ -178,7 +177,7 @@
         "주관사 확인"
       ],
       "competition": null,
-      "generatedBy": "gemini",
+      "generatedBy": "gemini-cache",
       "model": "gemini-2.5-flash"
     },
     {
@@ -199,12 +198,11 @@
       "sourceLabels": [
         "DART 일정",
         "환불일 확인",
-        "뉴스 검색",
         "주관사 확인"
       ],
       "competition": null,
-      "generatedBy": "local-rules",
-      "model": null
+      "generatedBy": "gemini",
+      "model": "gemini-2.5-flash"
     }
   ]
 }

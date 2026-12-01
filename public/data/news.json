@@ -1,21 +1,76 @@
 {
   "metadata": {
     "source": "search-api",
-    "updatedAt": "2026-11-30T03:18:51.437Z",
+    "updatedAt": "2026-12-01T10:34:33.853Z",
     "notice": "최신 IPO 관련 뉴스입니다.",
     "queryCount": 12
   },
   "items": [
     {
-      "id": "6f15c8071c77e8c3",
+      "id": "b5498b5967ceab2f",
       "keyword": "엔키화이트햇",
       "companyName": "엔키화이트햇",
-      "title": "공모주 시장에도 한파…청약 미달 유캐스트 상장 첫날 급락",
-      "description": "시장에서는 연말 IPO 투자심리 회복 여부를 가늠할 후속 공모 일정에 주목하고 있다. 정보보안 기업 엔키화이트햇이 다음 달 1~2일 일반청약을 진행하는 가운데 다수 기업이 이번 주 기관투자자 대상 수요예측에...",
-      "link": "https://www.mediapen.com/news/view/1141042",
-      "originallink": "https://www.mediapen.com/news/view/1141042",
+      "title": "[장외시황] 엔키화이트햇, 코스닥 공모청약 시작",
+      "description": "공모 예정주식수는 135만주다. 상장 주관사는 한국투자증권이 맡았다. 오펜시브 보안 통합 플랫폼 엔키화이트햇이 금일부터 이틀간 일반투자자 대상 공모주 청약을 시작했다. 수요예측 경쟁률은 933.57대1이고...",
+      "link": "https://www.etoday.co.kr/news/view/2655416",
+      "originallink": "https://www.etoday.co.kr/news/view/2655416",
       "provider": "뉴스 검색",
-      "publishedAt": "2026-11-30T02:22:00.000Z"
+      "publishedAt": "2026-12-01T07:20:00.000Z"
+    },
+    {
+      "id": "7b0d89451e6a7c1c",
+      "keyword": "마더스제약",
+      "companyName": "마더스제약",
+      "title": "[씨아이에스케미칼 IPO] 시장 한파 피한다, 공모 숨 고르기",
+      "description": "만에 공모 절차에 들어가는 셈이다. 대표 주관사는 KB증권이다. CIS케미칼로서는 상장 시점이 미뤄지는... 공모에 돌입한 마더스제약도 흥행을 낙관하기 어렵다는 전언이다. 청약을 고민하는 투자자 입장에서도...",
+      "link": "https://www.the-stock.kr/news/articleView.html?idxno=33970",
+      "originallink": "https://www.the-stock.kr/news/articleView.html?idxno=33970",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-01T04:22:00.000Z"
+    },
+    {
+      "id": "c361beba88d0aa34",
+      "keyword": "이나인페이",
+      "companyName": "이나인페이",
+      "title": "12월 연말 공모주 13곳 7018억 '막차 쟁탈전' … 14일엔 5곳 동시 청약 [...",
+      "description": "기업 이나인페이(480억~672억원)가 잇는다. 첫 성적표는 엔키화이트햇이 받아 들었다. 모의해킹으로 보안 허점을 찾아내는 이 회사는 공모가를 희망 범위(1만3000~1만6500원) 꼭대기인 1만6500원으로 확정했다....",
+      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150044.html",
+      "originallink": "https://biz.newdaily.co.kr/site/data/html/2026/12/01/2026120150044.html",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-01T00:28:00.000Z"
+    },
+    {
+      "id": "96e63e376a545f93",
+      "keyword": "엔키화이트햇",
+      "companyName": "엔키화이트햇",
+      "title": "‘사이버 보안’ 엔키화이트햇, 공모가 상단 사수…시장 침체 극복 [시...",
+      "description": "코스닥 기업공개(IPO)를 추진 중인 공격형 사이버 보안 전문 기업 엔키화이트햇이 공모가를 1만 6500원에... 11월 들어 공모주 시장이 급격히 침체되면서 6곳이 상장을 철회하고 2곳이 밴드 하단 밑에서 공모가를 정했던...",
+      "link": "https://n.news.naver.com/mnews/article/011/0004687790?sid=101",
+      "originallink": "https://www.sedaily.com/article/20120875?ref=naver",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-11-30T09:01:00.000Z"
+    },
+    {
+      "id": "d34fa2ee9bba26f4",
+      "keyword": "엔키화이트햇",
+      "companyName": "엔키화이트햇",
+      "title": "엔키화이트햇, 12월 11일 코스닥 상장",
+      "description": "상장 주관사인 신영증권 관계자는 \"공모시장 투자심리가 크게 위축된 상황에서도 기존 방어 중심의 보안 시장과 차별화된 엔키화이트햇의 AI기반 모의해킹 자동화 플랫폼 기술 경쟁력이 기관투자자들로부터...",
+      "link": "https://www.datanet.co.kr/news/articleView.html?idxno=300694",
+      "originallink": "https://www.datanet.co.kr/news/articleView.html?idxno=300694",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-11-30T08:18:00.000Z"
+    },
+    {
+      "id": "91b4973d6b051a30",
+      "keyword": "마더스제약",
+      "companyName": "마더스제약",
+      "title": "환상 깨진 제약바이오 IPO 투자…'따따블'은 옛말",
+      "description": "현재 코스닥 입성을 준비 중인 아델, 엠비디, 이노보테라퓨틱스, 마더스제약 등으로 이들 기업들은 한층 냉각된 시장 분위기 속에서 공모 전략을 고심하고 있다. 업계에선 연말 상장 대기 기업들이 과거처럼 '따따블...",
+      "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1732240",
+      "originallink": "https://www.ebn.co.kr/news/articleView.html?idxno=1732240",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-11-30T07:38:00.000Z"
     },
     {
       "id": "12a7cd48b2bad607",
@@ -30,10 +85,10 @@
     },
     {
       "id": "bf0ea1731c46d8d4",
-      "keyword": "태석광학",
-      "companyName": "태석광학",
+      "keyword": "이나인페이",
+      "companyName": "이나인페이",
       "title": "[A 증시어택] 코스닥 공모 기업 줄줄이 청약 채비...12월 공모주 소개",
-      "description": "12월 코스닥 IPO 시장이 공모 절차에 돌입한 기업들로 북적이고 있다. 이달 말부터 수요예측이 순차적으로... △태석광학=아이웨어 전문기업 태석광학이 코스닥시장 상장을 위한 공모 절차에 돌입했다. 태석광학은...",
+      "description": "12월 코스닥 IPO 시장이 공모 절차에 돌입한 기업들로 북적이고 있다. 이달 말부터 수요예측이 순차적으로... 기업 이나인페이가 코스닥시장 상장을 위한 공모 절차에 돌입했다. 2017년 국내 첫 소액해외송금업...",
       "link": "https://www.asiaa.co.kr/news/articleView.html?idxno=273490",
       "originallink": "https://www.asiaa.co.kr/news/articleView.html?idxno=273490",
       "provider": "뉴스 검색",
@@ -73,17 +128,6 @@
       "publishedAt": "2026-11-29T21:21:00.000Z"
     },
     {
-      "id": "7834db793edfacf5",
-      "keyword": "이노보테라퓨틱스",
-      "companyName": "이노보테라퓨틱스",
-      "title": "기술수출 성과도 안 통했다…바이오 IPO 시장 '한파'",
-      "description": "이노보테라퓨틱스는 이번 IPO를 통해 총 220만주를 공모한다. 희망 공모가 범위는 2만~2만4000원이다. 상장 후 예상 시가총액은 2829억~3394억원이다. 기관투자자 대상 수요예측을 지난 26일 시작해 다음달 2일까지 진행할...",
-      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1429958",
-      "originallink": "https://daily.hankooki.com/news/articleView.html?idxno=1429958",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-11-29T21:00:00.000Z"
-    },
-    {
       "id": "d113bc9ffd696ebb",
       "keyword": "KTE",
       "companyName": "KTE",
@@ -115,6 +159,39 @@
       "originallink": "https://www.etoday.co.kr/news/view/2654146",
       "provider": "뉴스 검색",
       "publishedAt": "2026-11-28T00:02:00.000Z"
+    },
+    {
+      "id": "c3ef143220dd60a2",
+      "keyword": "이나인페이",
+      "companyName": "이나인페이",
+      "title": "엔키화이트햇, 공모가 밴드 상단 유력…될 곳은 된다",
+      "description": "공모가를 확정하기 위한 기관 수요예측에서 흥행에 성공하면서다. 예비 상장사들의 기업공개(IPO) 철회가... 한패스(개인정보 유출)와 이나인페이(자금탈취) 등 해외 송금 업체에서도 해킹사고가 발생했다. 공격...",
+      "link": "https://www.the-stock.kr/news/articleView.html?idxno=33944",
+      "originallink": "https://www.the-stock.kr/news/articleView.html?idxno=33944",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-11-27T04:28:00.000Z"
+    },
+    {
+      "id": "ebe944c4bd134a59",
+      "keyword": "이나인페이",
+      "companyName": "이나인페이",
+      "title": "핀테크 IPO 러시···얼어붙은 증시 넘을까",
+      "description": "다만 업종에 대한 낮은 투자 관심도와 얼어붙은 공모주 시장이 상장 흥행을 좌우할 변수가 될 것이란 우려가... IPO가 주요 자금 조달 방안이 된 셈이다. 이나인페이는 해외송금 전문 핀테크 기업으로, 최근 코스닥 상장을...",
+      "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2497610",
+      "originallink": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2497610",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-11-26T09:00:00.000Z"
+    },
+    {
+      "id": "4ab6195ef0bd9a53",
+      "keyword": "이나인페이",
+      "companyName": "이나인페이",
+      "title": "이나인페이, 경쟁사 한패스 80%대 추락에도 결제사 잣대로 '몸값 2500억'...",
+      "description": "'지분 분산' 내세웠지만…공모 대금 45%가 최대주주 일가 구주 24일 금융감독원 전자공시시스템에 따르면 이나인페이는 코스닥 상장을 위해 보통주 640만주를 공모한다. 희망 공모가는 7500~1만500원으로, 신고서의 평가...",
+      "link": "https://www.greened.kr/news/articleView.html?idxno=355459",
+      "originallink": "https://www.greened.kr/news/articleView.html?idxno=355459",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-11-24T08:40:00.000Z"
     },
     {
       "id": "cd7a33f398d51db0",

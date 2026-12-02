@@ -1,11 +1,11 @@
 {
   "metadata": {
     "source": "gemini-briefings-mixed",
-    "generatedAt": "2026-12-01T16:16:11.428Z",
+    "generatedAt": "2026-12-02T17:23:47.535Z",
     "model": "gemini-2.5-flash",
     "itemCount": 8,
-    "geminiUsed": 1,
-    "cacheUsed": 4,
+    "geminiUsed": 5,
+    "cacheUsed": 3,
     "policy": "회사 설명, IPO 단계, 일정, 경쟁률 뉴스 언급, 원문 확인 포인트만 표시합니다. 투자 판단 표현은 제외합니다."
   },
   "items": [
@@ -14,50 +14,48 @@
       "ipoId": "엔키화이트햇",
       "companyName": "엔키화이트햇",
       "sector": "IPO 일정 확인 대상 기업",
-      "ipoStage": "청약 진행중",
+      "ipoStage": "상장",
       "underwriter": "주관사 확인",
       "basisTimeLabel": "오늘 09:30 기준",
-      "oneLine": "IPO 일정 확인 대상 기업",
-      "body": "엔키화이트햇은 IPO 일정 확인 대상 기업입니다. 12.01 일정 기준으로 청약 진행중 단계라 원문 일정과 변경 여부를 함께 확인합니다.",
+      "oneLine": "엔키화이트햇 코스닥 상장 절차 진행 기업",
+      "body": "엔키화이트햇은 일반청약을 마치고 상장 절차를 진행 중입니다. 공모주 납입을 거쳐 코스닥 시장 상장을 앞두고 있어 관련 일정을 확인해야 합니다.",
       "points": [
-        "청약 시작·마감일 확인",
-        "환불일 확인",
-        "정정 공시 여부 확인"
+        "일반청약 경쟁률 및 청약증거금 규모 확인",
+        "공모주 납입일과 코스닥 상장일정 확인",
+        "상장 주관사 및 관련 공시 원문 대조"
       ],
       "sourceLabels": [
-        "DART 일정",
-        "환불일 확인",
         "뉴스 검색",
-        "주관사 확인"
+        "주관사 확인",
+        "DART 일정"
       ],
       "competition": null,
-      "generatedBy": "local-rules",
-      "model": null
+      "generatedBy": "gemini",
+      "model": "gemini-2.5-flash"
     },
     {
       "id": "briefing-우리투자제1호기업인수목적",
       "ipoId": "우리투자제1호기업인수목적",
       "companyName": "우리투자제1호기업인수목적",
       "sector": "IPO 일정 확인 대상 기업",
-      "ipoStage": "청약 예정",
+      "ipoStage": "청약 진행중",
       "underwriter": "주관사 확인",
       "basisTimeLabel": "오늘 09:30 기준",
-      "oneLine": "IPO 일정 확인 대상 기업",
-      "body": "우리투자제1호기업인수목적은 IPO 일정 확인 대상 기업입니다. 12.02 일정 기준으로 청약 예정 단계라 원문 일정과 변경 여부를 함께 확인합니다.",
+      "oneLine": "우리투자제1호기업인수목적은 비상장 기업 합병을 목적으로 설립된 스팩입니다.",
+      "body": "우리투자제1호기업인수목적은 현재 청약 진행중 단계이며, 12월 2일 일정을 기준으로 공모 청약 절차가 진행되고 있습니다. 원문의 세부 일정과 변경 여부를 함께 확인해야 합니다.",
       "points": [
-        "청약 시작·마감일 확인",
-        "환불일 확인",
-        "정정 공시 여부 확인"
+        "청약 일정과 마감 시간 확인",
+        "환불일 및 상장일 일정 확인",
+        "공시 및 주관사 안내 사항 확인"
       ],
       "sourceLabels": [
         "DART 일정",
-        "환불일 확인",
         "뉴스 검색",
         "주관사 확인"
       ],
       "competition": null,
-      "generatedBy": "local-rules",
-      "model": null
+      "generatedBy": "gemini",
+      "model": "gemini-2.5-flash"
     },
     {
       "id": "briefing-이노보테라퓨틱스",
@@ -67,20 +65,20 @@
       "ipoStage": "청약 예정",
       "underwriter": "주관사 확인",
       "basisTimeLabel": "오늘 09:30 기준",
-      "oneLine": "IPO 일정 확인 대상 기업",
-      "body": "이노보테라퓨틱스는 IPO 일정 확인 대상 기업입니다. 12.07 일정 기준으로 청약 시작 전 일정이라 원문 일정, 환불일 확인, 변경 여부를 함께 확인합니다.",
+      "oneLine": "이노보테라퓨틱스는 현재 코스닥 입성을 준비 중인 제약바이오 기업입니다.",
+      "body": "이노보테라퓨틱스는 청약 예정 단계이며, 12.07 청약 일정을 앞두고 있습니다. 냉각된 시장 분위기 속에서 공모 전략을 고심 중입니다.",
       "points": [
-        "청약 시작·마감일 확인",
-        "환불일 확인",
-        "정정 공시 여부 확인"
+        "청약일정 및 환불일 확인",
+        "정정 공시 여부 확인",
+        "주관사 공지 확인"
       ],
       "sourceLabels": [
         "DART 일정",
-        "환불일 확인",
+        "뉴스 검색",
         "주관사 확인"
       ],
       "competition": null,
-      "generatedBy": "gemini-cache",
+      "generatedBy": "gemini",
       "model": "gemini-2.5-flash"
     },
     {
@@ -91,22 +89,20 @@
       "ipoStage": "청약 예정",
       "underwriter": "주관사 확인",
       "basisTimeLabel": "오늘 09:30 기준",
-      "oneLine": "IPO 일정 확인 대상 기업",
-      "body": "마더스제약은 IPO 일정 확인 대상 기업입니다. 12.08 일정 기준으로 청약 시작 전 일정이라 원문 일정, 환불일 12.11, 변경 여부를 함께 확인합니다.",
+      "oneLine": "마더스제약은 전문의약품 및 신약 개발 기업입니다.",
+      "body": "마더스제약은 코스닥 상장을 위한 IPO 청약을 앞두고 있습니다. 공모를 통해 신규 생산시설 구축과 연구개발 투자를 확대할 계획입니다.",
       "points": [
-        "청약 시작·마감일 확인",
-        "환불일 확인",
-        "정정 공시 여부 확인"
+        "청약 일정 및 환불일 확인",
+        "공모 규모 및 신규 시설 투자 계획 확인",
+        "정정 공시 및 주관사 공지 확인"
       ],
       "sourceLabels": [
-        "DART 일정",
-        "환불일 12.11",
         "뉴스 검색",
-        "주관사 확인"
+        "DART 일정"
       ],
       "competition": null,
-      "generatedBy": "local-rules",
-      "model": null
+      "generatedBy": "gemini",
+      "model": "gemini-2.5-flash"
     },
     {
       "id": "briefing-다비오",
@@ -140,8 +136,8 @@
       "ipoStage": "청약 예정",
       "underwriter": "주관사 확인",
       "basisTimeLabel": "오늘 09:30 기준",
-      "oneLine": "IPO 일정 확인 대상 기업",
-      "body": "인터엑스는 IPO 일정 확인 대상 기업입니다. 12.09 일정 기준으로 청약 시작 전 일정이라 원문 일정, 환불일 확인, 변경 여부를 함께 확인합니다.",
+      "oneLine": "산업용 인공지능(AI) 기업 인터엑스",
+      "body": "인터엑스는 청약 예정 단계이며, 12.09 청약 일정을 앞두고 있습니다. 매출채권 회수 지연 위험과 미래 실적 추정 근거 보완 사항을 포함하여 원문 일정을 확인해야 합니다.",
       "points": [
         "청약 시작·마감일 확인",
         "환불일 확인",
@@ -150,10 +146,11 @@
       "sourceLabels": [
         "DART 일정",
         "환불일 확인",
+        "뉴스 검색",
         "주관사 확인"
       ],
       "competition": null,
-      "generatedBy": "gemini-cache",
+      "generatedBy": "gemini",
       "model": "gemini-2.5-flash"
     },
     {
@@ -201,7 +198,7 @@
         "주관사 확인"
       ],
       "competition": null,
-      "generatedBy": "gemini",
+      "generatedBy": "gemini-cache",
       "model": "gemini-2.5-flash"
     }
   ]

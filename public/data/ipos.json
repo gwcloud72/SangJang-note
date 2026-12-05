@@ -1,18 +1,18 @@
 {
   "metadata": {
-    "updatedAt": "2026-12-04T11:01:58.894Z",
+    "updatedAt": "2026-12-05T03:32:18.220Z",
     "source": "OpenDART",
     "basis": "증권신고서 주요정보 - 지분증권(estkRs), 공시검색(list), 공시원문(document.xml)",
     "dateRange": {
-      "bgnDe": "20260607",
-      "endDe": "20261204"
+      "bgnDe": "20260608",
+      "endDe": "20261205"
     },
     "lookbackDays": 180,
     "lookaheadDays": 120,
     "totalFilings": 13015,
     "totalCompanies": 352,
     "totalItems": 16,
-    "referenceDate": "2026-12-04",
+    "referenceDate": "2026-12-05",
     "status": "ready",
     "candidateItems": 64,
     "futureCandidateItems": 15,

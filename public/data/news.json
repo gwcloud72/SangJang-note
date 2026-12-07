@@ -1,109 +1,120 @@
 {
   "metadata": {
     "source": "search-api",
-    "updatedAt": "2026-12-06T03:09:03.315Z",
+    "updatedAt": "2026-12-07T03:13:31.015Z",
     "notice": "최신 IPO 관련 뉴스입니다.",
     "queryCount": 12
   },
   "items": [
     {
-      "id": "098f82e95baf4df8",
+      "id": "7cf4d732da5a052f",
+      "keyword": "마더스제약",
+      "companyName": "마더스제약",
+      "title": "연매출 2300억 제약사도 상장 철회…제약바이오 IPO '스톱'",
+      "description": "연말 기업공개(IPO) 시장에 냉기가 확산하면서 제약바이오 기업들이 잇따라 증시 입성 계획을 접고 있다.... 살펴 상장에 다시 도전할 것으로 점쳐진다. 이번 마더스제약의 공모 철회로 최근 한 달 새 기관투자자 대상...",
+      "link": "https://www.dailypharm.com/user/news/345435?REFERER=NP",
+      "originallink": "https://www.dailypharm.com/user/news/345435?REFERER=NP",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-07T03:06:00.000Z"
+    },
+    {
+      "id": "99064ba0a0fc6119",
+      "keyword": "마더스제약",
+      "companyName": "마더스제약",
+      "title": "기술이전 실적만으론 부족했다 … 깐깐해진 바이오 IPO 몸값 평가",
+      "description": "웃도는 마더스제약마저 공모를 철회했다. 공모가를 낮춰 증시 입성에 성공한 넥스아이도 상장 한 달이 채... 마더스제약마저 공모를 철회하면서 최근 제약·바이오업종의 IPO 부진을 신약개발 기업의 불확실한 수익...",
+      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750139.html",
+      "originallink": "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750139.html",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-07T02:56:00.000Z"
+    },
+    {
+      "id": "b8bc95ad13bcc033",
       "keyword": "범한메카텍",
       "companyName": "범한메카텍",
-      "title": "올해 코스피 IPO '단 1건'…내년 7.6조 '대어장' 열린다",
-      "description": "8~14일 범한메카텍 수요예측, 14~15일 제논 청약 등 주요 일정이 이어진다. 내년에는 대형 딜 복귀로 시장이 반등할 전망이다. 흥국증권은 내년 신규 상장 기업 수를 전년대비 19% 늘어난 80개(코스피 9개·코스닥...",
-      "link": "https://www.g-enews.com/view.php?ud=202612041241368689923c501012_1",
-      "originallink": "https://www.g-enews.com/view.php?ud=202612041241368689923c501012_1",
+      "title": "이번주 공모주 청약, 마더스제약·다비오 등 4개사 나선다",
+      "description": "공모 철회와 일정 연기가 잇따르는 가운데 이번 주 기업공개(IPO) 시장에서 마더스제약 등 4곳이 일반청약에 나선다. 최대 2436억원을 공모하는 범한메카텍을 비롯해 7곳이 기관 수요예측을 진행하고, 청약...",
+      "link": "https://n.news.naver.com/mnews/article/123/0002395589?sid=101",
+      "originallink": "http://www.joseilbo.com/news/news_read.php?uid=581225&class=53&grp=",
       "provider": "뉴스 검색",
-      "publishedAt": "2026-12-06T03:00:00.000Z"
+      "publishedAt": "2026-12-07T01:51:00.000Z"
     },
     {
-      "id": "35933c37e4bea100",
+      "id": "a3b93fb9fd603171",
+      "keyword": "이노보테라퓨틱스",
+      "companyName": "이노보테라퓨틱스",
+      "title": "바이오 기업에 더 혹독한 IPO 한파",
+      "description": "이노보테라퓨틱스와 상장 주관사 한국투자증권은 지난 4일 금융감독원에 코스닥 IPO 철회 신고서를 제출했다. 이노보테라퓨틱스는 신고서에 \"보통주 공모를 위한 수요예측을 실시했으나 최근 회사의 가치를 적절히...",
+      "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367127",
+      "originallink": "http://www.smedaily.co.kr/news/articleView.html?idxno=367127",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-07T01:42:00.000Z"
+    },
+    {
+      "id": "05833fd8abc10cfe",
       "keyword": "피지티",
       "companyName": "피지티",
-      "title": "마더스제약·인터엑스 등 4곳 청약…엔키화이트햇 상장[증시캘린더]",
-      "description": "다음 주(12월 7~11일) 기업공개(IPO) 시장에서는 마더스제약과 인터엑스, 다비오, 데스틴파워 등 4곳이 일반투자자 대상 공모주 청약을 진행한다. KTE와 엠디에스코리아, 제논, 이나인페이, 데스틴파워, 피지티...",
-      "link": "https://n.news.naver.com/mnews/article/018/0006420758?sid=101",
-      "originallink": "https://www.edaily.co.kr/News/Read?newsId=01210326645675896&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "title": "[증권 Pick] 이번주 IPO 일정 모아보기...12월 7~11일",
+      "description": "코스닥에 상장할 예정이다. 공모가는 희망 범위 상단인 1만6500원으로 확정했다. 기관 수요예측 경쟁률은 933.57대 1을 기록했으며 일반청약에서도 1조8360억원의 증거금이 모였다. 당초 이번 주 청약을 예정했던 AI...",
+      "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=212651",
+      "originallink": "https://www.lcnews.co.kr/news/articleView.html?idxno=212651",
       "provider": "뉴스 검색",
-      "publishedAt": "2026-12-06T00:02:00.000Z"
+      "publishedAt": "2026-12-07T00:54:00.000Z"
     },
     {
-      "id": "e5c894b7dc3af0cf",
-      "keyword": "데스틴파워",
-      "companyName": "데스틴파워",
-      "title": "이번주 공모주 청약, 마더스제약·다비오 등 4개사",
-      "description": "12월 둘째 주(7~11일) 기업공개(IPO) 시장에서는 4곳의 기업이 코스닥 상장을 위한 일반투자자 대상 공모주 청약을 진행한다. 바로 마더스제약·다비오·인터엑스·데스틴파워 등이다. 6일 금융투자업계에 따르면...",
-      "link": "https://n.news.naver.com/mnews/article/119/0003163016?sid=101",
-      "originallink": "https://www.dailian.co.kr/news/view/1723420/?sc=Naver",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-05T23:01:00.000Z"
-    },
-    {
-      "id": "e953c9ecea8c4e98",
+      "id": "b62d62e062bbf765",
       "keyword": "피지티",
       "companyName": "피지티",
-      "title": "[공모주달력]공모시장 한파에도 마더스제약 등 4곳 청약",
-      "description": "12월 둘째 주(7~11일)에는 엔키화이트햇이 코스닥에 상장하고 4곳이 일반청약을 받아요. 기관투자자 대상 수요예측을 진행하는 곳은 7곳이에요. 공모 규모가 최대 2436억원에 달하는 연말 대어 범한메카텍도...",
-      "link": "https://n.news.naver.com/mnews/article/648/0000053297?sid=101",
-      "originallink": "https://news.bizwatch.co.kr/article/market/2026/12/04/0021",
+      "title": "이번주 7곳 수요예측…엔키화이트햇, 11일 상장 시험대",
+      "description": "주(7~11일) IPO 시장에서는 화이트해커 보안기업 엔키화이트햇 한 곳이 증시에 새로 상장한다. 기관 수요예측을 시작하거나 마감하는 기업은 7곳이고, 일반청약은 4곳이 진행한다. 이 가운데 범한메카텍은 공모...",
+      "link": "https://www.newstopkorea.com/ko-kr/articles/49541",
+      "originallink": "https://www.newstopkorea.com/ko-kr/articles/49541",
       "provider": "뉴스 검색",
-      "publishedAt": "2026-12-05T23:00:00.000Z"
+      "publishedAt": "2026-12-06T23:40:00.000Z"
     },
     {
-      "id": "73a87eac98ed1eca",
+      "id": "ccd7e74a16b0c60e",
       "keyword": "피지티",
       "companyName": "피지티",
-      "title": "[이번주 IPO]12월 둘째 주 수요예측·청약 일정",
-      "description": "공모 예정 금액은 480억~672억원이다. 기관투자자 대상 수요예측은 12월 7일부터 11일까지, 일반청약은 12월 16일과 17일 진행하며, 12월 말 코스닥 상장을 목표로 하고 있다. 주관사는 한국투자증권이다. ◆피지티...",
-      "link": "https://n.news.naver.com/mnews/article/277/0005852438?sid=101",
-      "originallink": "https://view.asiae.co.kr/article/2026120511175817480",
+      "title": "[IPO 캘린더] [12월 7~11일] 엔키화이트햇 코스닥 상장…이나인페이·제...",
+      "description": "둘째 주(12월 7~11일) 기업공개(IPO) 시장에서는 엔키화이트햇이 상장한다. 이나인페이를 비롯한 6개... 희망 공모가 밴드는 7500~1만500 원이다. 대표주관사는한국투자증권이다. 특수정밀 화학소재 기업인 피지티는...",
+      "link": "https://dealsite.co.kr/articles/174116",
+      "originallink": "https://dealsite.co.kr/articles/174116",
       "provider": "뉴스 검색",
-      "publishedAt": "2026-12-05T23:00:00.000Z"
+      "publishedAt": "2026-12-06T23:04:00.000Z"
     },
     {
-      "id": "97969293e246d18a",
+      "id": "cfa5aa26c52a94a0",
+      "keyword": "KTE",
+      "companyName": "KTE",
+      "title": "AI 화이트해커 ‘엔키화이트햇’ 코스닥 상장 [이번주 증시 캘린더]",
+      "description": "이번 주(12월 7~11일) 기업공개(IPO) 시장에서는 인공지능(AI) 기반 모의해킹 기업 엔키화이트햇이 코스닥에 입성한다. 최근 상장 철회와 청약 미달이 잇따른 가운데 수요예측과 일반 청약에서 모두 흥행한...",
+      "link": "https://n.news.naver.com/mnews/article/011/0004689998?sid=101",
+      "originallink": "https://www.sedaily.com/article/20123372?ref=naver",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-06T21:56:00.000Z"
+    },
+    {
+      "id": "6ea23c6a1142c1ad",
       "keyword": "피지티",
       "companyName": "피지티",
-      "title": "IPO 한파에도 1.8조 몰린 엔키화이트햇, 11일 코스닥 상장",
-      "description": "수요예측과 공모청약에서 흥행에 성공했다. 오는 11일 코스닥 시장에 상장한다. 반면, 오는 7~8일... 17~18일 피지티와 범한메카텍의 일반청약을 끝으로 마무리 수순에 들어간다. 2028년 첫 IPO 일정은 지난달 공모...",
-      "link": "https://n.news.naver.com/mnews/article/008/0005451204?sid=101",
-      "originallink": "https://www.mt.co.kr/stock/2026/12/06/2026120416110440097",
+      "title": "[IPO 워치] 엔키화이트햇 코스닥 입성…일반청약 4곳",
+      "description": "범한메카텍과 피지티 등 7개 기업이 나선다. 다만 최근 공모 철회가 잇따르면서 연말 IPO 시장의 투자심리 위축은 이어지는 모습이다. 7일 금융투자업계에 따르면 엔키화이트햇은 오는 11일 코스닥시장에 상장할...",
+      "link": "https://www.news2day.co.kr/article/20261206500032",
+      "originallink": "https://www.news2day.co.kr/article/20261206500032",
       "provider": "뉴스 검색",
-      "publishedAt": "2026-12-05T22:32:00.000Z"
+      "publishedAt": "2026-12-06T20:00:00.000Z"
     },
     {
-      "id": "abf02809bdf002a5",
+      "id": "0b17e39c2c49ade2",
       "keyword": "피지티",
       "companyName": "피지티",
-      "title": "다음주 공모청약·수요예측 12개사 대기",
-      "description": "◆기관투자자 수요예측 일정 (7개사) 연말 상장을 목표로 한 기업들의 기관 수요예측도 집중돼 있다.... 희망 공모가는 7500~1만500원이며 대표주관사는 한국투자증권이다. 특수 정밀화학 소재 기업 피지티(희망가...",
-      "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734027",
-      "originallink": "https://www.ebn.co.kr/news/articleView.html?idxno=1734027",
+      "title": "[공모주 일정] 이노보테라퓨틱스·마더스제약 등 청약",
+      "description": "일반청약 -이나인페이·피지티·범한메카텍 수요예측 돌입 -데스틴파워 10일 공모가 확정…11일부터 청약 -이번 주 신규 상장 기업 없어 이번주(12월 7∼11일) 기업공개(IPO) 시장에서는 이노보테라퓨틱스와...",
+      "link": "http://www.kjdaily.com/article.php?aid=1796570198694533276",
+      "originallink": "http://www.kjdaily.com/article.php?aid=1796570198694533276",
       "provider": "뉴스 검색",
-      "publishedAt": "2026-12-05T07:24:00.000Z"
-    },
-    {
-      "id": "b29794b5a48c14cd",
-      "keyword": "엔키화이트햇",
-      "companyName": "엔키화이트햇",
-      "title": "[주간 IPO] 엔키화이트햇 11일 코스닥 입성⋯마더스제약ㆍ인터엑스ㆍ다...",
-      "description": "이투데이=박정호 기자 | 엔키화이트햇 11일 상장⋯공모가 1만6500원 마더스제약 8~9일 청약⋯인터엑스·다비오 9~10일 범한메카텍·피지티 8~14일 기관 수요예측 다음 주 기업공개(IPO) 시장에서는 보안 기업...",
-      "link": "https://www.etoday.co.kr/news/view/2656882",
-      "originallink": "https://www.etoday.co.kr/news/view/2656882",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-05T00:02:00.000Z"
-    },
-    {
-      "id": "59900a1c775961ac",
-      "keyword": "이나인페이",
-      "companyName": "이나인페이",
-      "title": "[IPO챗] 내주 신규 상장 없이 7개사 수요예측",
-      "description": "다음 주(7∼11일) 기업공개(IPO) 시장에서는 이나인페이와 범한메카텍 등 7개 기업이 기관투자자 대상 수요예측을 진행한다. 이노보테라퓨틱스와 마더스제약 등 5개 기업은 일반투자자 대상 공모 청약에...",
-      "link": "https://n.news.naver.com/mnews/article/001/0016481970?sid=101",
-      "originallink": "https://www.yna.co.kr/view/AKR20261204139500008?input=1195m",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-05T00:00:00.000Z"
+      "publishedAt": "2026-12-06T15:18:00.000Z"
     }
   ]
 }

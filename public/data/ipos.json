@@ -1,24 +1,25 @@
 {
   "metadata": {
-    "updatedAt": "2026-12-06T03:08:56.943Z",
+    "updatedAt": "2026-12-07T03:13:24.920Z",
     "source": "OpenDART",
     "basis": "증권신고서 주요정보 - 지분증권(estkRs), 공시검색(list), 공시원문(document.xml)",
     "dateRange": {
-      "bgnDe": "20260609",
-      "endDe": "20261206"
+      "bgnDe": "20260610",
+      "endDe": "20261207"
     },
     "lookbackDays": 180,
     "lookaheadDays": 120,
-    "totalFilings": 12923,
-    "totalCompanies": 352,
+    "totalFilings": 12849,
+    "totalCompanies": 351,
     "totalItems": 16,
-    "referenceDate": "2026-12-06",
+    "referenceDate": "2026-12-07",
     "status": "ready",
     "candidateItems": 64,
     "futureCandidateItems": 15,
     "statusCounts": {
       "상장": 1,
-      "청약 예정": 15
+      "청약 진행중": 1,
+      "청약 예정": 14
     },
     "documentDetailItems": 62,
     "warning": "68개 항목의 상세 조회 또는 원문 추출에 실패했습니다. Actions 로그에서 확인하세요."
@@ -98,7 +99,7 @@
       "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109000160",
       "mainMatterReceiptNo": "",
       "mainMatterUrl": "",
-      "status": "청약 예정",
+      "status": "청약 진행중",
       "refundDate": "",
       "listingDate": "",
       "demandForecastStart": "2023-12-31",

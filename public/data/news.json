@@ -1,54 +1,153 @@
 {
   "metadata": {
     "source": "search-api",
-    "updatedAt": "2026-12-07T03:13:31.015Z",
+    "updatedAt": "2026-12-08T08:06:55.223Z",
     "notice": "최신 IPO 관련 뉴스입니다.",
     "queryCount": 12
   },
   "items": [
     {
-      "id": "7cf4d732da5a052f",
-      "keyword": "마더스제약",
-      "companyName": "마더스제약",
-      "title": "연매출 2300억 제약사도 상장 철회…제약바이오 IPO '스톱'",
-      "description": "연말 기업공개(IPO) 시장에 냉기가 확산하면서 제약바이오 기업들이 잇따라 증시 입성 계획을 접고 있다.... 살펴 상장에 다시 도전할 것으로 점쳐진다. 이번 마더스제약의 공모 철회로 최근 한 달 새 기관투자자 대상...",
-      "link": "https://www.dailypharm.com/user/news/345435?REFERER=NP",
-      "originallink": "https://www.dailypharm.com/user/news/345435?REFERER=NP",
+      "id": "1d925d6f3b5eaf1d",
+      "keyword": "인터엑스",
+      "companyName": "인터엑스",
+      "title": "인터엑스, 공모가 8000원 확정…이달 21일 코스닥 상장",
+      "description": "확대되면서 IPO 시장도 위축되고 있다. 최근 한 달 사이 기관투자자 대상 수요예측을 마치고 공모를 철회한 기업만 8곳에 달한다. 인터엑스는 이 같은 시장 상황을 고려해 공모가를 낮추고 예정된 상장 일정을...",
+      "link": "https://www.newspim.com/news/view/20261208001064",
+      "originallink": "https://www.newspim.com/news/view/20261208001064",
       "provider": "뉴스 검색",
-      "publishedAt": "2026-12-07T03:06:00.000Z"
+      "publishedAt": "2026-12-08T07:22:00.000Z"
     },
     {
-      "id": "99064ba0a0fc6119",
+      "id": "9b454dee1fce631e",
+      "keyword": "KTE",
+      "companyName": "KTE",
+      "title": "구본승 KTE 대표, \"해상과 육상을 동시에…글로벌 전력제어 시장 공략\"",
+      "description": "\" 구본승 케이티이(KTE) 대표이사는 8일 열린 기업공개(IPO)기자간담회에서 케이티이의 주요사업과... 다음 주 HD현대와 함께 페루를 찾아 현지 협력을 추진할 예정이다. 이번 상장에서 281만 6000주를 공모한다. 희망...",
+      "link": "https://www.newstopkorea.com/ko-kr/articles/49591",
+      "originallink": "https://www.newstopkorea.com/ko-kr/articles/49591",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-08T07:10:00.000Z"
+    },
+    {
+      "id": "89051085e2ce9ae6",
+      "keyword": "KTE",
+      "companyName": "KTE",
+      "title": "케이티이, 코스닥 도전⋯\"데이터센터 시장 진출 본격화\"",
+      "description": "선박용 전력·제어 통합 솔루션 전문기업 케이티이(KTE)가 코스닥 상장 출사표를 던졌다. 오랜 기간 쌓아온... 공모가 하단 기준 공모액 약 535억원 중 약 150억원을 데이터센터용 배전반 개발 및 생산에 투입한다....",
+      "link": "https://n.news.naver.com/mnews/article/031/0001082224?sid=101",
+      "originallink": "http://www.inews24.com/view/2035133",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-08T07:09:00.000Z"
+    },
+    {
+      "id": "a10360b0a2fc08bf",
       "keyword": "마더스제약",
       "companyName": "마더스제약",
-      "title": "기술이전 실적만으론 부족했다 … 깐깐해진 바이오 IPO 몸값 평가",
-      "description": "웃도는 마더스제약마저 공모를 철회했다. 공모가를 낮춰 증시 입성에 성공한 넥스아이도 상장 한 달이 채... 마더스제약마저 공모를 철회하면서 최근 제약·바이오업종의 IPO 부진을 신약개발 기업의 불확실한 수익...",
-      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750139.html",
-      "originallink": "https://biz.newdaily.co.kr/site/data/html/2026/12/07/2026120750139.html",
+      "title": "IPO 시장 얼어붙자 공모 철회 속출…한 달 새 8곳 상장 포기",
+      "description": "이노보테라퓨틱스, 마더스제약 등 8곳이다. 이들 기업은 모두 기관투자자 대상 수요예측을 진행한 뒤 공모 철회를 결정했다. 지난달에는 6개 기업이 잇따라 상장 계획을 접었다. 수소연료전지와 에너지저장장치(ESS)용...",
+      "link": "https://www.thepublic.kr/news/articleView.html?idxno=330468",
+      "originallink": "https://www.thepublic.kr/news/articleView.html?idxno=330468",
       "provider": "뉴스 검색",
-      "publishedAt": "2026-12-07T02:56:00.000Z"
+      "publishedAt": "2026-12-08T05:38:00.000Z"
+    },
+    {
+      "id": "e18c2fbbd61b688d",
+      "keyword": "마더스제약",
+      "companyName": "마더스제약",
+      "title": "냉혹한 IPO 겨울, 멈추길 잘한 마더스제약",
+      "description": "\"기대치에 못 미쳤다.\"지난 7일 마더스제약의 기업공개(IPO) 철회 배경을 취재하는 과정에서 회사 IR 담당자로부터 들은 이야기다. 일반투자자 대상 공모주 청약을 불과 하루 앞두고 내린 결정이었다.오랜 기간 상장을...",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172416&ref=naverpc",
+      "originallink": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172416&ref=naverpc",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-08T03:00:00.000Z"
+    },
+    {
+      "id": "41d06bf5797d42bb",
+      "keyword": "마더스제약",
+      "companyName": "마더스제약",
+      "title": "'매출 2000억' 알짜 기업마저 포기했다…공모주 시장 '비상'",
+      "description": "전문의약품 기업 마더스제약이 기업공개(IPO)를 철회했다. 최근 한 달 새 여덟 번째 상장 철회다. 연매출 2000억원대에 이익까지 늘고 있는 바이오기업인 마더스제약마저 공모를 접으면서 연말 공모주 시장의 한파가...",
+      "link": "https://n.news.naver.com/mnews/article/015/0005363199?sid=101",
+      "originallink": "https://www.hankyung.com/article/202612074519r",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-08T01:11:00.000Z"
+    },
+    {
+      "id": "1d0ba3ab8a98f7a5",
+      "keyword": "마더스제약",
+      "companyName": "마더스제약",
+      "title": "아델·이노보 이어 마더스제약까지…상장 철회 '도미노'",
+      "description": "따르면 마더스제약은 전날 금융위원회에 철회신고서를 제출하고 코스닥 상장을 위한 남은 공모 일정을... 보이면서 공모주 투자심리가 급격히 얼어붙었다. 내년으로 밀린 IPO…신규 상장 기업도 부담 올해 상장이 무산된...",
+      "link": "https://n.news.naver.com/mnews/article/648/0000053347?sid=101",
+      "originallink": "https://news.bizwatch.co.kr/article/healthcare/2026/12/08/0004",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-08T00:30:00.000Z"
+    },
+    {
+      "id": "eed941a80ced8aef",
+      "keyword": "마더스제약",
+      "companyName": "마더스제약",
+      "title": "[더벨][IPO 모니터] 범한메카텍 수요예측 연기, 연초 공모주 공급 확대 ...",
+      "description": "지난달 들어 예비심사 통과 이후 상장 수요예측에 실패하는 기업들이 속출하고 있다. 수요예측 이후 공모 계획을 철회한 기업은 마더스제약 외에도 제이앤티지·씨앤엠·에스에프씨·아델·케이엠에프...",
+      "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612071653331520101456",
+      "originallink": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612071653331520101456",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-07T22:02:00.000Z"
+    },
+    {
+      "id": "38022b80404c092f",
+      "keyword": "이노보테라퓨틱스",
+      "companyName": "이노보테라퓨틱스",
+      "title": "[더벨][태석광학 IPO] 공모 일정 조정, 대기 물량 '변수'",
+      "description": "태석광학은 올해 최단 기간인 17영업일 만에 예심을 통과한 뒤 연내 상장을 목표로 했지만 상장 시점이 다소... 4일 공모를 철회한 이노보테라퓨틱스가 연초 재도전을 검토하는 것으로 알려졌다. 이들은 예심 승인 효력이...",
+      "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612041316395840106470",
+      "originallink": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612041316395840106470",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-07T22:02:00.000Z"
+    },
+    {
+      "id": "d245b31494f865f7",
+      "keyword": "엔키화이트햇",
+      "companyName": "엔키화이트햇",
+      "title": "상장 첫날 '39.9%' 폭락…개미들 받아든 '충격의 성적표' [분석+]",
+      "description": "기업공개(IPO) 시장의 투자심리가 얼어붙으면서 기업의 공모 철회가 줄을 잇고 있다. 지난달 코스닥시장에... 이달 상장을 앞둔 사이버 보안 기업 엔키화이트햇은 공모가를 희망 범위 상단에서 확정했다. 다만 일부...",
+      "link": "https://n.news.naver.com/mnews/article/015/0005363090?sid=101",
+      "originallink": "https://www.hankyung.com/article/2026120746416",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-07T21:31:00.000Z"
+    },
+    {
+      "id": "8fef06a549191220",
+      "keyword": "데스틴파워",
+      "companyName": "데스틴파워",
+      "title": "17억을 4467억으로 불린 비결 [한경 프리미엄9 TODAY]",
+      "description": "이번주 IPO 기대주 분석 이번주 중견 스타트업 네 곳이 코스닥시장 상장을 위한 공모주 청약에 나선다. 마더스제약, 다비오, 인터엑스, 데스틴파워다. 바이오 국방 전력 등 잘나가는 분야 기업이지만 과제도 만만찮다....",
+      "link": "https://n.news.naver.com/mnews/article/015/0005362925?sid=101",
+      "originallink": "https://www.hankyung.com/article/2026120749051",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-07T08:47:00.000Z"
+    },
+    {
+      "id": "e4f7bf2fb277ce2c",
+      "keyword": "데스틴파워",
+      "companyName": "데스틴파워",
+      "title": "데스틴파워, 코스닥 상장 발판으로 美 AI 전력시장 공략",
+      "description": "데스틴파워는 7일 서울 여의도에서 기업공개(IPO) 기자간담회를 열고 기업 비전과 상장 후 성장 전략을... 공모자금은 생산능력 확대와 시험·검증 인프라 확충 등에 활용할 계획이다. 오성진 데스틴파워 대표이사는 \"AI...",
+      "link": "https://www.newspim.com/news/view/20261207000894",
+      "originallink": "https://www.newspim.com/news/view/20261207000894",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-07T06:16:00.000Z"
     },
     {
       "id": "b8bc95ad13bcc033",
-      "keyword": "범한메카텍",
-      "companyName": "범한메카텍",
+      "keyword": "데스틴파워",
+      "companyName": "데스틴파워",
       "title": "이번주 공모주 청약, 마더스제약·다비오 등 4개사 나선다",
-      "description": "공모 철회와 일정 연기가 잇따르는 가운데 이번 주 기업공개(IPO) 시장에서 마더스제약 등 4곳이 일반청약에 나선다. 최대 2436억원을 공모하는 범한메카텍을 비롯해 7곳이 기관 수요예측을 진행하고, 청약...",
+      "description": "공모 철회와 일정 연기가 잇따르는 가운데 이번 주 기업공개(IPO) 시장에서 마더스제약 등 4곳이... 연료전지·에너지저장장치(ESS)용 전력변환장치를 만드는 데스틴파워는 주말을 사이에 둔 11일과 14일...",
       "link": "https://n.news.naver.com/mnews/article/123/0002395589?sid=101",
       "originallink": "http://www.joseilbo.com/news/news_read.php?uid=581225&class=53&grp=",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-07T01:51:00.000Z"
-    },
-    {
-      "id": "a3b93fb9fd603171",
-      "keyword": "이노보테라퓨틱스",
-      "companyName": "이노보테라퓨틱스",
-      "title": "바이오 기업에 더 혹독한 IPO 한파",
-      "description": "이노보테라퓨틱스와 상장 주관사 한국투자증권은 지난 4일 금융감독원에 코스닥 IPO 철회 신고서를 제출했다. 이노보테라퓨틱스는 신고서에 \"보통주 공모를 위한 수요예측을 실시했으나 최근 회사의 가치를 적절히...",
-      "link": "http://www.smedaily.co.kr/news/articleView.html?idxno=367127",
-      "originallink": "http://www.smedaily.co.kr/news/articleView.html?idxno=367127",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-07T01:42:00.000Z"
     },
     {
       "id": "05833fd8abc10cfe",
@@ -85,8 +184,8 @@
     },
     {
       "id": "cfa5aa26c52a94a0",
-      "keyword": "KTE",
-      "companyName": "KTE",
+      "keyword": "제논",
+      "companyName": "제논",
       "title": "AI 화이트해커 ‘엔키화이트햇’ 코스닥 상장 [이번주 증시 캘린더]",
       "description": "이번 주(12월 7~11일) 기업공개(IPO) 시장에서는 인공지능(AI) 기반 모의해킹 기업 엔키화이트햇이 코스닥에 입성한다. 최근 상장 철회와 청약 미달이 잇따른 가운데 수요예측과 일반 청약에서 모두 흥행한...",
       "link": "https://n.news.naver.com/mnews/article/011/0004689998?sid=101",
@@ -115,6 +214,72 @@
       "originallink": "http://www.kjdaily.com/article.php?aid=1796570198694533276",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-06T15:18:00.000Z"
+    },
+    {
+      "id": "916dffe93ed79998",
+      "keyword": "엣지파운드리",
+      "companyName": "엣지파운드리",
+      "title": "[2026 대한민국 상장기업 리포트-1] 영상보안 기업 13곳, 실적은 양극화...",
+      "description": "상장 유지 여부와 경영 정상화 가능성을 가를 핵심 변수로 작용할 전망이다. 엣지파운드리, 적자 확대... 9대 1의 경쟁률을 기록하며 기업공개(IPO) 공모 절차를 성공적으로 마쳤다. 청약 증거금은 약 4조원에...",
+      "link": "https://www.boannews.com/news/articleView.html?idxno=146767",
+      "originallink": "https://www.boannews.com/news/articleView.html?idxno=146767",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-10-28T02:28:00.000Z"
+    },
+    {
+      "id": "eef28a5f8ada2ac2",
+      "keyword": "엣지파운드리",
+      "companyName": "엣지파운드리",
+      "title": "[자금조달 프리뷰] 롯데지주·한화리츠 공모채…IPO 2곳 '탐색전'",
+      "description": "코스닥 상장을 위한 수요예측에 나선다. 유상증자 시장에서는 SK디앤디·에코프로비엠·엘앤씨바이오가 신주배정기준일을 맞고, 엣지파운드리는 일반공모 청약을 진행한다. 공모채 3곳·영구채 2곳 '릴레이 발행...",
+      "link": "https://n.news.naver.com/mnews/article/293/0000089753?sid=101",
+      "originallink": "https://www.bloter.net/news/articleView.html?idxno=672131",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-08-30T04:00:00.000Z"
+    },
+    {
+      "id": "a424ebae52181281",
+      "keyword": "엣지파운드리",
+      "companyName": "엣지파운드리",
+      "title": "[N2 증시 풍향계] MLCC株 '강세'…미래컴퍼니·한탑 '강세', 케이앤에스...",
+      "description": "코스닥 상장일 장 초반 급등하고 있다. 같은 시각 케이앤에스아이앤씨는 코스닥시장에서 공모가... 한편 이밖에 금호전기(30.00%)와 디알텍(29.98%), 골드앤에스(29.95%), 엣지파운드리(29.84%) 등도 이날 상한가를...",
+      "link": "https://www.news2day.co.kr/article/20260813500122",
+      "originallink": "https://www.news2day.co.kr/article/20260813500122",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-08-13T01:40:00.000Z"
+    },
+    {
+      "id": "42b8a1265e28bf05",
+      "keyword": "엣지파운드리",
+      "companyName": "엣지파운드리",
+      "title": "중국 로봇시장 흔드는 세 가지 사건",
+      "description": "SH)의 상장입니다. 중국 4족 로봇, 휴머노이드의 선두주자로 8월 5일 공모가를 확정하고 8월 10일 청약을... 반도체 사이클(2020~2025)에서는 GPU 설계(엔비디아), 파운드리(TSMC), HBM·메모리(삼성전자·SK하이닉스), 장비...",
+      "link": "https://n.news.naver.com/mnews/article/047/0002524525?sid=101",
+      "originallink": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003256354&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-08-04T02:06:00.000Z"
+    },
+    {
+      "id": "7f16b0014b3034f5",
+      "keyword": "엣지파운드리",
+      "companyName": "엣지파운드리",
+      "title": "IPO 출사표 세미파이브 \"글로벌 AI ASIC 강자로 입지 강화할 것\"",
+      "description": "양산 공급은 개발된 ASIC를 파운드리를 통해 직접 양산 공급하는 서비스로, 독점 생산권을 기반으로 고객... 세미파이브는 상장을 통해 확보한 공모자금을 ▲엔지니어링 인력 확충 ▲글로벌 선행 기술 및 IP 확보를...",
+      "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=407361",
+      "originallink": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=407361",
+      "provider": "뉴스 검색",
+      "publishedAt": "2025-12-17T03:22:00.000Z"
+    },
+    {
+      "id": "4535efd530ebd5af",
+      "keyword": "비엔케이제4호기업인수목적",
+      "companyName": "비엔케이제4호기업인수목적",
+      "title": "IPO 침체기에도 스팩은 뜬다…뭉칫돈 몰리고, 상장 대기도 급증",
+      "description": "IPO) 시장도 침체한 가운데 스팩(SPAC·기업인수목적회사)은 역대급 활황인 것으로 나타났다. 올해 스팩 상장... 동시에 공모 청약을 실시한다. 이 외에도 유안타제11호스팩, 비엔케이제1호스팩, 신영스팩9호...",
+      "link": "https://n.news.naver.com/mnews/article/366/0000848909?sid=101",
+      "originallink": "https://biz.chosun.com/stock/stock_general/2022/10/20/QHCJME4TBRHL5NRBK7DSSZOWRI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "provider": "뉴스 검색",
+      "publishedAt": "2022-10-20T06:48:00.000Z"
     }
   ]
 }

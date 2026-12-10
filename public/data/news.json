@@ -1,11 +1,99 @@
 {
   "metadata": {
     "source": "search-api",
-    "updatedAt": "2026-12-09T06:35:49.793Z",
+    "updatedAt": "2026-12-10T10:19:05.868Z",
     "notice": "최신 IPO 관련 뉴스입니다.",
     "queryCount": 12
   },
   "items": [
+    {
+      "id": "75a7934ea04f0a00",
+      "keyword": "인터엑스",
+      "companyName": "인터엑스",
+      "title": "올해 신규 상장사 87% 공모가 하회…공모 철회·연기 잇따라",
+      "description": "상장을 강행하는 기업들도 몸값을 낮췄다. 이번 주 일반청약을 진행하는 다비오는 희망 공모가 밴드... 무산되고 인터엑스의 공모 규모가 줄면서 연말 실적 부담이 커졌다. IPO 부진의 배경에는 증시 급락이...",
+      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612101402384500807",
+      "originallink": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612101402384500807",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-10T07:02:00.000Z"
+    },
+    {
+      "id": "44cd9714f7ca6772",
+      "keyword": "마더스제약",
+      "companyName": "마더스제약",
+      "title": "[마켓H] IPO 철회 기업 잇따라…내년 재도전도 '첩첩산중'",
+      "description": "12월에도 이노보테라퓨틱스와 마더스제약이 대열에 합류하면서 두 달 사이 8개 기업이 상장 계획을... 성장성, 공모가 적정성에 따라 흥행 여부가 갈릴 수 있기 때문이다. 결국 내년 IPO 시장에서는 상장 재개 기업이...",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892725",
+      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892725",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-10T05:54:00.000Z"
+    },
+    {
+      "id": "beadef985c9c2886",
+      "keyword": "마더스제약",
+      "companyName": "마더스제약",
+      "title": "\"임상 실패에 상장 좌절\"…K-바이오 '우울한 연말'",
+      "description": "최근 아델, 이노보테라퓨틱스, 마더스제약 등 기업들은 공모 철회에 나서면서 연내 코스닥 상장이 무산됐다. 증시 급락에 바이오주 부진까지 겹치면서 연내 공모에 나선 바이오 기업들이 수요예측 결과에서 기대에 못...",
+      "link": "https://n.news.naver.com/mnews/article/003/0014375097?sid=102",
+      "originallink": "https://www.newsis.com/view/NISX20261210_0003903550",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-10T03:01:00.000Z"
+    },
+    {
+      "id": "06838fe17744ac62",
+      "keyword": "마더스제약",
+      "companyName": "마더스제약",
+      "title": "IPO 한파에 백기 든 기업들…상장 문턱 앞에서 ‘줄유턴’",
+      "description": "연말 IPO 시장에서 상장을 중도 포기한 기업들이 내년 상반기 재도전에 나설 가능성이 높은 가운데 공모시장... 12월 ▲이노보테라퓨틱스 ▲마더스제약 등 2곳이 추가된 점이 연말 IPO 시장의 위축을 보여준다. 상장을...",
+      "link": "https://n.news.naver.com/mnews/article/119/0003164662?sid=101",
+      "originallink": "https://www.dailian.co.kr/news/view/1725165/?sc=Naver",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-09T22:07:00.000Z"
+    },
+    {
+      "id": "972159c3c55ae205",
+      "keyword": "엠디에스코리아",
+      "companyName": "엠디에스코리아",
+      "title": "[더벨][Market Watch] 코스닥 거래절벽에 신규 상장기업도 'LP 계약'",
+      "description": "앞둔 엠디에스코리아 모두 상장 이후 3년간 증권사를 통해 유동성을 공급받기로 했다. IPO 추진 기업이... 옵토닉스와 엠디에스코리아의 공모 전 최대주주 및 특수관계인 지분율은 각각 85.6%, 88.3%다. 공모 전 전체...",
+      "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612080856454940107756",
+      "originallink": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612080856454940107756",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-09T22:02:00.000Z"
+    },
+    {
+      "id": "0b2a9b95566d74d6",
+      "keyword": "인터엑스",
+      "companyName": "인터엑스",
+      "title": "[장외시황] 인터엑스ㆍ다비오, 공모청약 진행",
+      "description": "이투데이=임하은 기자 | 비상장 주식은 보합세를 유지했다. 9일 금융투자업계에 따르면 AI 기반 자율제조 솔루션 전문기업 인터엑스가 이날부터 이틀간 일반투자자 대상 공모주 청약을 진행한다. 공모가는 8000원으로...",
+      "link": "https://www.etoday.co.kr/news/view/2658921",
+      "originallink": "https://www.etoday.co.kr/news/view/2658921",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-09T07:12:00.000Z"
+    },
+    {
+      "id": "530edc65ea2ef9a3",
+      "keyword": "태석광학",
+      "companyName": "태석광학",
+      "title": "공모주 한파 속 인터엑스·다비오 상장 강행···엔키화이트햇이 변곡...",
+      "description": "다비오가 공모가와 공모주식수를 줄이면서까지 코스닥 상장을 위한 일반청약을 강행하기로 결정했다.... 공모 일정을 내년으로 미루는 IPO 기업도 잇따르고 있다. 씨아이에스케미칼, 태석광학, 범한메카텍...",
+      "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425671",
+      "originallink": "https://www.sisajournal-e.com/news/articleView.html?idxno=425671",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-09T07:10:00.000Z"
+    },
+    {
+      "id": "365a5c806e2cbcbc",
+      "keyword": "인터엑스",
+      "companyName": "인터엑스",
+      "title": "[IPO X레이] 이나인페이, 돌발 해킹 사고에 기업 공개 '빨간불'",
+      "description": "[IPO X레이]는 그 공시를 개인투자자의 자리에서 끝까지 읽어보는 시리즈다. 필요하면 등기와 과거... 비상장사 가운데 수요예측까지 하고도 공모를 철회한 곳이 본지 집계로 여덟 곳이다. 8일에는 인터엑스가 희망...",
+      "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33771",
+      "originallink": "http://www.fieldnews.kr/news/articleView.html?idxno=33771",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-09T06:58:00.000Z"
+    },
     {
       "id": "273d4969d5e2f80e",
       "keyword": "다비오",
@@ -16,17 +104,6 @@
       "originallink": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97116",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-09T06:10:00.000Z"
-    },
-    {
-      "id": "b05e32f18871d642",
-      "keyword": "마더스제약",
-      "companyName": "마더스제약",
-      "title": "[Invest]수요예측 마치고도 한 달 새 8곳 공모 철회…리벨리온 등 IPO 대...",
-      "description": "연내 상장 예비심사 청구를 준비했던 리벨리온과 업스테이지, 메가존클라우드 등 기업공개(IPO) 대어들도... 가장 최근 공모를 접은 곳은 마더스제약이다. 지난달 27일부터 이달 3일까지 기관 수요예측을 진행한 뒤...",
-      "link": "https://www.investchosun.com/site/data/html_dir/2026/12/09/2026120980142.html",
-      "originallink": "https://www.investchosun.com/site/data/html_dir/2026/12/09/2026120980142.html",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-09T06:08:00.000Z"
     },
     {
       "id": "4fbacf7587687374",
@@ -40,17 +117,6 @@
       "publishedAt": "2026-12-09T05:34:00.000Z"
     },
     {
-      "id": "2d7cb90e245b27ea",
-      "keyword": "마더스제약",
-      "companyName": "마더스제약",
-      "title": "코스닥 '유동성 가뭄'에 IPO 한파…한 달여 새 8곳 공모 철회",
-      "description": "이달 들어서도 이노보테라퓨틱스와 마더스제약이 상장 일정을 취소하면서 공모 철회 기업은 8곳으로 늘었다. 최종경 흥국증권 연구원은 \"올해 IPO 시장의 부진에는 증시 급등락과 함께 지난 7월 발표된 '중복상장...",
-      "link": "https://www.newspim.com/news/view/20261209000526",
-      "originallink": "https://www.newspim.com/news/view/20261209000526",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-09T05:19:00.000Z"
-    },
-    {
       "id": "19be38f6ec7fecaf",
       "keyword": "인터엑스",
       "companyName": "인터엑스",
@@ -62,39 +128,6 @@
       "publishedAt": "2026-12-09T01:28:00.000Z"
     },
     {
-      "id": "41260f863c92405f",
-      "keyword": "다비오",
-      "companyName": "다비오",
-      "title": "다비오, IPO 공모가 1만원 확정…예상 시총 840억",
-      "description": "기업 다비오가 기업공개(IPO) 공모가를 1만원으로 확정했다. 국내 공공기관을 비롯해 해외 대형 플랜테이션 기업으로 사업 영역을 넓힌 가운데 구독형 서비스 확대를 통해 반복 매출 기반을 구축하고 있다. 상장...",
-      "link": "https://www.newspost.kr/news/articleView.html?idxno=228245",
-      "originallink": "https://www.newspost.kr/news/articleView.html?idxno=228245",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-09T00:14:00.000Z"
-    },
-    {
-      "id": "82fb4c03c70be231",
-      "keyword": "마더스제약",
-      "companyName": "마더스제약",
-      "title": "급락장에 IPO 줄철회… 한달새 5620억 물거품 [연말 IPO 줄줄이 좌절]",
-      "description": "증시가 주저앉으면서 상장 직전에 기업공개(IPO)를 포기하는 기업이 속출하고 있다. 지난달 이후 상장을... 전날 마더스제약까지 마지막 관문인 일반 청약을 하루 앞두고 줄줄이 상장을 철회했다. 희망공모가 밴드...",
-      "link": "https://n.news.naver.com/mnews/article/014/0005616225?sid=101",
-      "originallink": "https://www.fnnews.com/news/202612081820595746",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-08T09:22:00.000Z"
-    },
-    {
-      "id": "f248baa913ce82dc",
-      "keyword": "인터엑스",
-      "companyName": "인터엑스",
-      "title": "인터엑스·다비오 흥행 실패…기업가치 20% 깎고 상장 강행 [시그널]",
-      "description": "인터엑스와 다비오가 기업가치를 깎으면서까지 상장을 강행하는 데에는 내년 초로 IPO를 미뤄도 공모 흥행을 장담할 수 없다는 전망이 배경으로 지목된다. 상장 이후 새내기주 주가가 공모가 밑으로 추락하는 현상이...",
-      "link": "https://n.news.naver.com/mnews/article/011/0004690713?sid=101",
-      "originallink": "https://www.sedaily.com/article/20124274?ref=naver",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-08T08:42:00.000Z"
-    },
-    {
       "id": "35e5697906c6b896",
       "keyword": "데스틴파워",
       "companyName": "데스틴파워",
@@ -104,17 +137,6 @@
       "originallink": "https://www.bloter.net/news/articleView.html?idxno=680729",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-08T08:30:00.000Z"
-    },
-    {
-      "id": "1d925d6f3b5eaf1d",
-      "keyword": "인터엑스",
-      "companyName": "인터엑스",
-      "title": "인터엑스, 공모가 8000원 확정…이달 21일 코스닥 상장",
-      "description": "확대되면서 IPO 시장도 위축되고 있다. 최근 한 달 사이 기관투자자 대상 수요예측을 마치고 공모를 철회한 기업만 8곳에 달한다. 인터엑스는 이 같은 시장 상황을 고려해 공모가를 낮추고 예정된 상장 일정을...",
-      "link": "https://www.newspim.com/news/view/20261208001064",
-      "originallink": "https://www.newspim.com/news/view/20261208001064",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-08T07:22:00.000Z"
     },
     {
       "id": "9b454dee1fce631e",
@@ -206,10 +228,10 @@
     },
     {
       "id": "b8bc95ad13bcc033",
-      "keyword": "태석광학",
-      "companyName": "태석광학",
+      "keyword": "데스틴파워",
+      "companyName": "데스틴파워",
       "title": "이번주 공모주 청약, 마더스제약·다비오 등 4개사 나선다",
-      "description": "철회했고, 태석광학은 수요예측을 내년 1월로 미뤘다. 보안기업 엔키화이트햇은 희망 범위 상단인 1만6500원에 공모가를 확정한 뒤 일반청약에서 523.63대 1의 경쟁률을 기록했다. 상장 첫날 주가와 범한메카텍의...",
+      "description": "공모 철회와 일정 연기가 잇따르는 가운데 이번 주 기업공개(IPO) 시장에서 마더스제약 등 4곳이... 연료전지·에너지저장장치(ESS)용 전력변환장치를 만드는 데스틴파워는 주말을 사이에 둔 11일과 14일...",
       "link": "https://n.news.naver.com/mnews/article/123/0002395589?sid=101",
       "originallink": "http://www.joseilbo.com/news/news_read.php?uid=581225&class=53&grp=",
       "provider": "뉴스 검색",
@@ -269,17 +291,6 @@
       "originallink": "https://www.news2day.co.kr/article/20261206500032",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-06T20:00:00.000Z"
-    },
-    {
-      "id": "0b17e39c2c49ade2",
-      "keyword": "피지티",
-      "companyName": "피지티",
-      "title": "[공모주 일정] 이노보테라퓨틱스·마더스제약 등 청약",
-      "description": "일반청약 -이나인페이·피지티·범한메카텍 수요예측 돌입 -데스틴파워 10일 공모가 확정…11일부터 청약 -이번 주 신규 상장 기업 없어 이번주(12월 7∼11일) 기업공개(IPO) 시장에서는 이노보테라퓨틱스와...",
-      "link": "http://www.kjdaily.com/article.php?aid=1796570198694533276",
-      "originallink": "http://www.kjdaily.com/article.php?aid=1796570198694533276",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-06T15:18:00.000Z"
     },
     {
       "id": "916dffe93ed79998",

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updatedAt": "2026-12-11T15:22:45.057Z",
+    "updatedAt": "2026-12-12T11:50:27.426Z",
     "source": "gemini-briefing-cache"
   },
   "items": [
@@ -3725,6 +3725,208 @@
         "model": null
       },
       "updatedAt": "2026-12-11T15:22:45.057Z"
+    },
+    {
+      "key": "5e75a8a20b0217aaa0185692",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-마더스제약",
+        "ipoId": "마더스제약",
+        "companyName": "마더스제약",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "상장",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "마더스제약은 IPO 일정 확인 대상 기업입니다.",
+        "body": "마더스제약은 상장 단계로 확인되며, 12월 8일 청약, 12월 11일 환불, 12월 31일 상장 일정을 포함하여 공시와 뉴스 원문의 변경 사항을 확인해야 합니다.",
+        "points": [
+          "상장 일정 원문 대조",
+          "정정 공시 및 마감 시각 확인",
+          "주관사 공지 사항 확인"
+        ],
+        "sourceLabels": [
+          "DART 일정",
+          "환불일 12.11",
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-12T11:49:57.424Z"
+    },
+    {
+      "key": "7efa938b722bef6e3b42db1f",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-다비오",
+        "ipoId": "다비오",
+        "companyName": "다비오",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "환불일",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "다비오는 코스닥 시장 상장을 진행 중인 기업입니다",
+        "body": "다비오는 현재 환불일 단계를 거치고 있으며 공모가 확정 및 청약 관련 일정을 진행하고 있습니다. 정확한 일정과 변경 사항은 원문을 통해 확인이 필요합니다.",
+        "points": [
+          "환불일 일정 확인",
+          "상장일 관련 공시 확인",
+          "원문 일정 변동 여부 대조"
+        ],
+        "sourceLabels": [
+          "DART 일정",
+          "환불일 12.14",
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-12T11:50:02.329Z"
+    },
+    {
+      "key": "382e599ee5cf8be46c013243",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-데스틴파워",
+        "ipoId": "데스틴파워",
+        "companyName": "데스틴파워",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 진행중",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "제조기업 데스틴파워 일반청약 진행중",
+        "body": "데스틴파워는 일반청약에 돌입하였으며 확정 공모가는 희망밴드 하단에 못 미치는 가격으로 결정되었습니다. 12월 11일 일정 기준으로 청약 진행중 단계이며 원문 일정과 변경 여부를 확인해야 합니다.",
+        "points": [
+          "청약 시작 마감일 확인",
+          "환불일 확인",
+          "정정 공시 여부 확인"
+        ],
+        "sourceLabels": [
+          "DART 일정",
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-12T11:50:07.220Z"
+    },
+    {
+      "key": "3d4c11fc581dede8c2cde42e",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-엠디에스코리아",
+        "ipoId": "엠디에스코리아",
+        "companyName": "엠디에스코리아",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "엠디에스코리아는 청약 예정인 기업입니다.",
+        "body": "엠디에스코리아는 12.14 청약을 앞두고 있습니다. 수요예측에서 공모가가 밴드 상단으로 확정되었으며 일반투자자 대상 청약 일정을 진행할 예정입니다.",
+        "points": [
+          "청약일정 및 환불일 확인",
+          "공모가 확정 내역 확인",
+          "정정 공시 및 주관사 공지 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-12T11:50:12.030Z"
+    },
+    {
+      "key": "12ca560eca190510e25c57d5",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-제논",
+        "ipoId": "제논",
+        "companyName": "제논",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "제논은 청약 예정인 IPO 일정 확인 대상 기업입니다.",
+        "body": "제논은 일반투자자 대상 공모주 청약을 앞두고 있습니다. 12월 14일 일정을 기준으로 청약 진행 상황과 변경 여부를 원문에서 확인합니다.",
+        "points": [
+          "청약 일정 및 마감 시각 확인",
+          "정정 공시 및 변경 여부 확인",
+          "주관사 공지 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-12T11:50:17.215Z"
+    },
+    {
+      "key": "36bb1576402dedbfb94319c2",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-kte",
+        "ipoId": "KTE",
+        "companyName": "KTE",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "조선 및 방산용 전력제어 장비 기업 KTE.",
+        "body": "KTE는 조선·방산용 전력제어 장비 기업으로 기업공개(IPO)를 추진했으나 공모 철회 관련 보도가 확인됩니다. 원문 공시와 주관사 공지를 통한 일정 변경 여부 확인이 필요합니다.",
+        "points": [
+          "공모 철회 및 정정 공시 여부 확인",
+          "청약 일정 및 환불일 변경 여부 확인",
+          "주관사 공식 공지 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인",
+          "DART 일정"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-12T11:50:22.363Z"
+    },
+    {
+      "key": "199c16114131342772833ef4",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-피지티",
+        "ipoId": "피지티",
+        "companyName": "피지티",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "정밀화학 소재 전문기업 피지티 IPO 일정",
+        "body": "피지티는 청약 예정 단계이며, 12월 17일 청약 일정이 안내되었습니다. 주관사 공지와 증권신고서 정정 여부를 확인해야 합니다.",
+        "points": [
+          "청약일정 확인",
+          "환불일 확인",
+          "정정 공시 여부 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인",
+          "DART 일정"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-12T11:50:27.425Z"
     }
   ]
 }

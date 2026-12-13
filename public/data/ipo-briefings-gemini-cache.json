@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updatedAt": "2026-12-12T14:54:51.492Z",
+    "updatedAt": "2026-12-13T09:35:50.772Z",
     "source": "gemini-briefing-cache"
   },
   "items": [
@@ -3930,6 +3930,233 @@
         "model": null
       },
       "updatedAt": "2026-12-12T14:54:51.491Z"
+    },
+    {
+      "key": "05fef7edd80bc3309657ca53",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-엔키화이트햇",
+        "ipoId": "엔키화이트햇",
+        "companyName": "엔키화이트햇",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "상장",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "국내 오펜시브 보안 전문기업 엔키화이트햇의 상장 정보입니다.",
+        "body": "엔키화이트햇은 코스닥 상장을 완료했습니다. 공모자금은 AI 서버팜 구축과 연구개발, 해외시장 진출 등에 활용될 예정입니다.",
+        "points": [
+          "상장일 거래 내역 확인",
+          "공모가 및 자금 조달 내역 확인",
+          "원문 공시 및 주관사 공지 대조"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-13T09:35:04.429Z"
+    },
+    {
+      "key": "7e4c3438dc8d7de7955ba870",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-마더스제약",
+        "ipoId": "마더스제약",
+        "companyName": "마더스제약",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "상장",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "마더스제약은 제약 바이오 기업공개 시장에서 상장을 철회한 기업입니다.",
+        "body": "마더스제약은 상장 철회 관련 뉴스가 보도되었으며 공모 철회 배경과 진행 상황을 확인할 필요가 있습니다.",
+        "points": [
+          "상장 철회 관련 뉴스 확인",
+          "정정 공시 및 철회 신고서 확인",
+          "주관사 공지 사항 대조"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-13T09:35:09.326Z"
+    },
+    {
+      "key": "e3781ff2023aa9fe0a089548",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-다비오",
+        "ipoId": "다비오",
+        "companyName": "다비오",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "환불일",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "위성 및 항공 AI 공간데이터 기업 다비오 코스닥 상장",
+        "body": "다비오는 환불일 등 IPO 일정을 진행 중입니다. 정확한 일정과 변경 사항은 원문과 주관사 공지를 통해 확인이 필요합니다.",
+        "points": [
+          "환불일 12.14일정 확인",
+          "상장 일정 원문 확인",
+          "정정 공시 및 주관사 공지 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "환불일 12.14",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-13T09:35:14.624Z"
+    },
+    {
+      "key": "56d4e9bb5549edec5b268ffd",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-데스틴파워",
+        "ipoId": "데스틴파워",
+        "companyName": "데스틴파워",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 진행중",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "데스틴파워는 공모주 청약을 진행 중인 기업공개 추진 기업입니다",
+        "body": "데스틴파워는 12.11 기준으로 청약 진행중 단계이며, 12월 14일에 일반청약을 마무리하는 일정입니다. 관련 공시와 주관사 공지를 통한 상세 일정 확인이 필요합니다.",
+        "points": [
+          "일반청약 마감 일정 확인",
+          "환불일 및 상장일 일정 확인",
+          "정정 공시 및 주관사 공지 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인",
+          "DART 일정"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-13T09:35:19.568Z"
+    },
+    {
+      "key": "db093b7925de764f244f1d78",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-엠디에스코리아",
+        "ipoId": "엠디에스코리아",
+        "companyName": "엠디에스코리아",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "엠디에스코리아는 12월 14일 일반청약 일정이 예정된 기업입니다.",
+        "body": "엠디에스코리아는 12월 14일 청약이 진행되며 주관사는 미래에셋증권입니다. 상장 일정 및 변경 사항은 원문과 공시를 통해 확인이 필요합니다.",
+        "points": [
+          "12월 14일 청약 일정 확인",
+          "미래에셋증권 주관사 공지 확인",
+          "철회신고서 및 정정 공시 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-13T09:35:24.596Z"
+    },
+    {
+      "key": "b9ec589b24c7ceef5622bf4e",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-제논",
+        "ipoId": "제논",
+        "companyName": "제논",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "제논 기업공개 청약 예정 기업",
+        "body": "제논은 IPO 일정 확인 대상 기업으로 12월 14일 청약이 예정되어 있습니다. 원문 일정과 주관사 공지, 변경 여부를 함께 확인합니다.",
+        "points": [
+          "청약 일정 확인",
+          "환불일 확인",
+          "정정 공시 여부 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-13T09:35:35.628Z"
+    },
+    {
+      "key": "49b245c957de6ef6dd7d1582",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-kte",
+        "ipoId": "KTE",
+        "companyName": "KTE",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "조선 및 방산용 전력제어 장비 기업 KTE",
+        "body": "KTE는 기업공개(IPO)를 추진했으나 철회신고서를 제출하고 공모를 철회했습니다. 최근 공모 철회 배경과 관련 공시 내용을 확인해야 합니다.",
+        "points": [
+          "철회신고서 공시 내용 확인",
+          "향후 일정 변경 여부 확인",
+          "주관사 공지 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-13T09:35:45.582Z"
+    },
+    {
+      "key": "ab179380fefd6e48b61b02d5",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-피지티",
+        "ipoId": "피지티",
+        "companyName": "피지티",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "피지티는 청약 예정인 기업입니다.",
+        "body": "피지티는 청약 일정을 앞두고 있으며 12월 17일 일정을 기준으로 청약 관련 공시와 세부 일정을 확인할 필요가 있습니다.",
+        "points": [
+          "청약 일정 확인",
+          "환불일 확인",
+          "정정 공시 여부 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인",
+          "DART 일정"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-13T09:35:50.772Z"
     }
   ]
 }

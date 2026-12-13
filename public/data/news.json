@@ -1,11 +1,88 @@
 {
   "metadata": {
     "source": "search-api",
-    "updatedAt": "2026-12-12T11:49:55.779Z",
+    "updatedAt": "2026-12-13T09:35:03.058Z",
     "notice": "최신 IPO 관련 뉴스입니다.",
     "queryCount": 12
   },
   "items": [
+    {
+      "id": "22e86b9cde7875df",
+      "keyword": "피지티",
+      "companyName": "피지티",
+      "title": "다음주 다비오 코스닥 상장…올해 공모청약 마무리 수순",
+      "description": "다음주 국내 증시에는 위성·항공·드론 등을 활용한 AI 기반 공간데이터 기업 다비오가 상장한다. 오는 14일까지 기관투자자 수요예측을 진행하는 피지티를 끝으로 올해 IPO 시장은 마무리 수순을 밟는다. 공모청...",
+      "link": "https://n.news.naver.com/mnews/article/008/0005454585?sid=101",
+      "originallink": "https://www.mt.co.kr/stock/2026/12/13/2026121118030064998",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-13T06:00:00.000Z"
+    },
+    {
+      "id": "4bb01da5a4d84f05",
+      "keyword": "피지티",
+      "companyName": "피지티",
+      "title": "14일 공모주 청약 일정 몰린다…데스틴파워·제논·엠디에스코리아 공모...",
+      "description": "12월 셋째 주 기업공개(IPO) 시장에서는 공모주 청약과 신규 상장이 잇따른다. 데스틴파워가 14일 일반청약을 마무리하는 가운데 제논과 엠디에스코리아는 같은 날 청약에 돌입한다. 주 후반에는 피지티의 일반청약이...",
+      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635847",
+      "originallink": "https://www.cbci.co.kr/news/articleView.html?idxno=635847",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-13T05:50:00.000Z"
+    },
+    {
+      "id": "ec7baf085736c097",
+      "keyword": "마더스제약",
+      "companyName": "마더스제약",
+      "title": "공모 철회 바이오 속출…브리즈바이오에 쏠린 눈",
+      "description": "제공=브리즈바이오아델을 시작으로 이노보테라퓨틱스, 마더스제약까지 잇따라 상장을 철회하면서 제약·바이오 기업공개(IPO) 시장이 얼어붙고 있다. 공모 시장 침체로 제대로 된 기업가치를 평가받지 못할 것이라는...",
+      "link": "https://news.mtn.co.kr/article/2026121314440384334",
+      "originallink": "https://news.mtn.co.kr/article/2026121314440384334",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-13T05:46:00.000Z"
+    },
+    {
+      "id": "9213560d08e19540",
+      "keyword": "피지티",
+      "companyName": "피지티",
+      "title": "공모철회에 얼어붙은 IPO 시장…이번주 상장·수요예측 없이 4곳 청약만",
+      "description": "이번 주(12월 14~18일) 기업공개(IPO) 시장에서는 일반청약 일정만 진행될 예정이다. 국내 증시의 변동성이 이어지자 기대한 수준의 기업가치를 인정받기 어렵다고 보고 공모를 철회한 기업이 지난달 이후에만 9곳에...",
+      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449334",
+      "originallink": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449334",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-13T04:02:00.000Z"
+    },
+    {
+      "id": "9f511a2ae60d445b",
+      "keyword": "피지티",
+      "companyName": "피지티",
+      "title": "다비오 상장…제논·피지티 등 공모청약[증시캘린더]",
+      "description": "다음 주(12월 14~18일) 기업공개(IPO) 시장에서는 우리투자스팩1호와 다비오가 코스닥 상장에 나선다. 제논·엠디에스코리아·피지티 등은 일반투자자 대상 공모주 청약을 진행한다. 기관투자자 대상 수요예측에...",
+      "link": "https://n.news.naver.com/mnews/article/018/0006424423?sid=101",
+      "originallink": "https://www.edaily.co.kr/News/Read?newsId=01190646645678192&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-13T00:02:00.000Z"
+    },
+    {
+      "id": "ae87ceb1062867bf",
+      "keyword": "피지티",
+      "companyName": "피지티",
+      "title": "[이번주 IPO]12월 셋째 주 수요예측·청약 일정",
+      "description": "5%가 희망 공모가 밴드 상단 이상의 가격을 제시했다. 확정 공모가 기준 총 공모금액은 약 259억원, 상장... ◆피지티= 희망 공모가 밴드는 1만8000~2만원이다. 이에 따른 총 공모 예정 금액은 252억~280억원이다....",
+      "link": "https://n.news.naver.com/mnews/article/277/0005855534?sid=101",
+      "originallink": "https://view.asiae.co.kr/article/2026121210072858823",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-12T23:00:00.000Z"
+    },
+    {
+      "id": "e7571430f20612dd",
+      "keyword": "이나인페이",
+      "companyName": "이나인페이",
+      "title": "해킹 사고로 국내외 IPO 철회·연기… 기업 자금조달 변수 된 사이버보...",
+      "description": "이나인페이, 25억원 탈취 피해에 IPO 내년 1월로 연기 日 WHI홀딩스 상장 철회… 라쿠텐도 1조2000억원 규모... 당초 이달 7~11일로 예정됐던 기관투자자 대상 수요예측은 내년 1월 8~14일로, 일반투자자 대상 공모주 청약은...",
+      "link": "https://n.news.naver.com/mnews/article/366/0001211228?sid=105",
+      "originallink": "https://biz.chosun.com/it-science/ict/2026/12/13/OXFVKVX4HFG5ZGMMAF5S562UBM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-12T21:02:00.000Z"
+    },
     {
       "id": "682da13379e5b503",
       "keyword": "이나인페이",
@@ -19,10 +96,10 @@
     },
     {
       "id": "cda406d463ff87ac",
-      "keyword": "피지티",
-      "companyName": "피지티",
+      "keyword": "KTE",
+      "companyName": "KTE",
       "title": "[주간 IPO] 제논·엠디에스코리아 등 4곳 청약…다비오 등 2곳 상장",
-      "description": "다음 주(14~18일) 기업공개(IPO) 시장에서는 제논과 엠디에스코리아 등 4개 기업이 일반투자자 대상 청약을 진행한다. 다비오와 우리투자스팩1호는 코스닥 시장에 입성한다. 정밀화학 소재 전문기업 피지티는...",
+      "description": "상장 주관사는 미래에셋증권이다. 당초 같은 기간 일반청약에 나설 예정이었던 케이티이(KTE)는 전날 공모를 철회했다. 회사 측은 철회신고서를 통해 \"최근 회사의 가치를 적절히 평가받기 어려운 측면 등 제반...",
       "link": "https://www.etoday.co.kr/news/view/2659839",
       "originallink": "https://www.etoday.co.kr/news/view/2659839",
       "provider": "뉴스 검색",
@@ -63,25 +140,14 @@
     },
     {
       "id": "b4aebd0a68628618",
-      "keyword": "피지티",
-      "companyName": "피지티",
+      "keyword": "마더스제약",
+      "companyName": "마더스제약",
       "title": "'수요예측 부진' 다비오 상장⋯피지티·제논 일반청약 [IPO 돋보기]",
-      "description": "다음 주(14~18일) 기업공개(IPO) 시장에서는 다비오가 코스닥에 입성한다. 다비오는 저조한 수요예측 결과를 반영해 공모가를 희망밴드 하단보다 낮은 수준에서 확정했다. 피지티와 제논은 일반투자자 대상 공모주...",
+      "description": "다음 주(14~18일) 기업공개(IPO) 시장에서는 다비오가 코스닥에 입성한다. 다비오는 저조한 수요예측... 케이티이는 이노보테라퓨틱스·마더스제약에 이어 이달 들어 세 번째로 공모를 철회한 기업이 됐다.",
       "link": "https://n.news.naver.com/mnews/article/031/0001083420?sid=101",
       "originallink": "http://www.inews24.com/view/2036521",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-11T21:00:00.000Z"
-    },
-    {
-      "id": "03429e85ba81bcb2",
-      "keyword": "데스틴파워",
-      "companyName": "데스틴파워",
-      "title": "[데스틴파워 IPO] 혹한기 뚫었지만 공모가 하단 이하…반전 무기는 실적...",
-      "description": "제조기업 데스틴파워가 일반청약에 돌입한다. 상장을 철회하는 기업이 속출하는 혹한기 속에서도... 확정 공모가는 6000원으로 희망밴드(8000~1만1000원) 하단에 못 미치는 가격이다. 공모주식수도 220만주에서 200만주로...",
-      "link": "https://dealsite.co.kr/articles/174549",
-      "originallink": "https://dealsite.co.kr/articles/174549",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-11T10:52:00.000Z"
     },
     {
       "id": "1ae0c50b9e75c3ab",
@@ -95,33 +161,11 @@
       "publishedAt": "2026-12-11T08:56:00.000Z"
     },
     {
-      "id": "efd4d4c59c3a1edf",
-      "keyword": "엠디에스코리아",
-      "companyName": "엠디에스코리아",
-      "title": "[더벨][엠디에스코리아 IPO] 수요예측서 흥행, 공모가 상단 확정",
-      "description": "지난해 12월 코스닥에 상장한 삼진식품은 수요예측과 청약에서 흥행했지만 올해 5월 주가가 공모가 7600원을 밑돌았다. 엠디에스코리아는 이번 수요예측에서 주문의 95%가 밴드 상단에 몰리면서 우려를 덜어냈다....",
-      "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612111703169080108743",
-      "originallink": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612111703169080108743",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-11T08:32:00.000Z"
-    },
-    {
-      "id": "4dbaa21af5ab65fd",
-      "keyword": "엠디에스코리아",
-      "companyName": "엠디에스코리아",
-      "title": "시장 한파 뚫은 ‘식품 제조사’…공모주 수요예측 희비 엇갈려 [시그널...",
-      "description": "11일 투자은행(IB) 업계에 따르면 코스닥 기업공개(IPO)를 추진 중인 엠디에스코리아는 이날 공모가를 1만... 같은 날 공모가를 발표한 제논의 분위기는 사뭇 달랐다. 회사와 상장 주관사 삼성증권이 제시한 희망...",
-      "link": "https://n.news.naver.com/mnews/article/011/0004691965?sid=101",
-      "originallink": "https://www.sedaily.com/article/20125729?ref=naver",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-11T08:24:00.000Z"
-    },
-    {
       "id": "75933c71fdba1709",
-      "keyword": "다비오",
-      "companyName": "다비오",
+      "keyword": "엔키화이트햇",
+      "companyName": "엔키화이트햇",
       "title": "급락장에 환매청구 쏟아져…공모주서 발길 끊는 개미들 [시그널]",
-      "description": "청약자들은 상장일 기준으로 3개월 동안 공모가(1만 6400원)의 90% 수준인 1만 4760원에서 주관사에 환매를... 최근 한 달 동안 엠비디·유캐스트·엔키화이트햇·다비오·인터엑스 등 5곳이 일반 청약을 마무리한 가운데...",
+      "description": "지난달부터 수요예측 부진으로 상장을 철회한 종목은 9곳으로 2022년(13곳) 이후 가장 많았다. 최근 한 달 동안 공모가를 밴드 상단에서 결정한 기업은 엔키화이트햇·엠디에스코리아 등 2곳에 그쳤다. 그나마...",
       "link": "https://n.news.naver.com/mnews/article/011/0004691958?sid=101",
       "originallink": "https://www.sedaily.com/article/20125680?ref=naver",
       "provider": "뉴스 검색",
@@ -216,22 +260,11 @@
       "publishedAt": "2026-12-10T07:02:00.000Z"
     },
     {
-      "id": "44cd9714f7ca6772",
-      "keyword": "마더스제약",
-      "companyName": "마더스제약",
-      "title": "[마켓H] IPO 철회 기업 잇따라…내년 재도전도 '첩첩산중'",
-      "description": "12월에도 이노보테라퓨틱스와 마더스제약이 대열에 합류하면서 두 달 사이 8개 기업이 상장 계획을... 성장성, 공모가 적정성에 따라 흥행 여부가 갈릴 수 있기 때문이다. 결국 내년 IPO 시장에서는 상장 재개 기업이...",
-      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892725",
-      "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892725",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-10T05:54:00.000Z"
-    },
-    {
       "id": "530edc65ea2ef9a3",
-      "keyword": "이나인페이",
-      "companyName": "이나인페이",
+      "keyword": "태석광학",
+      "companyName": "태석광학",
       "title": "공모주 한파 속 인터엑스·다비오 상장 강행···엔키화이트햇이 변곡...",
-      "description": "공모 일정을 내년으로 미루는 IPO 기업도 잇따르고 있다. 씨아이에스케미칼, 태석광학, 범한메카텍, 이나인페이는 당초 이달 수요예측과 공모청약을 진행할 예정이었으나 내년 1월로 일정이 미뤄졌다. 인터엑스와...",
+      "description": "다비오가 공모가와 공모주식수를 줄이면서까지 코스닥 상장을 위한 일반청약을 강행하기로 결정했다.... 공모 일정을 내년으로 미루는 IPO 기업도 잇따르고 있다. 씨아이에스케미칼, 태석광학, 범한메카텍...",
       "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425671",
       "originallink": "https://www.sisajournal-e.com/news/articleView.html?idxno=425671",
       "provider": "뉴스 검색",
@@ -247,17 +280,6 @@
       "originallink": "https://www.mediapen.com/news/view/1143525",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-09T05:34:00.000Z"
-    },
-    {
-      "id": "9b454dee1fce631e",
-      "keyword": "KTE",
-      "companyName": "KTE",
-      "title": "구본승 KTE 대표, \"해상과 육상을 동시에…글로벌 전력제어 시장 공략\"",
-      "description": "\" 구본승 케이티이(KTE) 대표이사는 8일 열린 기업공개(IPO)기자간담회에서 케이티이의 주요사업과... 다음 주 HD현대와 함께 페루를 찾아 현지 협력을 추진할 예정이다. 이번 상장에서 281만 6000주를 공모한다. 희망...",
-      "link": "https://www.newstopkorea.com/ko-kr/articles/49591",
-      "originallink": "https://www.newstopkorea.com/ko-kr/articles/49591",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-08T07:10:00.000Z"
     },
     {
       "id": "eed941a80ced8aef",

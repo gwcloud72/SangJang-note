@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updatedAt": "2026-12-13T13:35:24.537Z",
+    "updatedAt": "2026-12-14T09:59:45.179Z",
     "source": "gemini-briefing-cache"
   },
   "items": [
@@ -4160,6 +4160,231 @@
         "model": null
       },
       "updatedAt": "2026-12-13T13:35:24.537Z"
+    },
+    {
+      "key": "9aacc8344b03d6aae6bdd2e6",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-엔키화이트햇",
+        "ipoId": "엔키화이트햇",
+        "companyName": "엔키화이트햇",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "상장",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "국내 오펜시브 보안 전문기업 엔키화이트햇 코스닥 상장",
+        "body": "엔키화이트햇은 코스닥에 상장 완료된 오펜시브 보안 전문기업입니다. 12월 1일 공모주 청약과 3월 23일 상장 일정이 안내된 바 있어 관련 공시와 원문을 확인해야 합니다.",
+        "points": [
+          "상장일 및 청약 일정 확인",
+          "뉴스 기사 및 공시 원문 대조",
+          "주관사 공지 및 정정 사항 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인",
+          "DART 공시"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-14T09:58:41.711Z"
+    },
+    {
+      "key": "3393f8f3d8685ac4b6dac2b5",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-마더스제약",
+        "ipoId": "마더스제약",
+        "companyName": "마더스제약",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "상장",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "마더스제약은 IPO 일정 확인 대상 기업입니다.",
+        "body": "마더스제약은 상장 철회 관련 보도가 확인되며, 관련 공시 및 주관사 일정을 통해 변경 사항을 검토해야 합니다.",
+        "points": [
+          "상장 철회 관련 보도 확인",
+          "정정 공시 및 주관사 공지 확인",
+          "원문 일정 및 변경 여부 대조"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-14T09:58:46.108Z"
+    },
+    {
+      "key": "eca03402e54d3ad623d4b822",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-다비오",
+        "ipoId": "다비오",
+        "companyName": "다비오",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "환불일",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "인공지능 영상 분석 기업 다비오의 코스닥 상장 관련 IPO 일정 확인",
+        "body": "다비오는 코스닥 상장을 진행 중이며 12월 14일 환불일 단계입니다. 원문 일정과 세부 공시 내용을 함께 확인하시기 바랍니다.",
+        "points": [
+          "환불일 12.14 일정 확인",
+          "상장 일정 원문 확인",
+          "주관사 공지 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인",
+          "환불일 12.14"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-14T09:59:09.123Z"
+    },
+    {
+      "key": "a86bd53e0c9f2b36524fd075",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-데스틴파워",
+        "ipoId": "데스틴파워",
+        "companyName": "데스틴파워",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 진행중",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "전력변환장치 전문기업 데스틴파워 일반투자자 대상 공모 청약 진행",
+        "body": "전력변환장치 전문기업 데스틴파워는 코스닥 상장을 위한 일반투자자 대상 공모 청약을 진행 중입니다. 공모자금은 생산시설 증설 등에 투입될 예정입니다.",
+        "points": [
+          "일반투자자  …",
+          "공모가 및 총 공모금액 관련 공시 내용 확인",
+          "생산시설 증설 등 공모자금 사용 계획 원문 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-14T09:59:18.716Z"
+    },
+    {
+      "key": "a7081342e436fc026def4491",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-엠디에스코리아",
+        "ipoId": "엠디에스코리아",
+        "companyName": "엠디에스코리아",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 진행중",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "엠디에스코리아는 현재 청약 진행중 단계에 있는 기업공개 일정 확인 대상 기업입니다",
+        "body": "엠디에스코리아는 12월 14일 기준으로 청약 진행중 단계이며 청약 일정과 변경 여부를 함께 확인해야 합니다",
+        "points": [
+          "청약 일정 확인",
+          "정정 공시 여부 확인",
+          "주관사 공지 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-14T09:59:23.780Z"
+    },
+    {
+      "key": "b7c73f84e6ecace4e2a8d2ca",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-제논",
+        "ipoId": "제논",
+        "companyName": "제논",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 진행중",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "생성형 AI 솔루션 기업 제논 코스닥 상장 공모주 청약 진행",
+        "body": "생성형 AI 솔루션 기업 제논은 12월 14일부터 15일까지 코스닥 상장을 위한 일반투자자 대상 공모주 청약을 진행하며 공모가는 8000원으로 확정되었습니다.",
+        "points": [
+          "일반투자자 대상 공모주 청약 일정 확인",
+          "수요예측 결과 및 확정 공모가 확인",
+          "주관사인 삼성증권 공지 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인",
+          "DART 일정"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-14T09:59:33.251Z"
+    },
+    {
+      "key": "cf19b9afdac0ab3ca666b462",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-kte",
+        "ipoId": "KTE",
+        "companyName": "KTE",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 진행중",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "선박 파워제어 솔루션 기업 KTE IPO",
+        "body": "KTE는 14일부터 15일까지 청약을 예정했으나 기관투자자 수요 부진으로 공모를 철회하거나 미룬 기업 중 하나입니다. 현재 IPO 단계와 일정을 원문에서 확인해야 합니다.",
+        "points": [
+          "청약 일정 변경 여부 확인",
+          "기관투자자 수요예측 결과 확인",
+          "정정 공시 및 주관사 공지 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-14T09:59:39.786Z"
+    },
+    {
+      "key": "25b23e8b0caff7407fae4299",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-피지티",
+        "ipoId": "피지티",
+        "companyName": "피지티",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "배터리 소재 기업 피지티 기업공개 청약 예정",
+        "body": "피지티는 SK온 등과 장기공급계약을 맺은 전해질 소재기업으로, 12월 17일 청약 일정을 앞두고 관련 공시와 주관사 안내를 통해 진행 단계를 확인해야 합니다.",
+        "points": [
+          "12월 17일 청약 일정 확인",
+          "SK온 장기공급계약 관련 원문 확인",
+          "주관사 공지를 통한 청약 세부사항 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-14T09:59:45.178Z"
     }
   ]
 }

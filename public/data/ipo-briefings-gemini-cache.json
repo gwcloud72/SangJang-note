@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updatedAt": "2026-12-15T19:39:00.535Z",
+    "updatedAt": "2026-12-16T09:49:15.058Z",
     "source": "gemini-briefing-cache"
   },
   "items": [
@@ -4563,6 +4563,152 @@
         "model": null
       },
       "updatedAt": "2026-12-15T19:39:00.535Z"
+    },
+    {
+      "key": "bf810f2a39cd610f6a5af791",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-엔키화이트햇",
+        "ipoId": "엔키화이트햇",
+        "companyName": "엔키화이트햇",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "상장",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "엔키화이트햇은 코스닥 상장을 완료한 모의해킹 기업입니다.",
+        "body": "엔키화이트햇은 코스닥에 상장하여 관련 절차를 마쳤습니다. 상장 이후의 주가 흐름과 관련 공시 내용을 확인할 수 있습니다.",
+        "points": [
+          "상장일 관련 공시 확인",
+          "보호예수 물량 확인",
+          "원문 공시 대조"
+        ],
+        "sourceLabels": [
+          "DART 일정",
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-16T09:48:46.676Z"
+    },
+    {
+      "key": "6dd09647588fe003b12c8359",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-마더스제약",
+        "ipoId": "마더스제약",
+        "companyName": "마더스제약",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "상장",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "마더스제약은 기업공개 절차를 진행 중인 제약 기업입니다.",
+        "body": "마더스제약은 관련 보도에 따르면 공모 철회 관련 내용이 확인되며, 세부 일정과 변경 여부에 대한 원문 확인이 필요합니다.",
+        "points": [
+          "상장 관련 공시 및 일정 변경 여부 확인",
+          "주관사 공지 및 원문 확인",
+          "뉴스 검색을 통한 철회 관련 보도 내용 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인",
+          "DART 일정"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-16T09:48:56.057Z"
+    },
+    {
+      "key": "6602c14d61bed3b8497b88ec",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-태석광학",
+        "ipoId": "태석광학",
+        "companyName": "태석광학",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "태석광학은 IPO 일정을 진행 중인 기업입니다.",
+        "body": "태석광학은 청약 일정이 예정되어 있으며, 공모 일정 변경 여부와 관련 공시를 확인해야 합니다.",
+        "points": [
+          "청약 일정 확인",
+          "환불일 확인",
+          "정정 공시 여부 확인"
+        ],
+        "sourceLabels": [
+          "DART 일정",
+          "환불일 01.21",
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-16T09:48:59.542Z"
+    },
+    {
+      "key": "7331ab91c42738639f64e003",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-이나인페이",
+        "ipoId": "이나인페이",
+        "companyName": "이나인페이",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "해외송금업체 이나인페이 청약 예정",
+        "body": "이나인페이는 청약 예정 단계이며 01.19 청약 일정을 앞두고 있습니다. 공모가 관련 리서치 보고서 의견과 정정 공시 및 주관사 일정을 함께 확인해야 합니다.",
+        "points": [
+          "01.19 청약 일정 확인",
+          "공모가 관련 뉴스 및 보고서 내용 확인",
+          "정정 공시 및 주관사 공지 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-16T09:49:10.226Z"
+    },
+    {
+      "key": "3567d2ce4f32c828a1391a1b",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-씨아이에스케미칼",
+        "ipoId": "씨아이에스케미칼",
+        "companyName": "씨아이에스케미칼",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "씨아이에스케미칼은 코스닥 상장을 추진 중인 기업입니다.",
+        "body": "씨아이에스케미칼은 코스닥 상장을 위한 공모 일정을 진행하고 있으며 01.21 청약이 예정되어 있습니다.",
+        "points": [
+          "청약 일정 변경 여부 확인",
+          "환불일 01.26 일정 확인",
+          "주관사 공지 확인"
+        ],
+        "sourceLabels": [
+          "DART 일정",
+          "환불일 01.26",
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-16T09:49:15.057Z"
     }
   ]
 }

@@ -1,18 +1,51 @@
 {
   "metadata": {
     "source": "search-api",
-    "updatedAt": "2026-12-16T09:48:41.124Z",
+    "updatedAt": "2026-12-17T02:43:32.219Z",
     "notice": "최신 IPO 관련 뉴스입니다.",
     "queryCount": 10
   },
   "items": [
     {
-      "id": "a8d7e8ec65126f8b",
+      "id": "43b48ec10c62c1c9",
+      "keyword": "엔키화이트햇",
+      "companyName": "엔키화이트햇",
+      "title": "SV인베스트먼트 엔키화이트햇 15.3배 회수 635억 확보",
+      "description": "지난달에만 기관 수요예측 부진으로 공모를 철회한 기업이 6곳에 달하며, 상장에 성공하더라도 주가가 공모가를 밑돌면서 기존 재무적투자자(FI)들이 지분 매각에 어려움을 겪는 사례도 적지 않다. 엔키화이트햇...",
+      "link": "https://www.newstopkorea.com/ko-kr/articles/49785",
+      "originallink": "https://www.newstopkorea.com/ko-kr/articles/49785",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-17T01:54:00.000Z"
+    },
+    {
+      "id": "bf2b22769589a660",
+      "keyword": "피지티",
+      "companyName": "피지티",
+      "title": "'올해 마지막 공모주' 피지티, 수요예측 부진에 IPO 연기",
+      "description": "올해 마지막 공모주로 주목받았던 피지티가 기관투자자 대상 수요예측에서 기대에 미치지 못하는 성과를... 대형 IPO도 점차 가시화되고 있다. 대어급 상장에 따른 공모 시장의 점진적 회복을 기대할 만하다\"고 설명했다....",
+      "link": "https://n.news.naver.com/mnews/article/003/0014389282?sid=101",
+      "originallink": "https://www.newsis.com/view/NISX20261217_0003912458",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-17T01:54:00.000Z"
+    },
+    {
+      "id": "170abe3cfdbaf061",
+      "keyword": "범한메카텍",
+      "companyName": "범한메카텍",
+      "title": "[하우스 키맨] 올해 수수료 22억, 실권주 인수 20억 물린 유진증권 IPO",
+      "description": "넘어간 범한메카텍은 기대 요인으로 꼽힌다. 다만 상장 건수와 공모 규모에 비례하는 수수료 구조를 감안하면 단기간에 수익성을 획기적으로 개선하기는 쉽지 않다는 평가다. 유진투자증권은 IPO 사업을 단기...",
+      "link": "https://dealsite.co.kr/articles/174767",
+      "originallink": "https://dealsite.co.kr/articles/174767",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-16T23:04:00.000Z"
+    },
+    {
+      "id": "caa6e9858eb85208",
       "keyword": "마더스제약",
       "companyName": "마더스제약",
       "title": "상장 미루고 임상중단까지…위기의 바이오",
       "description": "공모주 시장 침체로 기업공개(IPO)를 자진 철회하는 등 상장을 연기한 제약·바이오 기업의 고심이 깊어지고... 이노보테라퓨틱스와 마더스제약도 이달 잇달아 공모를 철회했다. 이노보테라퓨틱스는 대웅제약에 신약...",
-      "link": "https://n.news.naver.com/mnews/article/015/0005366528?sid=105",
+      "link": "https://n.news.naver.com/mnews/article/015/0005366528?sid=101",
       "originallink": "https://www.hankyung.com/article/2026121644841",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-16T08:34:00.000Z"
@@ -161,17 +194,6 @@
       "publishedAt": "2026-12-14T08:10:00.000Z"
     },
     {
-      "id": "64f1d0c659aeb813",
-      "keyword": "피지티",
-      "companyName": "피지티",
-      "title": "오늘의 프리미엄9 콘텐츠 다이제스트(12월 14일)",
-      "description": "원문 링크 AI 플랫폼·간편식·배터리 소재 출격…연말 공모주 3사 ‘옥석 가리기’ 연말 기업공개(IPO) 시장에서 AI 소프트웨어와 식품, 배터리 소재 등 서로 다른 산업에 속한 기업들이 상장을 추진하고 있다. 기업용...",
-      "link": "https://n.news.naver.com/mnews/article/015/0005365484?sid=101",
-      "originallink": "https://www.hankyung.com/article/202612148947i",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-14T07:19:00.000Z"
-    },
-    {
       "id": "ed606b3c2ad52c56",
       "keyword": "엔키화이트햇",
       "companyName": "엔키화이트햇",
@@ -216,17 +238,6 @@
       "publishedAt": "2026-12-13T19:48:00.000Z"
     },
     {
-      "id": "fef156f5c18950db",
-      "keyword": "범한메카텍",
-      "companyName": "범한메카텍",
-      "title": "[공모주 일정]제논·엠디에스코리아·피지티 등 4곳 청약",
-      "description": "범한메카텍 내년으로 연기 연말을 앞두고 기업공개(IPO) 시장의 한파가 이어지고 있다. 기관투자자들의 수요 부진으로 상장 계획을 철회하거나 공모 일정을 내년으로 미루는 기업도 잇따르고 있다. 이번 주(14~18일)...",
-      "link": "http://www.kjdaily.com/article.php?aid=1797174307695204276",
-      "originallink": "http://www.kjdaily.com/article.php?aid=1797174307695204276",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-13T15:12:00.000Z"
-    },
-    {
       "id": "dc0e03ad49ae9557",
       "keyword": "제이앤티지",
       "companyName": "제이앤티지",
@@ -260,17 +271,6 @@
       "publishedAt": "2026-12-11T08:10:00.000Z"
     },
     {
-      "id": "0d6c2c322f6fc7eb",
-      "keyword": "엔키화이트햇",
-      "companyName": "엔키화이트햇",
-      "title": "엔키화이트햇 상장 첫날 239% 급등…FI들 ‘함박웃음’",
-      "description": "국내 오펜시브(공격형) 보안 전문기업 엔키화이트햇이 연말 기업공개(IPO) 시장의 한파를 뚫고 코스닥 상장 첫날 239% 넘게 급등했다. 공모가의 3.4배 수준으로 거래를 마치면서 초기 재무적투자자(FI)들이 두...",
-      "link": "https://www.newstopkorea.com/ko-kr/articles/49675",
-      "originallink": "https://www.newstopkorea.com/ko-kr/articles/49675",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-11T07:36:00.000Z"
-    },
-    {
       "id": "27a2b7dc65e051f2",
       "keyword": "제이앤티지",
       "companyName": "제이앤티지",
@@ -291,17 +291,6 @@
       "originallink": "http://www.the-biz.co.kr/news/articleView.html?idxno=733228",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-10T23:22:00.000Z"
-    },
-    {
-      "id": "75a7934ea04f0a00",
-      "keyword": "제이앤티지",
-      "companyName": "제이앤티지",
-      "title": "올해 신규 상장사 87% 공모가 하회…공모 철회·연기 잇따라",
-      "description": "에스에프씨, 제이앤티지, 씨앤엠 등 8곳이다. 희망 공모가 하단 기준 4640억원 규모에 달한다. 상장을 강행하는 기업들도 몸값을 낮췄다. 이번 주 일반청약을 진행하는 다비오는 희망 공모가 밴드(1만2300~1만6600원)...",
-      "link": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612101402384500807",
-      "originallink": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612101402384500807",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-10T07:02:00.000Z"
     },
     {
       "id": "cdabcc851cff7ad2",

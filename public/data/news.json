@@ -1,11 +1,55 @@
 {
   "metadata": {
     "source": "search-api",
-    "updatedAt": "2026-12-17T02:43:32.219Z",
+    "updatedAt": "2026-12-18T02:00:15.920Z",
     "notice": "최신 IPO 관련 뉴스입니다.",
     "queryCount": 10
   },
   "items": [
+    {
+      "id": "d86fd20c946a421a",
+      "keyword": "피지티",
+      "companyName": "피지티",
+      "title": "피지티, 수요예측 부진에 IPO 철회 대신 몸값 낮춰 내년 재도전",
+      "description": "이차전지 전해질 소재 기업 피지티가 코스닥 상장을 위한 공모 일정을 내년 1월로 미뤘다. 기관 수요예측에서 원하는 몸값을 인정받지 못하자 공모가 범위를 낮춰 다시 투자자를 찾기로 했다. 공모를 철회하지...",
+      "link": "https://n.news.naver.com/mnews/article/015/0005367230?sid=101",
+      "originallink": "https://www.hankyung.com/article/202612175781r",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-18T01:02:00.000Z"
+    },
+    {
+      "id": "a42d75077c74defe",
+      "keyword": "엔키화이트햇",
+      "companyName": "엔키화이트햇",
+      "title": "[박정식의 국내 주식시황] 美 반도체 다시 달린다…코스피 5200선 넘어 상...",
+      "description": "다만 상장 시기와 기업가치, 공모 규모는 확정되지 않았다. 최근 AI 기업들의 수익성과 대규모 투자 부담에... 연이은 해킹 사고에 따른 보안 수요 확대 기대감에 라온시큐어와 안랩, 엔키화이트햇 등 정보보안 관련주도...",
+      "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307377",
+      "originallink": "https://www.newsquest.co.kr/news/articleView.html?idxno=307377",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-17T22:58:00.000Z"
+    },
+    {
+      "id": "763ee8d6facdcb59",
+      "keyword": "엔키화이트햇",
+      "companyName": "엔키화이트햇",
+      "title": "벤처펀드 72조 시대, 좁아진 IPO 회수 통로…SV인베의 ‘잭팟’",
+      "description": "기업공개(IPO) 시장 위축으로 주요 회수 통로가 좁아지면서 투자와 회수, 재투자로 이어지는 벤처투자... 지난 11일 코스닥에 입성한 엔키화이트햇은 상장 첫날 공모가 1만6500원 대비 239.39% 상승한 5만6000원에 거래를...",
+      "link": "https://www.kukinews.com/article/view/kuk202612170175?mtm_campaign=naver",
+      "originallink": "https://www.kukinews.com/article/view/kuk202612170175?mtm_campaign=naver",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-17T21:02:00.000Z"
+    },
+    {
+      "id": "447a1542ca5ea483",
+      "keyword": "피지티",
+      "companyName": "피지티",
+      "title": "피지티, 공모 철회 대신 수요예측 재도전···1월 공모주는 '패자부활전...",
+      "description": "◇ 1월은 공모주 패자부활전···상장해야 하는 IPO기업들 피지티의 공모 일정 연기로 올해 일반기업 공모주 청약도 마무리됐다. 이달 일반청약을 예정했던 일반기업 14곳 가운데 실제 청약을 진행한 곳은 6곳에...",
+      "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425849",
+      "originallink": "https://www.sisajournal-e.com/news/articleView.html?idxno=425849",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-17T07:12:00.000Z"
+    },
     {
       "id": "43b48ec10c62c1c9",
       "keyword": "엔키화이트햇",
@@ -140,10 +184,10 @@
     },
     {
       "id": "922c350dcebfc0f1",
-      "keyword": "이나인페이",
-      "companyName": "이나인페이",
+      "keyword": "제이앤티지",
+      "companyName": "제이앤티지",
       "title": "연말 미룬 IPO 내년으로…‘재수생’ 가세에 공모 경쟁 예고",
-      "description": "기관 수요예측을 마치고도 공모를 철회한 기업들의 재도전이 이어지면 새해 상장 후보들과 수요 확보... 공모 일정을 내년으로 순연한 곳도 있다. 해외송금업체 이나인페이는 당초 이달 16~17일 예정했던 일반청약을 내년...",
+      "description": "이노보테라퓨틱스는 내년 1월 주관사와 협의해 구체적인 일정을 정하고 상장을 재추진할 계획이다. 제이앤티지와 씨앤엠, 아델, 케이엠에프 등도 내년 초 공모 재개를 검토한다. 다만 마더스제약은 시장 여건과 기업가치...",
       "link": "https://www.etoday.co.kr/news/view/2660578",
       "originallink": "https://www.etoday.co.kr/news/view/2660578",
       "provider": "뉴스 검색",
@@ -159,39 +203,6 @@
       "originallink": "https://www.news1.kr/industry/sb-founded/6386015",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-14T22:31:00.000Z"
-    },
-    {
-      "id": "68c77d0955646f80",
-      "keyword": "마더스제약",
-      "companyName": "마더스제약",
-      "title": "설렜던 공모, 반년 뒤엔 공포…새내기주 ‘역대급 악몽’",
-      "description": "마치고도 공모를 철회한 기업만 아델·마더스제약 등 8곳에 이른다. 이들이 공모로 조달하려던 자금은... 흥국증권은 내년 국내 IPO 공모 규모를 올해(3조3000억원)의 2.3배인 7조6000억원으로 전망했다. 이미 상장예비심사...",
-      "link": "https://n.news.naver.com/mnews/article/025/0003572473?sid=101",
-      "originallink": "https://www.joongang.co.kr/article/25487486",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-14T15:02:00.000Z"
-    },
-    {
-      "id": "3400d531ea9b5712",
-      "keyword": "피지티",
-      "companyName": "피지티",
-      "title": "아스트라제네카, 100억달러 M&A [한경 프리미엄9 TODAY]",
-      "description": "연말 공모주 3사 ‘옥석 가리기’ 연말 기업공개(IPO) 시장에서 인공지능(AI) 소프트웨어, 식품, 배터리 소재... 전해질 소재기업 피지티는 SK온 등과 장기공급계약을 맺었다. 아스트라제네카, 100억弗 M&A 글로벌...",
-      "link": "https://n.news.naver.com/mnews/article/015/0005365546?sid=101",
-      "originallink": "https://www.hankyung.com/article/2026121493591",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-14T09:03:00.000Z"
-    },
-    {
-      "id": "b6ed9ea467acf0ff",
-      "keyword": "피지티",
-      "companyName": "피지티",
-      "title": "삼성증권, AI 기업 제논 IPO 주관…공모주 청약 진행",
-      "description": "삼성증권이 생성형 인공지능(AI) 솔루션 기업 제논의 상장을 주관한다. 제논은 일반투자자 대상 공모주... 이번 주 IPO 시장, 청약·상장 일정 이어져 이번 주 IPO 시장에서는 제논 외에도 엠디에스코리아와 피지티...",
-      "link": "https://www.ezyeconomy.com/news/articleView.html?idxno=242838",
-      "originallink": "https://www.ezyeconomy.com/news/articleView.html?idxno=242838",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-14T08:10:00.000Z"
     },
     {
       "id": "ed606b3c2ad52c56",
@@ -227,17 +238,6 @@
       "publishedAt": "2026-12-13T22:00:00.000Z"
     },
     {
-      "id": "467ad353da64a02e",
-      "keyword": "범한메카텍",
-      "companyName": "범한메카텍",
-      "title": "[IPO 워치] 다비오 코스닥 입성…제논·엠디에스코리아 등 4곳 청약",
-      "description": "[사진=챗GPT] [뉴스투데이=염보라 기자] 12월 셋째 주(14~18일) 기업공개(IPO) 시장에서는 공간정보 인공지능... 해외송금 서비스 기업 이나인페이와 에너지 플랜트 기자재 전문기업 범한메카텍은 공모 일정을 내년...",
-      "link": "https://www.news2day.co.kr/article/20261213500040",
-      "originallink": "https://www.news2day.co.kr/article/20261213500040",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-13T19:48:00.000Z"
-    },
-    {
       "id": "dc0e03ad49ae9557",
       "keyword": "제이앤티지",
       "companyName": "제이앤티지",
@@ -258,28 +258,6 @@
       "originallink": "https://www.sedaily.com/article/20125762?ref=naver",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-11T08:56:00.000Z"
-    },
-    {
-      "id": "75933c71fdba1709",
-      "keyword": "엔키화이트햇",
-      "companyName": "엔키화이트햇",
-      "title": "급락장에 환매청구 쏟아져…공모주서 발길 끊는 개미들 [시그널]",
-      "description": "지난달부터 수요예측 부진으로 상장을 철회한 종목은 9곳으로 2022년(13곳) 이후 가장 많았다. 최근 한 달 동안 공모가를 밴드 상단에서 결정한 기업은 엔키화이트햇·엠디에스코리아 등 2곳에 그쳤다. 그나마...",
-      "link": "https://n.news.naver.com/mnews/article/011/0004691958?sid=101",
-      "originallink": "https://www.sedaily.com/article/20125680?ref=naver",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-11T08:10:00.000Z"
-    },
-    {
-      "id": "27a2b7dc65e051f2",
-      "keyword": "제이앤티지",
-      "companyName": "제이앤티지",
-      "title": "코스닥 중소형주 침체에 공모 철회 속출…IPO 시장 급랭",
-      "description": "뒤 공모를 철회한 기업은 총 8곳이다. 제이앤티지, 씨앤엠, 에스에프씨, 아델, 케이엠에프... 이에 따라 향후 IPO 주관 경쟁에서도 높은 기업가치 제시뿐 아니라 공모 구조 설계와 기관투자자 수요 확보, 상장 이후 주가...",
-      "link": "https://n.news.naver.com/mnews/article/243/0000107032?sid=101",
-      "originallink": "https://economist.co.kr/article/view/ecn202612100027",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-11T00:00:00.000Z"
     },
     {
       "id": "018da277fe5bbc11",
@@ -316,25 +294,14 @@
     },
     {
       "id": "4fbacf7587687374",
-      "keyword": "씨아이에스케미칼",
-      "companyName": "씨아이에스케미칼",
+      "keyword": "태석광학",
+      "companyName": "태석광학",
       "title": "연말 IPO 한파에 공모 철회 속출…기업 자금조달 '빨간불'",
-      "description": "이 가운데 씨아이에스케미칼은 공모 일정 변경과 함께 희망 공모가 범위를 기존 5400~6800원에서 5000~6000원으로 낮췄다. 상장 시기를 늦추는 데 그치지 않고 기업가치에 대한 눈높이도 조정한 것이다. 증권가에서는 공모주...",
+      "description": "범한메카텍과 태석광학, 씨아이에스케미칼 등은 당초 연내 진행하려던 공모 일정을 내년 1월로 미뤘다. 이... 다만 내년에는 대형 기업들의 상장 추진이 IPO 시장의 분위기를 바꿀 수 있다는 기대도 나온다. 무신사와...",
       "link": "https://www.mediapen.com/news/view/1143525",
       "originallink": "https://www.mediapen.com/news/view/1143525",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-09T05:34:00.000Z"
-    },
-    {
-      "id": "eed941a80ced8aef",
-      "keyword": "태석광학",
-      "companyName": "태석광학",
-      "title": "[더벨][IPO 모니터] 범한메카텍 수요예측 연기, 연초 공모주 공급 확대 ...",
-      "description": "상장 준비 기업들의 공모 철회가 잇따르는 가운데 최대 2400억원대 공모를 추진하던 범한메카텍까지 일정... 이 기업들은 대부분 내년 IPO 일정을 재개한다는 구상이다. 태석광학은 범한메카텍과 마찬가지로...",
-      "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612071653331520101456",
-      "originallink": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612071653331520101456",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-07T22:02:00.000Z"
     },
     {
       "id": "916dffe93ed79998",

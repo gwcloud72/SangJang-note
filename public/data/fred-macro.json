@@ -1,8 +1,8 @@
 {
   "metadata": {
     "source": "FRED",
-    "updatedAt": "2026-12-17T02:44:07.182Z",
-    "generatedAt": "2026-12-17T02:44:07.182Z",
+    "updatedAt": "2026-12-18T02:00:45.744Z",
+    "generatedAt": "2026-12-18T02:00:45.744Z",
     "seriesCount": 4
   },
   "items": [
@@ -119,17 +119,13 @@
       "seriesId": "DGS10",
       "koreanName": "미국 10년물 국채금리",
       "unit": "%",
-      "latestDate": "2026-12-15",
-      "latestValue": 4.84,
-      "previousDate": "2026-12-14",
-      "previousValue": 4.86,
-      "change": -0.02,
-      "changeRate": -0.41,
+      "latestDate": "2026-12-16",
+      "latestValue": 4.9,
+      "previousDate": "2026-12-15",
+      "previousValue": 4.84,
+      "change": 0.06,
+      "changeRate": 1.24,
       "observations": [
-        {
-          "date": "2026-11-10",
-          "value": 4.98
-        },
         {
           "date": "2026-11-12",
           "value": 5.1
@@ -221,6 +217,10 @@
         {
           "date": "2026-12-15",
           "value": 4.84
+        },
+        {
+          "date": "2026-12-16",
+          "value": 4.9
         }
       ]
     },

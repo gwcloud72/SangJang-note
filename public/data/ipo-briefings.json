@@ -1,11 +1,11 @@
 {
   "metadata": {
     "source": "gemini-briefings-mixed",
-    "generatedAt": "2026-12-18T05:36:10.660Z",
+    "generatedAt": "2026-12-18T12:58:54.116Z",
     "model": "gemini-2.5-flash",
     "itemCount": 8,
-    "geminiUsed": 4,
-    "cacheUsed": 3,
+    "geminiUsed": 1,
+    "cacheUsed": 7,
     "policy": "회사 설명, IPO 단계, 일정, 경쟁률 뉴스 언급, 원문 확인 포인트만 표시합니다. 투자 판단 표현은 제외합니다."
   },
   "items": [
@@ -29,7 +29,7 @@
         "주관사 확인"
       ],
       "competition": null,
-      "generatedBy": "gemini",
+      "generatedBy": "gemini-cache",
       "model": "gemini-2.5-flash"
     },
     {
@@ -53,7 +53,7 @@
         "주관사 확인"
       ],
       "competition": null,
-      "generatedBy": "gemini",
+      "generatedBy": "gemini-cache",
       "model": "gemini-2.5-flash"
     },
     {
@@ -112,12 +112,12 @@
       "ipoStage": "청약 예정",
       "underwriter": "주관사 확인",
       "basisTimeLabel": "오늘 09:30 기준",
-      "oneLine": "IPO 일정 확인 대상 기업",
-      "body": "제이앤티지는 IPO 일정 확인 대상 기업입니다. 01.13 일정 기준으로 청약 시작 전 일정이라 원문 일정, 환불일 01.18, 변경 여부를 함께 확인합니다.",
+      "oneLine": "제이앤티지는 IPO 일정 확인 대상 기업입니다.",
+      "body": "제이앤티지는 01.13 청약 예정이며 환불일은 01.18입니다. 주관사 확인을 통해 세부 일정을 확인할 수 있습니다.",
       "points": [
-        "청약 시작·마감일 확인",
-        "환불일 확인",
-        "정정 공시 여부 확인"
+        "청약 일정 및 환불일 01.18 확인",
+        "주관사 공지 및 정정 공시 확인",
+        "뉴스 검색을 통한 상장 추진 동향 확인"
       ],
       "sourceLabels": [
         "DART 일정",
@@ -126,8 +126,8 @@
         "주관사 확인"
       ],
       "competition": null,
-      "generatedBy": "local-rules",
-      "model": null
+      "generatedBy": "gemini",
+      "model": "gemini-2.5-flash"
     },
     {
       "id": "briefing-태석광학",
@@ -150,7 +150,7 @@
         "주관사 확인"
       ],
       "competition": null,
-      "generatedBy": "gemini",
+      "generatedBy": "gemini-cache",
       "model": "gemini-2.5-flash"
     },
     {
@@ -174,7 +174,7 @@
         "주관사 공지"
       ],
       "competition": null,
-      "generatedBy": "gemini",
+      "generatedBy": "gemini-cache",
       "model": "gemini-2.5-flash"
     },
     {

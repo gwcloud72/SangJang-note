@@ -1,11 +1,66 @@
 {
   "metadata": {
     "source": "search-api",
-    "updatedAt": "2026-12-18T02:00:15.920Z",
+    "updatedAt": "2026-12-19T01:42:40.784Z",
     "notice": "최신 IPO 관련 뉴스입니다.",
     "queryCount": 10
   },
   "items": [
+    {
+      "id": "50c6c98820915087",
+      "keyword": "범한메카텍",
+      "companyName": "범한메카텍",
+      "title": "성탄절 선물 될까…코스닥 새내기 4곳 증시 데뷔 [주간 IPO]",
+      "description": "낮추거나 상장 일정을 연기하는 기업이 잇따르고 있다. 선박용 전력제어 솔루션 기업 케이티이(KTE)는 수요예측을 마친 뒤 공모를 철회했으며 범한메카텍과 이나인페이, 태석광학 등은 공모 일정을 내년으로...",
+      "link": "https://www.etoday.co.kr/news/view/2662450",
+      "originallink": "https://www.etoday.co.kr/news/view/2662450",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "id": "0d4ba5785ac82886",
+      "keyword": "엔키화이트햇",
+      "companyName": "엔키화이트햇",
+      "title": "[이 주의 차트in] 해킹 막으려 해킹한다… 시장이 주목한 엔키화이트햇",
+      "description": "<편집자 주> 기업의 시스템을 해킹해 보안 취약점을 찾아내는 기업이 국내 증시에서 주목받고 있다. 지난... 상장 첫날인 지난 11일에는 코스닥 지수가 3.53% 하락했지만 엔키화이트햇은 공모가보다 239.39% 오른...",
+      "link": "https://www.pressman.kr/news/articleView.html?idxno=105037",
+      "originallink": "https://www.pressman.kr/news/articleView.html?idxno=105037",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-18T08:18:00.000Z"
+    },
+    {
+      "id": "4cd6bb719bed49e8",
+      "keyword": "이나인페이",
+      "companyName": "이나인페이",
+      "title": "구주매출 45%에 해킹 악재까지…이나인페이 몸값 적정성 논란 고개",
+      "description": "내년 1월 코스닥 상장을 추진 중인 해외송금 전문 기업 이나인페이가 제시한 희망 공모가가 과도하게... 신규 상장 기업에 대한 적정 가격 형성이 코스닥 시장 건전성과도 직결되는 만큼 IPO 시장 전반을 살펴볼 필요가...",
+      "link": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261708",
+      "originallink": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261708",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-18T06:06:00.000Z"
+    },
+    {
+      "id": "4592d0d207b2e112",
+      "keyword": "씨아이에스케미칼",
+      "companyName": "씨아이에스케미칼",
+      "title": "[CIS케미칼 밸류업] ③ 재활용 넘어 소재로…금속 시세 흔들림 줄인다",
+      "description": "씨아이에스케미칼(CIS케미칼)이 코스닥 상장에 나선다. 폐배터리와 산업 공정수에서 리튬을 직접 뽑아내... 이번 공모가 산정에 쓴 추정 실적에는 광양 2공장 증설 효과가 담겼지만, 무공침 전구체 매출이 본격적으로...",
+      "link": "https://www.the-stock.kr/news/articleView.html?idxno=34131",
+      "originallink": "https://www.the-stock.kr/news/articleView.html?idxno=34131",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-18T04:26:00.000Z"
+    },
+    {
+      "id": "e3274b42e77de044",
+      "keyword": "피지티",
+      "companyName": "피지티",
+      "title": "성탄절 앞두고 공모주 4곳 상장…산타 랠리 주인공은",
+      "description": "코스닥 상장을 목표로 했다. 기존 희망공모가 범위는 1만8000~2만원, 공모 주식 수는 140만주였다. 하지만 피지티는 12월 16일 정정 증권신고서를 내고 기업공개(IPO) 일정을 내년으로 연기했다. 기관 수요예측은 내년...",
+      "link": "https://n.news.naver.com/mnews/article/243/0000107334?sid=101",
+      "originallink": "https://economist.co.kr/article/view/ecn202612160059",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-18T02:01:00.000Z"
+    },
     {
       "id": "d86fd20c946a421a",
       "keyword": "피지티",
@@ -161,17 +216,6 @@
       "publishedAt": "2026-12-15T06:58:00.000Z"
     },
     {
-      "id": "8ef0b0e68536d97f",
-      "keyword": "피지티",
-      "companyName": "피지티",
-      "title": "[격변의 한국투자증권] IPO 명가, 2년째 톱3 이탈…내년 반등할까",
-      "description": "한국투자증권의 IPO 대표주관 실적은 지난해 약 2300억원으로 7위였고, 올해는 14일 기준 약 3400억원으로 4위다. 이달 데스틴파워(공모 120억원)와 피지티(252억~280억원) 상장을 마치면 연간 실적은 약 3800억원이 된다....",
-      "link": "https://www.the-stock.kr/news/articleView.html?idxno=34097",
-      "originallink": "https://www.the-stock.kr/news/articleView.html?idxno=34097",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-15T06:50:00.000Z"
-    },
-    {
       "id": "60816d3300a9f9d5",
       "keyword": "제이앤티지",
       "companyName": "제이앤티지",
@@ -205,17 +249,6 @@
       "publishedAt": "2026-12-14T22:31:00.000Z"
     },
     {
-      "id": "ed606b3c2ad52c56",
-      "keyword": "엔키화이트햇",
-      "companyName": "엔키화이트햇",
-      "title": "[특징주] 스톤브릿지벤처스, 보안·창투사 테마 매수세 유입에 급등...운...",
-      "description": "크립토랩은 국가정보원 등이 주관한 한국형 양자내성암호(KpqC) 공모전에서 최종 선정된 알고리즘 4종 중... 이날 AI 기반 모의해킹 기업 엔키화이트햇이 상장 이튿날 상한가(+30.00%)를 기록하며 오픈AI·앤스로픽의...",
-      "link": "https://www.widedaily.com/news/articleView.html?idxno=306375",
-      "originallink": "https://www.widedaily.com/news/articleView.html?idxno=306375",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-14T06:22:00.000Z"
-    },
-    {
       "id": "d747cf6a3d1d88f7",
       "keyword": "범한메카텍",
       "companyName": "범한메카텍",
@@ -225,17 +258,6 @@
       "originallink": "https://www.lcnews.co.kr/news/articleView.html?idxno=213015",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-14T01:04:00.000Z"
-    },
-    {
-      "id": "a2f3d4b64b692ebe",
-      "keyword": "범한메카텍",
-      "companyName": "범한메카텍",
-      "title": "미래에셋증권, 연말 뒷심에 IPO 주관 1위…삼성·NH 제쳤다",
-      "description": "희망공모가 하단 기준으로도 132억원의 주관 실적을 추가할 예정이었다. 그러나 마더스제약이 상장... 중형급 IPO 주관에 나선다. 유진투자증권과 공동 대표주관을 맡은 범한메카텍의 예정 공모금액은 1984억...",
-      "link": "https://www.fetv.co.kr/news/articleView.html?idxno=315242",
-      "originallink": "https://www.fetv.co.kr/news/articleView.html?idxno=315242",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-13T22:00:00.000Z"
     },
     {
       "id": "dc0e03ad49ae9557",
@@ -283,25 +305,14 @@
     },
     {
       "id": "530edc65ea2ef9a3",
-      "keyword": "씨아이에스케미칼",
-      "companyName": "씨아이에스케미칼",
+      "keyword": "태석광학",
+      "companyName": "태석광학",
       "title": "공모주 한파 속 인터엑스·다비오 상장 강행···엔키화이트햇이 변곡...",
       "description": "다비오가 공모가와 공모주식수를 줄이면서까지 코스닥 상장을 위한 일반청약을 강행하기로 결정했다.... 공모 일정을 내년으로 미루는 IPO 기업도 잇따르고 있다. 씨아이에스케미칼, 태석광학, 범한메카텍...",
       "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425671",
       "originallink": "https://www.sisajournal-e.com/news/articleView.html?idxno=425671",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-09T07:10:00.000Z"
-    },
-    {
-      "id": "4fbacf7587687374",
-      "keyword": "태석광학",
-      "companyName": "태석광학",
-      "title": "연말 IPO 한파에 공모 철회 속출…기업 자금조달 '빨간불'",
-      "description": "범한메카텍과 태석광학, 씨아이에스케미칼 등은 당초 연내 진행하려던 공모 일정을 내년 1월로 미뤘다. 이... 다만 내년에는 대형 기업들의 상장 추진이 IPO 시장의 분위기를 바꿀 수 있다는 기대도 나온다. 무신사와...",
-      "link": "https://www.mediapen.com/news/view/1143525",
-      "originallink": "https://www.mediapen.com/news/view/1143525",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-09T05:34:00.000Z"
     },
     {
       "id": "916dffe93ed79998",

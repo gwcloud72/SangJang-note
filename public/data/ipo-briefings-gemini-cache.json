@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updatedAt": "2026-12-18T12:58:54.114Z",
+    "updatedAt": "2026-12-19T01:42:57.128Z",
     "source": "gemini-briefing-cache"
   },
   "items": [
@@ -4881,6 +4881,123 @@
         "model": null
       },
       "updatedAt": "2026-12-18T12:58:54.112Z"
+    },
+    {
+      "key": "9a0d703bfa8ef4d87cea5d9c",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-엔키화이트햇",
+        "ipoId": "엔키화이트햇",
+        "companyName": "엔키화이트햇",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "상장",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "보안 취약점 진단 서비스를 제공하는 엔키화이트햇",
+        "body": "엔키화이트햇은 코스닥에 입성한 기업입니다. 관련 공시와 뉴스에서 상장 일정 및 관련 내용을 확인할 수 있습니다.",
+        "points": [
+          "상장일 관련 뉴스 내용 확인",
+          "원문 공시 일정 대조",
+          "주관사 공지 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-19T01:42:42.084Z"
+    },
+    {
+      "key": "55ea4f271c6518b93bca1b4d",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-태석광학",
+        "ipoId": "태석광학",
+        "companyName": "태석광학",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "태석광학 IPO 청약 일정 안내입니다.",
+        "body": "태석광학은 청약 예정 단계이며, 01월 18일 청약과 01월 21일 환불 일정이 안내되어 있습니다. 세부 일정과 변경 사항은 원문을 통해 확인이 필요합니다.",
+        "points": [
+          "청약 및 환불 일정 확인",
+          "정정 공시 여부 확인",
+          "주관사 공지 사항 확인"
+        ],
+        "sourceLabels": [
+          "DART 일정",
+          "환불일 01.21",
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-19T01:42:47.405Z"
+    },
+    {
+      "key": "ae64c37101d26fe669d13547",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-이나인페이",
+        "ipoId": "이나인페이",
+        "companyName": "이나인페이",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "해외송금 전문 기업 이나인페이 코스닥 상장 청약 일정",
+        "body": "이나인페이는 코스닥 상장을 위한 청약 예정을 앞두고 있습니다. 01.19 일정 및 공모가 관련 내용을 공시와 원문을 통해 확인해야 합니다.",
+        "points": [
+          "청약일정 및 환불일 확인",
+          "공모가 관련 뉴스 내용 확인",
+          "정정 공시 및 주관사 공지 확인"
+        ],
+        "sourceLabels": [
+          "DART 일정",
+          "환불일 확인",
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-19T01:42:51.989Z"
+    },
+    {
+      "key": "d62219648888e55318f6ffe2",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-씨아이에스케미칼",
+        "ipoId": "씨아이에스케미칼",
+        "companyName": "씨아이에스케미칼",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "씨아이에스케미칼 코스닥 상장 청약 일정 확인",
+        "body": "씨아이에스케미칼은 코스닥 상장을 위한 청약 일정을 앞두고 있습니다. 01월 21일 청약이 예정되어 있으며 01월 26일 환불일이 지정되어 있습니다. 증설 효과와 추정 실적 근거를 원문을 통해 확인할 수 있습니다.",
+        "points": [
+          "청약일 01 …",
+          "광양 공장 증설 효과 및 추정 실적 근거 확인",
+          "상장 일정 변경 및 정정 공시 여부 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인",
+          "DART 일정"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-19T01:42:57.128Z"
     }
   ]
 }

@@ -1,18 +1,18 @@
 {
   "metadata": {
-    "updatedAt": "2026-12-18T02:00:09.465Z",
+    "updatedAt": "2026-12-19T01:42:34.977Z",
     "source": "OpenDART",
     "basis": "증권신고서 주요정보 - 지분증권(estkRs), 공시검색(list), 공시원문(document.xml)",
     "dateRange": {
-      "bgnDe": "20260621",
-      "endDe": "20261218"
+      "bgnDe": "20260622",
+      "endDe": "20261219"
     },
     "lookbackDays": 180,
     "lookaheadDays": 120,
-    "totalFilings": 12863,
-    "totalCompanies": 353,
+    "totalFilings": 12995,
+    "totalCompanies": 356,
     "totalItems": 10,
-    "referenceDate": "2026-12-18",
+    "referenceDate": "2026-12-19",
     "status": "ready",
     "candidateItems": 63,
     "futureCandidateItems": 8,
@@ -30,8 +30,8 @@
       "corpClass": "K",
       "stockCode": "0091L0",
       "receiptNo": "20261118000343",
-      "receiptDate": "2026-12-04",
-      "reportName": "증권발행실적보고서",
+      "receiptDate": "2026-11-30",
+      "reportName": "[기재정정]투자설명서",
       "securityType": "보통주",
       "offeringMethod": "일반공모",
       "offerPrice": "13,000",

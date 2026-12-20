@@ -1,11 +1,44 @@
 {
   "metadata": {
     "source": "search-api",
-    "updatedAt": "2026-12-19T01:42:40.784Z",
+    "updatedAt": "2026-12-20T00:40:58.907Z",
     "notice": "최신 IPO 관련 뉴스입니다.",
     "queryCount": 10
   },
   "items": [
+    {
+      "id": "70361d5fb963d9b2",
+      "keyword": "피지티",
+      "companyName": "피지티",
+      "title": "[공모주달력]IPO 한파 속 연내 마지막 4곳 상장…청약은 '개점휴업'",
+      "description": "당초 17~18일 청약을 받아 올해 공모주 시장을 마무리할 예정이던 피지티는 수요예측 부진에 일정을... 이달에도 이노보테라퓨틱스, 마더스제약, 케이티이가 연달아 상장 공모를 접었어요. 이번 주 상장하는...",
+      "link": "https://n.news.naver.com/mnews/article/648/0000053660?sid=101",
+      "originallink": "https://news.bizwatch.co.kr/article/market/2026/12/18/0009",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-19T23:00:00.000Z"
+    },
+    {
+      "id": "92707e5d27b9d55d",
+      "keyword": "범한메카텍",
+      "companyName": "범한메카텍",
+      "title": "[더벨][하우스 분석 | 유진투자증권] IPO 주관 '역대 최다'…강소 하우스...",
+      "description": "공모주 시장이 침체된 가운데 기술 기업을 중심으로 주관 실적을 쌓은 결과다. 전문인력을 확충하며 IPO 조직에 투자해온 노력이 결실을 맺는 모습이다. 내년에도 범한메카텍을 비롯해 상장을 앞둔 딜이 대기하고...",
+      "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612171519261200102864",
+      "originallink": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612171519261200102864",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-19T22:02:00.000Z"
+    },
+    {
+      "id": "3447fa79da478dba",
+      "keyword": "피지티",
+      "companyName": "피지티",
+      "title": "[N2 포커스] 줄줄이 멈춰 선 IPO, 내년 기약…상장 문턱 더 높아지나",
+      "description": "(KTE)가 상장 절차를 중단했다. 올해 마지막 일반기업 공모주로 예정됐던 피지티도 지난 16일 정정... 흥국증권은 이달 초 발표한 IPO 시장 전망 보고서에서 내년 신규 상장 기업 수와 공모 규모를 각각 80곳과...",
+      "link": "https://www.news2day.co.kr/article/20261218500299",
+      "originallink": "https://www.news2day.co.kr/article/20261218500299",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-19T19:30:00.000Z"
+    },
     {
       "id": "50c6c98820915087",
       "keyword": "범한메카텍",
@@ -118,10 +151,10 @@
     },
     {
       "id": "bf2b22769589a660",
-      "keyword": "피지티",
-      "companyName": "피지티",
+      "keyword": "제이앤티지",
+      "companyName": "제이앤티지",
       "title": "'올해 마지막 공모주' 피지티, 수요예측 부진에 IPO 연기",
-      "description": "올해 마지막 공모주로 주목받았던 피지티가 기관투자자 대상 수요예측에서 기대에 미치지 못하는 성과를... 대형 IPO도 점차 가시화되고 있다. 대어급 상장에 따른 공모 시장의 점진적 회복을 기대할 만하다\"고 설명했다....",
+      "description": "이어지면서 공모 일정을 철회하거나 연기하는 사례가 잇따르고 있다. 실제 지난달에만 제이앤티지, 씨앤엠... 대형 IPO도 점차 가시화되고 있다. 대어급 상장에 따른 공모 시장의 점진적 회복을 기대할 만하다\"고...",
       "link": "https://n.news.naver.com/mnews/article/003/0014389282?sid=101",
       "originallink": "https://www.newsis.com/view/NISX20261217_0003912458",
       "provider": "뉴스 검색",
@@ -161,17 +194,6 @@
       "publishedAt": "2026-12-16T07:08:00.000Z"
     },
     {
-      "id": "6e899101a26bc498",
-      "keyword": "이나인페이",
-      "companyName": "이나인페이",
-      "title": "리서치알음, 이나인페이 공모가 87.5% 고평가…코스닥 망치는 '뻥튀기' ...",
-      "description": "리서치알음은 16일 '이대로 상장하면 불 보듯 뻔하다, 코스닥 망치는 뻥튀기 공모가'라는 제목의 보고서를 통해 이나인페이의 적정 기업가치를 965억원으로 산정하고 기업공개(IPO) 투자의견으로 '부정적(Negative)'을...",
-      "link": "https://www.businessplus.kr/news/articleView.html?idxno=121539",
-      "originallink": "https://www.businessplus.kr/news/articleView.html?idxno=121539",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-16T01:50:00.000Z"
-    },
-    {
       "id": "39852de7c53696e0",
       "keyword": "엔키화이트햇",
       "companyName": "엔키화이트햇",
@@ -183,37 +205,15 @@
       "publishedAt": "2026-12-15T22:02:00.000Z"
     },
     {
-      "id": "30080d4a737cbbae",
-      "keyword": "범한메카텍",
-      "companyName": "범한메카텍",
-      "title": "삼성증권 ‘웃고’ KB증권 ‘울고’… IPO 빙하기가 바꾼 성적표",
-      "description": "올해 국내 증권사 가운데 상장주선 공모 규모가 1조원을 넘어선 곳은 삼성증권이 유일하다. 올해 IPO... 연말 막판 역전 카드로 꼽혔던 범한메카텍(NH투자증권·유진투자증권 공동주관)의 상장 일정이 내년으로 미뤄진...",
-      "link": "https://n.news.naver.com/mnews/article/029/0003064664?sid=101",
-      "originallink": "https://www.dt.co.kr/article/12100796?ref=naver",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-15T08:56:00.000Z"
-    },
-    {
       "id": "bdd50ae96d58725c",
-      "keyword": "피지티",
-      "companyName": "피지티",
+      "keyword": "씨아이에스케미칼",
+      "companyName": "씨아이에스케미칼",
       "title": "한투는 3건, KB는 0건…연말 IPO 주관 희비",
-      "description": "상장 이후 추가 실적이 없다. 한국투자증권은 오는 21일 인터엑스, 22일 데스틴파워, 29일 피지티의... 전체 공모총액의 57%를 차지한다. 중복상장 규제로 대기업 계열사 IPO가 위축되면서 지난해 LG CNS 등 대형 거래로...",
+      "description": "KB증권은 연말 상장 일정에 잇달아 차질이 생겼다. NH투자증권과 공동대표주관을 맡은 마더스제약이 지난 7일 공모를 철회했고 씨아이에스케미칼은 수요예측을 내년 1월로 미뤘다. 한국투자증권도...",
       "link": "https://www.newstopkorea.com/ko-kr/articles/49729",
       "originallink": "https://www.newstopkorea.com/ko-kr/articles/49729",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-15T07:26:00.000Z"
-    },
-    {
-      "id": "11c91102107ce743",
-      "keyword": "마더스제약",
-      "companyName": "마더스제약",
-      "title": "10대 제약사 중 8곳 주가 뒷걸음…제약·바이오 IPO 시장도 냉각",
-      "description": "입성한 제약·바이오기업 대부분이 공모가를 밑도는 가운데 흑자를 내는 제약사까지 기업공개(IPO)를... 이노보테라퓨틱스가 상장 일정을 취소했다. 지난 7일에는 마더스제약도 공모를 철회했다. 올해 3분기 누적...",
-      "link": "https://n.news.naver.com/mnews/article/030/0003497232?sid=105",
-      "originallink": "https://www.etnews.com/20261215000352",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-15T06:58:00.000Z"
     },
     {
       "id": "60816d3300a9f9d5",
@@ -227,17 +227,6 @@
       "publishedAt": "2026-12-15T01:40:00.000Z"
     },
     {
-      "id": "922c350dcebfc0f1",
-      "keyword": "제이앤티지",
-      "companyName": "제이앤티지",
-      "title": "연말 미룬 IPO 내년으로…‘재수생’ 가세에 공모 경쟁 예고",
-      "description": "이노보테라퓨틱스는 내년 1월 주관사와 협의해 구체적인 일정을 정하고 상장을 재추진할 계획이다. 제이앤티지와 씨앤엠, 아델, 케이엠에프 등도 내년 초 공모 재개를 검토한다. 다만 마더스제약은 시장 여건과 기업가치...",
-      "link": "https://www.etoday.co.kr/news/view/2660578",
-      "originallink": "https://www.etoday.co.kr/news/view/2660578",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-14T23:08:00.000Z"
-    },
-    {
       "id": "6817d6d28b6cfb32",
       "keyword": "엣지파운드리",
       "companyName": "엣지파운드리",
@@ -247,28 +236,6 @@
       "originallink": "https://www.news1.kr/industry/sb-founded/6386015",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-14T22:31:00.000Z"
-    },
-    {
-      "id": "d747cf6a3d1d88f7",
-      "keyword": "범한메카텍",
-      "companyName": "범한메카텍",
-      "title": "[증권 Pick] 이번주 IPO 일정 모아보기...12월 14일~18일",
-      "description": "대상 공모주 청약에 나선다. 우리투자스팩1호는 이날 코스닥에 상장하고 다비오는 오는 18일 상장할... 반영하기 위해 공모 일정을 내년으로 연기했고, 범한메카텍도 수요예측과 청약 일정을 다음달로 미뤘다.",
-      "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213015",
-      "originallink": "https://www.lcnews.co.kr/news/articleView.html?idxno=213015",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-14T01:04:00.000Z"
-    },
-    {
-      "id": "dc0e03ad49ae9557",
-      "keyword": "제이앤티지",
-      "companyName": "제이앤티지",
-      "title": "11월 공모주 수익률 '연중 최저'…코스닥 거래 회복에 투심 살아날까",
-      "description": "기업이 IPO를 통해 상장했다. 상장 기업이 늘면서 공모주 간 옥석 가리기도 뚜렷해졌다. 지난달 상장 기업... 투자심리 위축은 공모를 준비하던 기업들의 상장 철회로도 이어졌다. 지난달 11일 제이앤티지와 씨앤엠을...",
-      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1433390",
-      "originallink": "https://daily.hankooki.com/news/articleView.html?idxno=1433390",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-12T00:00:00.000Z"
     },
     {
       "id": "1ae0c50b9e75c3ab",
@@ -291,28 +258,6 @@
       "originallink": "http://www.the-biz.co.kr/news/articleView.html?idxno=733228",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-10T23:22:00.000Z"
-    },
-    {
-      "id": "cdabcc851cff7ad2",
-      "keyword": "씨아이에스케미칼",
-      "companyName": "씨아이에스케미칼",
-      "title": "[CIS케미칼 밸류업] ① 맨파워 집약된 광양공장, 체급 높인다",
-      "description": "씨아이에스케미칼(CIS케미칼)이 코스닥 상장에 나선다. 폐배터리와 산업 공정수에서 리튬을 직접 뽑아내... 공모주 투자자에게도 의미가 크다. CIS케미칼이 공모가 산정의 근거로 삼은 2027~2028년 추정 실적에는 광양...",
-      "link": "https://www.the-stock.kr/news/articleView.html?idxno=34036",
-      "originallink": "https://www.the-stock.kr/news/articleView.html?idxno=34036",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-10T02:54:00.000Z"
-    },
-    {
-      "id": "530edc65ea2ef9a3",
-      "keyword": "태석광학",
-      "companyName": "태석광학",
-      "title": "공모주 한파 속 인터엑스·다비오 상장 강행···엔키화이트햇이 변곡...",
-      "description": "다비오가 공모가와 공모주식수를 줄이면서까지 코스닥 상장을 위한 일반청약을 강행하기로 결정했다.... 공모 일정을 내년으로 미루는 IPO 기업도 잇따르고 있다. 씨아이에스케미칼, 태석광학, 범한메카텍...",
-      "link": "https://www.sisajournal-e.com/news/articleView.html?idxno=425671",
-      "originallink": "https://www.sisajournal-e.com/news/articleView.html?idxno=425671",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-09T07:10:00.000Z"
     },
     {
       "id": "916dffe93ed79998",

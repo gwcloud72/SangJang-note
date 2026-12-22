@@ -1,11 +1,121 @@
 {
   "metadata": {
     "source": "search-api",
-    "updatedAt": "2026-12-21T01:04:48.576Z",
+    "updatedAt": "2026-12-22T03:51:53.095Z",
     "notice": "최신 IPO 관련 뉴스입니다.",
-    "queryCount": 10
+    "queryCount": 11
   },
   "items": [
+    {
+      "id": "ee3024d862a6885c",
+      "keyword": "바이다",
+      "companyName": "바이다",
+      "title": "[피지티 IPO] 공모 미뤘지만…흥행 기대반 우려반",
+      "description": "첨단화학소재 기업 피지티(PGT)의 기업공개(IPO) 재도전을 앞두고 시장 분위기가 달라지고 있다. 공모... 새해에는 피지티를 포함해 이미 7곳이 1월 공모를 예고했다. 바이다와 비앤비코리아 등 상장예심을 통과한...",
+      "link": "https://www.the-stock.kr/news/articleView.html?idxno=34154",
+      "originallink": "https://www.the-stock.kr/news/articleView.html?idxno=34154",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-22T02:14:00.000Z"
+    },
+    {
+      "id": "64281f311e55dbac",
+      "keyword": "엔키화이트햇",
+      "companyName": "엔키화이트햇",
+      "title": "안철수 의원, 밥 안먹어도 배부른 이유…안랩 주가, 한달새 3배로",
+      "description": "기업공개(IPO) 시장에서도 보안주의 독주가 두드러진다. 지난 11일 코스닥에 상장한 엔키화이트햇은 이날... 94%로 올해 코스피·코스닥에 신규 상장한 공모주(스팩 제외) 가운데 가장 높다. 엔키화이트햇은 해커의...",
+      "link": "https://n.news.naver.com/mnews/article/009/0005780979?sid=101",
+      "originallink": "https://www.mk.co.kr/article/12239880",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-21T21:30:00.000Z"
+    },
+    {
+      "id": "e2f100ca44720957",
+      "keyword": "마더스제약",
+      "companyName": "마더스제약",
+      "title": "제약바이오 IPO 공모액 '반토막'…대어 실종·공모 철회 속출",
+      "description": "제조기업 마더스제약이 잔여 공모 일정을 취소했다. 아델은 지난해 12월 오스코텍과 공동개발한... 기업들도 공모가를 낮춰 상장을 추진하는 데 부담을 느낀 것으로 풀이된다. 제약바이오 업계에서는 IPO 시장 침체가...",
+      "link": "https://www.dailypharm.com/user/news/345915?REFERER=NP",
+      "originallink": "https://www.dailypharm.com/user/news/345915?REFERER=NP",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-21T21:02:00.000Z"
+    },
+    {
+      "id": "4bc765ee17990649",
+      "keyword": "마더스제약",
+      "companyName": "마더스제약",
+      "title": "올해 제약바이오 IPO 32%↓·공모 철회 속출…얼어붙은 투심",
+      "description": "잇따라 공모를 중단했다. 아델이 11월 20일 철회신고서를 냈고, 이노보테라퓨틱스가 12월 4일 뒤를 이었다. 마더스제약은 일반청약을 하루 앞둔 12월 7일 남은 일정을 취소했다. 세 회사 모두 거래소 상장예비심사를...",
+      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541396",
+      "originallink": "https://www.apsk.co.kr/news/articleView.html?idxno=541396",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-21T20:56:00.000Z"
+    },
+    {
+      "id": "73605b9337b460f8",
+      "keyword": "엔키화이트햇",
+      "companyName": "엔키화이트햇",
+      "title": "연말 코스닥 줄줄이 보호예수 해제…새내기株 오버행 경계",
+      "description": "상장 이후 거래대금이 급감하고 일부 기업의 주가가 공모가를 밑도는 상황에서 벤처캐피탈(VC) 등 기존... 지난 11일 상장한 사이버보안 기업 '엔키화이트햇'은 기관투자자의 15일 의무보유확약 기간이 종료되면서...",
+      "link": "https://www.newspim.com/news/view/20261221000921",
+      "originallink": "https://www.newspim.com/news/view/20261221000921",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-21T08:50:00.000Z"
+    },
+    {
+      "id": "bcd4508c63ae37c8",
+      "keyword": "엔키화이트햇",
+      "companyName": "엔키화이트햇",
+      "title": "보안株 그야말로 '불기둥' … 안랩, 한달새 3배 치솟아",
+      "description": "거래대금 상위 10곳 중 7곳 사이버보안 관련주가 차지 11일 데뷔한 엔키화이트햇 공모가보다 5배 뛰며 질주... 기업공개(IPO) 시장에서도 보안주의 독주가 두드러진다. 지난 11일 코스닥에 상장한 엔키화이트햇은 이날...",
+      "link": "https://n.news.naver.com/mnews/article/009/0005780916?sid=101",
+      "originallink": "https://www.mk.co.kr/article/12239581",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-21T08:44:00.000Z"
+    },
+    {
+      "id": "854434bd6b7e396b",
+      "keyword": "엔키화이트햇",
+      "companyName": "엔키화이트햇",
+      "title": "[단독] '지뢰밭' 된 공모주⋯10곳 중 8곳 '마이너스' [2026 IPO 성적표①...",
+      "description": "2026년 기업공개(IPO) 시장에 찬바람이 불었다. 유가증권시장 신규 상장이 급감하고 공모가를 밑도는... 공모가를 웃돈 10곳 중 8곳이 특례 상장 기업이다. 보안 기업 엔키화이트햇(383.6%), 인제니아테라퓨틱스(144.2...",
+      "link": "https://n.news.naver.com/mnews/article/031/0001085905?sid=101",
+      "originallink": "http://www.inews24.com/view/9990403",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-21T07:35:00.000Z"
+    },
+    {
+      "id": "8d0dbfbc14eba7cd",
+      "keyword": "이나인페이",
+      "companyName": "이나인페이",
+      "title": "IPO 공모시장 54% 위축에도 하반기 예심 청구 3년래 최대…내년 반등할...",
+      "description": "해외송금업체 이나인페이는 당초 이달 16~17일로 예정했던 일반청약 일정을 내년 1월 19~20일로 조정했다. 코스피 예심 청구는 2년 연속 5건…대어급 IPO 성사 여부 관건 다만 신규 상장 수요 증가세는 코스닥 시장에...",
+      "link": "https://www.greened.kr/news/articleView.html?idxno=358087",
+      "originallink": "https://www.greened.kr/news/articleView.html?idxno=358087",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-21T05:50:00.000Z"
+    },
+    {
+      "id": "0dda8f6a9f27a759",
+      "keyword": "제이앤티지",
+      "companyName": "제이앤티지",
+      "title": "[팩트체크] \"일단 상장부터\" 택한 기업들, 몸값 올랐을까?",
+      "description": "몸값(주가)이야 상장하고 올리면 됩니다.\" 상장 철회가 이어지고 있는 기업공개(IPO) 시장에서 한... 아예 상장을 미룬 기업도 늘었다. 수요예측까지 마치고 공모를 철회한 기업은 올해 9곳(SFC·제이앤티지·씨앤엠...",
+      "link": "https://www.newstopkorea.com/ko-kr/articles/49846",
+      "originallink": "https://www.newstopkorea.com/ko-kr/articles/49846",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-21T05:42:00.000Z"
+    },
+    {
+      "id": "d7b914bc3948cbed",
+      "keyword": "피지티",
+      "companyName": "피지티",
+      "title": "[증권 Pick] 이번주 IPO 일정 모아보기…12월 21일~24일",
+      "description": "이번주에는 신규 상장 외에 기관 수요예측이나 일반청약 일정은 없다. 당초 연내 마지막 공모 청약을 진행할 예정이던 정밀화학 소재 기업 피지티는 수요예측 부진으로 일정을 다음달로 연기했다. 희망 공모가...",
+      "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213405",
+      "originallink": "https://www.lcnews.co.kr/news/articleView.html?idxno=213405",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-21T01:32:00.000Z"
+    },
     {
       "id": "1d73c51ff970dbb1",
       "keyword": "피지티",
@@ -62,22 +172,11 @@
       "publishedAt": "2026-12-20T06:44:00.000Z"
     },
     {
-      "id": "3d977b984b5b783d",
-      "keyword": "피지티",
-      "companyName": "피지티",
-      "title": "인터엑스부터 제논까지…나흘 코스닥 상장에 올해 IPO 마무리 수순",
-      "description": "상장과 함께 마무리 수순을 밟을 예정이다. 당초 오는 29일 상장을 추진하던 이차전지 소재 기업 피지티... 이번 주 상장 기업 가운데 유일하게 희망 범위 상단에서 공모가를 확정했다. 공모가는 1만1천500원으로...",
-      "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450502",
-      "originallink": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450502",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-20T04:02:00.000Z"
-    },
-    {
       "id": "7627dc8ef03fdd6e",
-      "keyword": "피지티",
-      "companyName": "피지티",
+      "keyword": "제이앤티지",
+      "companyName": "제이앤티지",
       "title": "유난히 추웠던 연말 공모주 시장…인터엑스 등 4곳 상장하며 마무리",
-      "description": "당초 올해 마지막 공모청약을 진행할 예정이던 이차전지 소재 기업 피지티는 공모 일정을 내년으로... 올해 남은 기간 상장, 기관투자자 수요예측, 일반투자자 공모청약은 없다. 내년 첫 IPO 일정은 지난달 기관...",
+      "description": "올해 남은 기간 상장, 기관투자자 수요예측, 일반투자자 공모청약은 없다. 내년 첫 IPO 일정은 지난달 기관 수요예측을 마친 뒤 공모를 철회했던 탄소소재 전문기업 제이앤티지가...",
       "link": "https://n.news.naver.com/mnews/article/008/0005457747?sid=101",
       "originallink": "https://www.mt.co.kr/stock/2026/12/20/2026121813360287335",
       "provider": "뉴스 검색",
@@ -85,10 +184,10 @@
     },
     {
       "id": "70361d5fb963d9b2",
-      "keyword": "제이앤티지",
-      "companyName": "제이앤티지",
+      "keyword": "마더스제약",
+      "companyName": "마더스제약",
       "title": "[공모주달력]IPO 한파 속 연내 마지막 4곳 상장…청약은 '개점휴업'",
-      "description": "지난달 11일 제이앤티지와 씨앤엠을 시작으로 한 달 새 수요예측을 마친 뒤 공모를 철회한 기업은 9곳에 달해요. 이달에도 이노보테라퓨틱스, 마더스제약, 케이티이가 연달아 상장 공모를 접었어요. 이번 주...",
+      "description": "이달에도 이노보테라퓨틱스, 마더스제약, 케이티이가 연달아 상장 공모를 접었어요. 이번 주 상장하는 4곳 가운데 3곳은 공모가를 희망 범위 하단보다도 낮췄어요. 희망 공모가 상단에서 확정한 곳은...",
       "link": "https://n.news.naver.com/mnews/article/648/0000053660?sid=101",
       "originallink": "https://news.bizwatch.co.kr/article/market/2026/12/18/0009",
       "provider": "뉴스 검색",
@@ -128,17 +227,6 @@
       "publishedAt": "2026-12-19T00:00:00.000Z"
     },
     {
-      "id": "0d4ba5785ac82886",
-      "keyword": "엔키화이트햇",
-      "companyName": "엔키화이트햇",
-      "title": "[이 주의 차트in] 해킹 막으려 해킹한다… 시장이 주목한 엔키화이트햇",
-      "description": "<편집자 주> 기업의 시스템을 해킹해 보안 취약점을 찾아내는 기업이 국내 증시에서 주목받고 있다. 지난... 상장 첫날인 지난 11일에는 코스닥 지수가 3.53% 하락했지만 엔키화이트햇은 공모가보다 239.39% 오른...",
-      "link": "https://www.pressman.kr/news/articleView.html?idxno=105037",
-      "originallink": "https://www.pressman.kr/news/articleView.html?idxno=105037",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-18T08:18:00.000Z"
-    },
-    {
       "id": "4cd6bb719bed49e8",
       "keyword": "이나인페이",
       "companyName": "이나인페이",
@@ -161,28 +249,6 @@
       "publishedAt": "2026-12-18T04:26:00.000Z"
     },
     {
-      "id": "a42d75077c74defe",
-      "keyword": "엔키화이트햇",
-      "companyName": "엔키화이트햇",
-      "title": "[박정식의 국내 주식시황] 美 반도체 다시 달린다…코스피 5200선 넘어 상...",
-      "description": "다만 상장 시기와 기업가치, 공모 규모는 확정되지 않았다. 최근 AI 기업들의 수익성과 대규모 투자 부담에... 연이은 해킹 사고에 따른 보안 수요 확대 기대감에 라온시큐어와 안랩, 엔키화이트햇 등 정보보안 관련주도...",
-      "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=307377",
-      "originallink": "https://www.newsquest.co.kr/news/articleView.html?idxno=307377",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-17T22:58:00.000Z"
-    },
-    {
-      "id": "763ee8d6facdcb59",
-      "keyword": "엔키화이트햇",
-      "companyName": "엔키화이트햇",
-      "title": "벤처펀드 72조 시대, 좁아진 IPO 회수 통로…SV인베의 ‘잭팟’",
-      "description": "기업공개(IPO) 시장 위축으로 주요 회수 통로가 좁아지면서 투자와 회수, 재투자로 이어지는 벤처투자... 지난 11일 코스닥에 입성한 엔키화이트햇은 상장 첫날 공모가 1만6500원 대비 239.39% 상승한 5만6000원에 거래를...",
-      "link": "https://www.kukinews.com/article/view/kuk202612170175?mtm_campaign=naver",
-      "originallink": "https://www.kukinews.com/article/view/kuk202612170175?mtm_campaign=naver",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-17T21:02:00.000Z"
-    },
-    {
       "id": "447a1542ca5ea483",
       "keyword": "범한메카텍",
       "companyName": "범한메카텍",
@@ -192,39 +258,6 @@
       "originallink": "https://www.sisajournal-e.com/news/articleView.html?idxno=425849",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-17T07:12:00.000Z"
-    },
-    {
-      "id": "43b48ec10c62c1c9",
-      "keyword": "엔키화이트햇",
-      "companyName": "엔키화이트햇",
-      "title": "SV인베스트먼트 엔키화이트햇 15.3배 회수 635억 확보",
-      "description": "지난달에만 기관 수요예측 부진으로 공모를 철회한 기업이 6곳에 달하며, 상장에 성공하더라도 주가가 공모가를 밑돌면서 기존 재무적투자자(FI)들이 지분 매각에 어려움을 겪는 사례도 적지 않다. 엔키화이트햇...",
-      "link": "https://www.newstopkorea.com/ko-kr/articles/49785",
-      "originallink": "https://www.newstopkorea.com/ko-kr/articles/49785",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-17T01:54:00.000Z"
-    },
-    {
-      "id": "caa6e9858eb85208",
-      "keyword": "마더스제약",
-      "companyName": "마더스제약",
-      "title": "상장 미루고 임상중단까지…위기의 바이오",
-      "description": "공모주 시장 침체로 기업공개(IPO)를 자진 철회하는 등 상장을 연기한 제약·바이오 기업의 고심이 깊어지고... 이노보테라퓨틱스와 마더스제약도 이달 잇달아 공모를 철회했다. 이노보테라퓨틱스는 대웅제약에 신약...",
-      "link": "https://n.news.naver.com/mnews/article/015/0005366528?sid=101",
-      "originallink": "https://www.hankyung.com/article/2026121644841",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-16T08:34:00.000Z"
-    },
-    {
-      "id": "39852de7c53696e0",
-      "keyword": "엔키화이트햇",
-      "companyName": "엔키화이트햇",
-      "title": "[더벨][IPO 모니터] 엔키화이트햇 잭팟, 신영증권 주관 '백발백중'",
-      "description": "공모주 시장 침체로 기업공개(IPO) 일정을 미루는 기업이 속출하는 가운데 엔키화이트햇이 상장 절차를 완주했다. 기관투자자 대상 수요예측 등 공모 일정이 이어지는 가운데 이달 들어 처음으로 코스닥에 입성한...",
-      "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612141452015200101556",
-      "originallink": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202612141452015200101556",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-15T22:02:00.000Z"
     },
     {
       "id": "6817d6d28b6cfb32",
@@ -247,6 +280,17 @@
       "originallink": "https://www.boannews.com/news/articleView.html?idxno=146767",
       "provider": "뉴스 검색",
       "publishedAt": "2026-10-28T02:28:00.000Z"
+    },
+    {
+      "id": "d2d9c18bce6f0c2d",
+      "keyword": "바이다",
+      "companyName": "바이다",
+      "title": "LG, 美 GPU 중개시장 진출…엔비디아 GPU 임대 가격 한눈에 비교",
+      "description": "프리 IPO(상장 전 자금 조달)에 돌입했다. 두산그룹의 미국 수소·연료전지 자회사 하이엑시엄은 지난달... 한편 레이더 센서 제조사 바이다는 인근 차량의 감속을 유도하는 통신 장치를, IT 업체 유티정보는 비전 AI...",
+      "link": "https://n.news.naver.com/mnews/article/011/0004673026?sid=101",
+      "originallink": "https://www.sedaily.com/article/20103602?ref=naver",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-10-20T01:01:00.000Z"
     },
     {
       "id": "eef28a5f8ada2ac2",
@@ -280,6 +324,39 @@
       "originallink": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003256354&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
       "provider": "뉴스 검색",
       "publishedAt": "2026-08-04T02:06:00.000Z"
+    },
+    {
+      "id": "bdda432a7dc1dfd2",
+      "keyword": "바이다",
+      "companyName": "바이다",
+      "title": "[더벨][바이다 IPO] 고해상도 레이더 기술력으로 코스닥 상장 도전",
+      "description": "기업 바이다가 코스닥 상장 예비심사를 청구하면서 기업공개(IPO) 절차에 돌입했다. 최근 몇 년간 외형 성장을 이어왔지만 연구개발(R&D) 투자와 사업 확장에 속도를 내면서 수익성이 악화된 상태다. 공모자금 역시 기술...",
+      "link": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202606241259411200107280",
+      "originallink": "https://www.thebell.co.kr/free/content/ArticleView.asp?key=202606241259411200107280",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-06-25T22:02:00.000Z"
+    },
+    {
+      "id": "e0dd22e04e77b829",
+      "keyword": "바이다",
+      "companyName": "바이다",
+      "title": "野 ‘배당소득세 인하·코너스톤 도입’ 추진",
+      "description": "공감하는 바이다. 언급된 코너스톤 제도는 김상훈 의원이 지난 2월, 김현정 더불어민주당 의원도 지난달 발의했다. IPO(기업공개) 수요예측에 따라 장기보유 확약 기관투자자에게 공모주를 우선 배정해주는 내용이다. 향후...",
+      "link": "https://n.news.naver.com/mnews/article/014/0005417500?sid=100",
+      "originallink": "http://www.fnnews.com/news/202510101133318049",
+      "provider": "뉴스 검색",
+      "publishedAt": "2025-10-10T02:38:00.000Z"
+    },
+    {
+      "id": "02bbf183f0e21971",
+      "keyword": "바이다",
+      "companyName": "바이다",
+      "title": "[박순혁의 '진실'] 민주당의 '금투세' 강행, '빼따꼼쁠리'는 알고 있나?",
+      "description": "항목인 'IPO 시장과 하이일드 채권시장 붕괴' 였다. 그리고 마찬가지로 빼따꼼쁠리 현상에 의해 이 7번째 문제점이 속속 현실화 되고 있다. 최근 상장 당일에 바로 공모가 밑으로 추락하는 엽기적인 일이 자주 발생하고...",
+      "link": "https://n.news.naver.com/mnews/article/629/0000318247?sid=110",
+      "originallink": "http://news.tf.co.kr/read/column/2129900.htm",
+      "provider": "뉴스 검색",
+      "publishedAt": "2024-09-02T15:01:00.000Z"
     },
     {
       "id": "4535efd530ebd5af",

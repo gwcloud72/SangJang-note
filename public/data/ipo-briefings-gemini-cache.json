@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updatedAt": "2026-12-22T06:50:22.840Z",
+    "updatedAt": "2026-12-22T15:04:52.845Z",
     "source": "gemini-briefing-cache"
   },
   "items": [
@@ -5399,6 +5399,34 @@
         "model": null
       },
       "updatedAt": "2026-12-22T06:50:22.838Z"
+    },
+    {
+      "key": "214df2c29f679fc837b37941",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-엣지파운드리",
+        "ipoId": "엣지파운드리",
+        "companyName": "엣지파운드리",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 진행중",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "엣지파운드리 일반공모 청약 절차 진행",
+        "body": "엣지파운드리는 일반공모 청약을 진행하고 있습니다. 12.21 일정을 기준으로 청약 관련 세부 일정과 원문 공시 내용을 확인해야 합니다.",
+        "points": [
+          "청약 일정 확인",
+          "뉴스 검색을 통한 기업 관련 보도 확인",
+          "주관사 공지 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-22T15:04:52.841Z"
     }
   ]
 }

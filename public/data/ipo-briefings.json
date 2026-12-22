@@ -1,11 +1,11 @@
 {
   "metadata": {
     "source": "gemini-briefings-mixed",
-    "generatedAt": "2026-12-22T06:50:22.842Z",
+    "generatedAt": "2026-12-22T15:04:52.848Z",
     "model": "gemini-2.5-flash",
     "itemCount": 8,
-    "geminiUsed": 4,
-    "cacheUsed": 4,
+    "geminiUsed": 1,
+    "cacheUsed": 7,
     "policy": "회사 설명, IPO 단계, 일정, 경쟁률 뉴스 언급, 원문 확인 포인트만 표시합니다. 투자 판단 표현은 제외합니다."
   },
   "items": [
@@ -28,7 +28,7 @@
         "뉴스 검색"
       ],
       "competition": null,
-      "generatedBy": "gemini",
+      "generatedBy": "gemini-cache",
       "model": "gemini-2.5-flash"
     },
     {
@@ -51,7 +51,7 @@
         "주관사 확인"
       ],
       "competition": null,
-      "generatedBy": "gemini",
+      "generatedBy": "gemini-cache",
       "model": "gemini-2.5-flash"
     },
     {
@@ -62,20 +62,19 @@
       "ipoStage": "청약 진행중",
       "underwriter": "주관사 확인",
       "basisTimeLabel": "오늘 09:30 기준",
-      "oneLine": "엣지파운드리는 현재 공모 청약 절차를 진행 중인 기업입니다.",
-      "body": "엣지파운드리는 일반공모 청약을 진행하며 IPO 일정을 밟고 있습니다. 청약 일정과 상세 조건은 주관사 공지와 원문을 통해 확인이 필요합니다.",
+      "oneLine": "엣지파운드리 일반공모 청약 절차 진행",
+      "body": "엣지파운드리는 일반공모 청약을 진행하고 있습니다. 12.21 일정을 기준으로 청약 관련 세부 일정과 원문 공시 내용을 확인해야 합니다.",
       "points": [
-        "청약 마감일과 일정 변경 여부 확인",
-        "환불일 및 상장일 일정 확인",
-        "주관사 공지와 정정 공시 확인"
+        "청약 일정 확인",
+        "뉴스 검색을 통한 기업 관련 보도 확인",
+        "주관사 공지 확인"
       ],
       "sourceLabels": [
         "뉴스 검색",
-        "주관사 확인",
-        "DART 일정"
+        "주관사 확인"
       ],
       "competition": null,
-      "generatedBy": "gemini-cache",
+      "generatedBy": "gemini",
       "model": "gemini-2.5-flash"
     },
     {
@@ -123,7 +122,7 @@
         "환불일 01.18"
       ],
       "competition": null,
-      "generatedBy": "gemini",
+      "generatedBy": "gemini-cache",
       "model": "gemini-2.5-flash"
     },
     {
@@ -171,7 +170,7 @@
         "주관사 확인"
       ],
       "competition": null,
-      "generatedBy": "gemini",
+      "generatedBy": "gemini-cache",
       "model": "gemini-2.5-flash"
     },
     {

@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "updatedAt": "2026-12-23T14:01:38.081Z",
+    "updatedAt": "2026-12-24T02:58:42.525Z",
     "source": "gemini-briefing-cache"
   },
   "items": [
@@ -5599,6 +5599,150 @@
         "model": null
       },
       "updatedAt": "2026-12-23T06:14:37.144Z"
+    },
+    {
+      "key": "28d45e3d9c204316c460c951",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-엔키화이트햇",
+        "ipoId": "엔키화이트햇",
+        "companyName": "엔키화이트햇",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "상장",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "오펜시브 보안 전문 기업 엔키화이트햇입니다.",
+        "body": "엔키화이트햇은 오펜시브 보안 전문 기업으로 상장 절차를 진행 중입니다. 관련 원문 공시와 주관사 안내를 통해 세부 일정을 확인해야 합니다.",
+        "points": [
+          "상장 일정 확인",
+          "정정 공시 확인",
+          "주관사 공지 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인",
+          "DART 일정"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-24T02:58:17.271Z"
+    },
+    {
+      "key": "a1918962e349a7a05d3b3b1e",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-제이앤티지",
+        "ipoId": "제이앤티지",
+        "companyName": "제이앤티지",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "제이앤티지는 IPO 일정 확인 대상 기업입니다.",
+        "body": "제이앤티지는 청약 예정 단계이며, 01.13 청약 일정과 01.18 환불일 등의 세부 일정을 원문을 통해 확인할 필요가 있습니다.",
+        "points": [
+          "청약 일정 확인",
+          "환불일 01.18 확인",
+          "뉴스 검색 및 주관사 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색",
+          "주관사 확인",
+          "환불일 01.18"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-24T02:58:22.329Z"
+    },
+    {
+      "key": "97565fc716fc2e6256485f0a",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-이나인페이",
+        "ipoId": "이나인페이",
+        "companyName": "이나인페이",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "이나인페이는 청약 예정인 IPO 일정 확인 대상 기업입니다.",
+        "body": "이나인페이는 증권신고서를 정정하고 일정을 조정하여 청약을 앞두고 있습니다. 희망 공모가와 공모 구조를 유지한 상태로 상장 절차를 진행 중입니다.",
+        "points": [
+          "청약일정 및 환불일 확인",
+          "증권신고서 정정 공시 내용 확인",
+          "주관사 공지 및 원문 일정 확인"
+        ],
+        "sourceLabels": [
+          "DART 일정",
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-24T02:58:27.164Z"
+    },
+    {
+      "key": "11a7aeb82eb268583987e88d",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-비앤비코리아",
+        "ipoId": "비앤비코리아",
+        "companyName": "비앤비코리아",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "화장품 제조자개발생산 ODM 전문기업 비앤비코리아",
+        "body": "비앤비코리아는 코스닥 상장예비심사를 승인받고 청약 예정을 앞둔 화장품 ODM 기업으로 증시 입성을 준비 중이며 관련 일정과 공시를 확인해야 합니다.",
+        "points": [
+          "청약일정 확인",
+          "정정 공시 여부 확인",
+          "주관사 공지 확인"
+        ],
+        "sourceLabels": [
+          "뉴스 검색"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-24T02:58:39.038Z"
+    },
+    {
+      "key": "7eb11f55a81418f502f11e91",
+      "model": "gemini-2.5-flash",
+      "briefing": {
+        "id": "briefing-씨아이에스케미칼",
+        "ipoId": "씨아이에스케미칼",
+        "companyName": "씨아이에스케미칼",
+        "sector": "IPO 일정 확인 대상 기업",
+        "ipoStage": "청약 예정",
+        "underwriter": "주관사 확인",
+        "basisTimeLabel": "오늘 09:30 기준",
+        "oneLine": "씨아이에스케미칼은 청약 일정을 앞둔 기업입니다.",
+        "body": "씨아이에스케미칼은 공모 일정을 내년 1월로 조정한 바 있으며 희망 공모가를 하향 조정했습니다. 01월 21일 청약이 예정되어 있고 01월 26일 환불이 진행됩니다.",
+        "points": [
+          "청약일정 및 환불일 01.26 확인",
+          "희망 공모가 하향 조정 내역 확인",
+          "정정 공시 및 주관사 안내 사항 확인"
+        ],
+        "sourceLabels": [
+          "DART 일정",
+          "환불일 01.26",
+          "뉴스 검색",
+          "주관사 확인"
+        ],
+        "competition": null,
+        "generatedBy": "local-rules",
+        "model": null
+      },
+      "updatedAt": "2026-12-24T02:58:42.524Z"
     }
   ]
 }

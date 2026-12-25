@@ -1,18 +1,18 @@
 {
   "metadata": {
-    "updatedAt": "2026-12-24T02:58:03.733Z",
+    "updatedAt": "2026-12-25T02:21:09.952Z",
     "source": "OpenDART",
     "basis": "증권신고서 주요정보 - 지분증권(estkRs), 공시검색(list), 공시원문(document.xml)",
     "dateRange": {
-      "bgnDe": "20260627",
-      "endDe": "20261224"
+      "bgnDe": "20260628",
+      "endDe": "20261225"
     },
     "lookbackDays": 180,
     "lookaheadDays": 120,
-    "totalFilings": 12742,
-    "totalCompanies": 354,
+    "totalFilings": 12866,
+    "totalCompanies": 356,
     "totalItems": 11,
-    "referenceDate": "2026-12-24",
+    "referenceDate": "2026-12-25",
     "status": "ready",
     "candidateItems": 61,
     "futureCandidateItems": 9,
@@ -21,7 +21,7 @@
       "청약 예정": 9
     },
     "documentDetailItems": 59,
-    "warning": "64개 항목의 상세 조회 또는 원문 추출에 실패했습니다. Actions 로그에서 확인하세요."
+    "warning": "62개 항목의 상세 조회 또는 원문 추출에 실패했습니다. Actions 로그에서 확인하세요."
   },
   "items": [
     {
@@ -392,8 +392,8 @@
       "corpCode": "01182790",
       "corpClass": "E",
       "stockCode": "",
-      "receiptNo": "20261207000209",
-      "receiptDate": "2026-12-07",
+      "receiptNo": "20261224000178",
+      "receiptDate": "2026-12-24",
       "reportName": "[기재정정]증권신고서(지분증권)",
       "securityType": "보통주",
       "offeringMethod": "일반공모",
@@ -415,16 +415,16 @@
         "유진증권",
         "BNK투자증권"
       ],
-      "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207000209",
+      "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000178",
       "mainMatterReceiptNo": "",
       "mainMatterUrl": "",
       "status": "청약 예정",
       "refundDate": "",
-      "listingDate": "",
-      "demandForecastStart": "2026-12-08",
-      "demandForecastEnd": "2026-12-14",
+      "listingDate": "2027-02-03",
+      "demandForecastStart": "2027-01-14",
+      "demandForecastEnd": "2027-01-14",
       "refundDateSource": "",
-      "listingDateSource": "",
+      "listingDateSource": "dart-document",
       "subscriptionCompetitionRate": "",
       "demandForecastCompetitionRate": "",
       "detailSource": "document",

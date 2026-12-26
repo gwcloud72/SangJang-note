@@ -1,11 +1,55 @@
 {
   "metadata": {
     "source": "search-api",
-    "updatedAt": "2026-12-25T02:21:15.681Z",
+    "updatedAt": "2026-12-26T02:10:54.222Z",
     "notice": "최신 IPO 관련 뉴스입니다.",
     "queryCount": 11
   },
   "items": [
+    {
+      "id": "bf0acc2aa3ab04c1",
+      "keyword": "피지티",
+      "companyName": "피지티",
+      "title": "연말 상장 시장 숨고르기…내년 공모시장 반등 기대 [주간 IPO]",
+      "description": "상장에 도전하면서 공모시장이 다시 활기를 찾을지 주목된다. 26일 금융투자업계에 따르면 다음 주(12월... 당초 이달 29일 코스닥 상장을 추진했던 피지티가 공모 일정을 내년으로 미루면서 올해 IPO 시장은 24일...",
+      "link": "https://www.etoday.co.kr/news/view/2665147",
+      "originallink": "https://www.etoday.co.kr/news/view/2665147",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-26T00:02:00.000Z"
+    },
+    {
+      "id": "76df6454e9d3cda8",
+      "keyword": "비앤비코리아",
+      "companyName": "비앤비코리아",
+      "title": "고객 쟁탈전부터 M&A까지…K-뷰티 성장에 제조사 몸값도 '껑충' [뷰티풀...",
+      "description": "화장품 제조업자개발생산(ODM) 업체 비앤비코리아는 코스닥 상장을 위한 공모 절차에 돌입했으며 마스크팩... 생산시설 투자 재원을 확보하기 위해 기업공개(IPO)에 나서는 업체가 있는 반면 기업가치 상승을 계기로...",
+      "link": "https://n.news.naver.com/mnews/article/123/0002396949?sid=101",
+      "originallink": "http://www.joseilbo.com/news/news_read.php?uid=582622&class=17&grp=",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-25T23:01:00.000Z"
+    },
+    {
+      "id": "d4a9b1f365ec2a37",
+      "keyword": "엔키화이트햇",
+      "companyName": "엔키화이트햇",
+      "title": "한 달만에 달라진 새내기株… 12월 상장 6곳 모두 공모가 ‘상회’",
+      "description": "코스닥 거래대금 반등하자 공모주 ‘온기’ ‘옥석 가리기’ 장세 이어질 것 내년 대형 IPO 재개에 투심... 3%, 엔키화이트햇 486.1% 등이다. 이날 상장한 제논도 공모가 대비 185% 넘게 상승했다. 11월에 증시에 입성한...",
+      "link": "https://n.news.naver.com/mnews/article/366/0001214057?sid=101",
+      "originallink": "https://biz.chosun.com/stock/stock_general/2026/12/26/ZZLUONJD7REJ5JC7WG7JRDY3LY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-25T21:01:00.000Z"
+    },
+    {
+      "id": "9411b785ecc707f1",
+      "keyword": "피지티",
+      "companyName": "피지티",
+      "title": "공모액 44% 줄어든 IPO 시장···새해 첫 주부터 재도전",
+      "description": "당초 이달 29일 상장을 추진했던 피지티는 수요예측 부진에 희망 공모가를 낮추고 내년 1월 수요예측을 다시 진행하기로 했다. 지난 24일 제논의 코스닥 입성을 끝으로 올해 IPO 일정은 모두 마무리됐다. 내년 첫...",
+      "link": "https://www.newsway.co.kr/news/view?ud=2026122521331398067",
+      "originallink": "https://www.newsway.co.kr/news/view?ud=2026122521331398067",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-25T12:36:00.000Z"
+    },
     {
       "id": "cfac1b6e8553f44a",
       "keyword": "범한메카텍",
@@ -85,8 +129,8 @@
     },
     {
       "id": "d431792a887ae826",
-      "keyword": "피지티",
-      "companyName": "피지티",
+      "keyword": "범한메카텍",
+      "companyName": "범한메카텍",
       "title": "올해 IPO 시장 공모 규모 44% 감소…코스피 신규 상장 1곳 그쳐",
       "description": "2026년 연기 물량인 태석광학, 이나인페이, 범한메카텍, 피지티 등이 내년 1월을 전후해 상장을 다시 추진할 것으로 예상된다. 공모나 심사를 철회한 기업들의 재추진 가능성도 거론된다. 대형 IPO 후보군도...",
       "link": "https://www.cnbizm.com/news/articleView.html?idxno=326004",
@@ -96,10 +140,10 @@
     },
     {
       "id": "8f4a408119a7a4f4",
-      "keyword": "피지티",
-      "companyName": "피지티",
+      "keyword": "이나인페이",
+      "companyName": "이나인페이",
       "title": "코스피 신규 상장 1곳 그쳐…올해 IPO 공모액 2조원 감소",
-      "description": "올해 국내 기업공개(IPO) 공모액이 지난해보다 2조원 넘게 줄었다. 코스피 신규 상장사가 지난해 7곳에서... 내년 1월 공모에 재도전할 기업으로는 태석광학과 이나인페이, 범한메카텍, 피지티 등을 꼽았다....",
+      "description": "코스피 상장이 이어지면 공모 규모가 반등할 것으로 전망했다. 내년 1월 공모에 재도전할 기업으로는 태석광학과 이나인페이, 범한메카텍, 피지티 등을 꼽았다. 코스피에서는 소노인터내셔널이 상장예비심사를...",
       "link": "https://www.newspim.com/news/view/20261224000463",
       "originallink": "https://www.newspim.com/news/view/20261224000463",
       "provider": "뉴스 검색",
@@ -117,39 +161,6 @@
       "publishedAt": "2026-12-24T01:20:00.000Z"
     },
     {
-      "id": "9b7861721d4a0549",
-      "keyword": "이나인페이",
-      "companyName": "이나인페이",
-      "title": "[이나인페이 IPO 재점검] ③상장 주관사는 뭐했나",
-      "description": "뷰어스 문재혁 기­자 mjh1994@viewers.co.kr 이나인페이 기업공개(IPO) 대표주관사인 한국투자증권의 공모가... 다만 희망 공모가와 공모 구조는 그대로 뒀다. 이나인페이의 상장 과정에서 풀어야 할 과제들을 살펴봤다....",
-      "link": "https://theviewers.co.kr/View.aspx?No=4368519",
-      "originallink": "https://theviewers.co.kr/View.aspx?No=4368519",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-23T22:02:00.000Z"
-    },
-    {
-      "id": "d2f76bc7221ed8b9",
-      "keyword": "이나인페이",
-      "companyName": "이나인페이",
-      "title": "[이나인페이 IPO 재점검] ④이사회도 공모자금도 '보안은 뒷전'",
-      "description": "회사는 일단 증권신고서를 정정하고 공모 일정을 한 달가량 미뤘다. 다만 희망 공모가와 공모 구조는 그대로 뒀다. 이나인페이의 상장 과정에서 풀어야 할 과제들을 살펴봤다. -편집자주",
-      "link": "https://theviewers.co.kr/View.aspx?No=4370303",
-      "originallink": "https://theviewers.co.kr/View.aspx?No=4370303",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-23T22:02:00.000Z"
-    },
-    {
-      "id": "5902577cf126f84c",
-      "keyword": "엔키화이트햇",
-      "companyName": "엔키화이트햇",
-      "title": "100만원 넣었더니 483만원 됐다…3개월 새 383% 뛴 종목",
-      "description": "올해 기업공개(IPO) 시장에서 공모가 대비 가장 높은 주가 상승률을 기록한 종목 역시 보안주다. 지난 11일 상장한 엔키화이트햇은 전날 4.79%(3,900원) 상승한 8만5,400원에 장을 마쳤다. 공모가(1만6,500원)보다 417.58% 높은...",
-      "link": "https://n.news.naver.com/mnews/article/215/0001277311?sid=101",
-      "originallink": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612230164&t=NN",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-23T11:37:00.000Z"
-    },
-    {
       "id": "32531da400c91d94",
       "keyword": "바이다",
       "companyName": "바이다",
@@ -159,17 +170,6 @@
       "originallink": "https://www.newstopkorea.com/ko-kr/articles/49896",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-23T01:02:00.000Z"
-    },
-    {
-      "id": "9efb14ca8ed3d169",
-      "keyword": "제이앤티지",
-      "companyName": "제이앤티지",
-      "title": "공모가 낮춰 상장해도 '휘청'…새내기주 '급등락' 롤러코스터",
-      "description": "몸값 낮추거나 상장 접거나…내년 재도전 주목 올해 기업공개(IPO) 시장의 공모주 수익률은 전반적으로... 몸값을 낮추는 대신 아예 상장을 접은 기업도 잇따랐다. 지난달에는 에스에프씨, 제이앤티지, 씨앤엠...",
-      "link": "https://n.news.naver.com/mnews/article/648/0000053735?sid=101",
-      "originallink": "https://news.bizwatch.co.kr/article/market/2026/12/22/0029",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-23T00:55:00.000Z"
     },
     {
       "id": "266acf41bf945fb7",
@@ -227,28 +227,6 @@
       "publishedAt": "2026-12-20T22:04:00.000Z"
     },
     {
-      "id": "88ad25e08e4ab7d3",
-      "keyword": "씨아이에스케미칼",
-      "companyName": "씨아이에스케미칼",
-      "title": "재수생·대어 한꺼번에 몰리나…IPO 1분기 ‘병목’ 경고등",
-      "description": "태석광학과 씨아이에스케미칼은 이달로 잡았던 공모 일정을 내년 1월로 미뤘다. 철회 공시에 적힌 사유는... IPO 업계 관계자는 “6개월 안에 상장하는 부분은 유효하기 때문에 내년 초에 갈 수 있는 회사는 갈 것”...",
-      "link": "https://www.metroseoul.co.kr/article/20261210500768",
-      "originallink": "https://www.metroseoul.co.kr/article/20261210500768",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-20T06:44:00.000Z"
-    },
-    {
-      "id": "3447fa79da478dba",
-      "keyword": "씨아이에스케미칼",
-      "companyName": "씨아이에스케미칼",
-      "title": "[N2 포커스] 줄줄이 멈춰 선 IPO, 내년 기약…상장 문턱 더 높아지나",
-      "description": "피지티, 씨아이에스케미칼 등 3곳이 기존 희망 공모가를 하향 조정했다. 이들 3개 기업의 공모 예정금액은... 흥국증권은 이달 초 발표한 IPO 시장 전망 보고서에서 내년 신규 상장 기업 수와 공모 규모를 각각 80곳과...",
-      "link": "https://www.news2day.co.kr/article/20261218500299",
-      "originallink": "https://www.news2day.co.kr/article/20261218500299",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-19T19:30:00.000Z"
-    },
-    {
       "id": "3993b071583d3d0d",
       "keyword": "비앤비코리아",
       "companyName": "비앤비코리아",
@@ -291,17 +269,6 @@
       "originallink": "https://www.news1.kr/finance/general-stock/6269238",
       "provider": "뉴스 검색",
       "publishedAt": "2026-08-25T21:00:00.000Z"
-    },
-    {
-      "id": "f58042be2e0e3b27",
-      "keyword": "비앤비코리아",
-      "companyName": "비앤비코리아",
-      "title": "[Who Is ?] 반성연 달바글로벌 대표이사",
-      "description": "개인투자자와 외국인 투자자들이 각각 11만 주, 9만 주 이상 순매수하며 시장에 풀린 물량을 받아냈다. 달바글로벌은 앞서 2025년 5월2일 IPO(기업공개)를 통해 유가증권시장 상장 후 주가는 공모가인 6만6300원에서...",
-      "link": "https://www.businesspost.co.kr/BP?command=article_view&num=443606",
-      "originallink": "https://www.businesspost.co.kr/BP?command=article_view&num=443606",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-08-09T22:00:00.000Z"
     },
     {
       "id": "bdda432a7dc1dfd2",

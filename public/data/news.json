@@ -1,11 +1,22 @@
 {
   "metadata": {
     "source": "search-api",
-    "updatedAt": "2026-12-26T02:10:54.222Z",
+    "updatedAt": "2026-12-27T01:21:52.841Z",
     "notice": "최신 IPO 관련 뉴스입니다.",
     "queryCount": 11
   },
   "items": [
+    {
+      "id": "b7c291c544a3f447",
+      "keyword": "피지티",
+      "companyName": "피지티",
+      "title": "[2026 증시 결산] ④ 9천피 찍고도 IPO '꽁꽁'…코스피 상장 1곳 그쳐",
+      "description": "7조원대 공모시장 전망\" (서울=연합뉴스) 정회인 기자 = 올해 국내 기업공개(IPO) 시장은 상반기 코스피가... 범한메카텍, 피지티 등이 상장에 재도전할 것으로 보인다. 공모나 상장예비심사를 철회한 기업들도 시장...",
+      "link": "https://n.news.naver.com/mnews/article/001/0016521281?sid=101",
+      "originallink": "https://www.yna.co.kr/view/AKR20261225032900008?input=1195m",
+      "provider": "뉴스 검색",
+      "publishedAt": "2026-12-26T22:02:00.000Z"
+    },
     {
       "id": "bf0acc2aa3ab04c1",
       "keyword": "피지티",
@@ -118,8 +129,8 @@
     },
     {
       "id": "ff29b8641f526a3c",
-      "keyword": "피지티",
-      "companyName": "피지티",
+      "keyword": "범한메카텍",
+      "companyName": "범한메카텍",
       "title": "[2026 IPO 결산] 코스피 상장 '단 1건' 한파 속 상·하반기 '양극화'…내...",
       "description": "내년 IPO 시장은 올해 이월된 물량과 코스피 대형주들의 등판에 힘입어 상장 건수와 공모 규모 모두 반등할 것이라는 전망이 나온다. 당장 내년 1월 태석광학, 이나인페이, 범한메카텍, 피지티 등 올해 일정을...",
       "link": "http://www.newsprime.co.kr/news/article.html?no=760693",
@@ -129,36 +140,14 @@
     },
     {
       "id": "d431792a887ae826",
-      "keyword": "범한메카텍",
-      "companyName": "범한메카텍",
+      "keyword": "이나인페이",
+      "companyName": "이나인페이",
       "title": "올해 IPO 시장 공모 규모 44% 감소…코스피 신규 상장 1곳 그쳐",
       "description": "2026년 연기 물량인 태석광학, 이나인페이, 범한메카텍, 피지티 등이 내년 1월을 전후해 상장을 다시 추진할 것으로 예상된다. 공모나 심사를 철회한 기업들의 재추진 가능성도 거론된다. 대형 IPO 후보군도...",
       "link": "https://www.cnbizm.com/news/articleView.html?idxno=326004",
       "originallink": "https://www.cnbizm.com/news/articleView.html?idxno=326004",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-24T02:24:00.000Z"
-    },
-    {
-      "id": "8f4a408119a7a4f4",
-      "keyword": "이나인페이",
-      "companyName": "이나인페이",
-      "title": "코스피 신규 상장 1곳 그쳐…올해 IPO 공모액 2조원 감소",
-      "description": "코스피 상장이 이어지면 공모 규모가 반등할 것으로 전망했다. 내년 1월 공모에 재도전할 기업으로는 태석광학과 이나인페이, 범한메카텍, 피지티 등을 꼽았다. 코스피에서는 소노인터내셔널이 상장예비심사를...",
-      "link": "https://www.newspim.com/news/view/20261224000463",
-      "originallink": "https://www.newspim.com/news/view/20261224000463",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-24T02:11:00.000Z"
-    },
-    {
-      "id": "3f68b387bedf1a8f",
-      "keyword": "엔키화이트햇",
-      "companyName": "엔키화이트햇",
-      "title": "[N2 증시 풍향계] 자동차·보안·지주사 테마 강세…올해 마지막 IPO 제논...",
-      "description": "엔키화이트햇(12.51%)과 인스피언(10.54%), 지니언스(6.23%), 파수AI(4.88%), 모니터랩(3.10%), 파이오링크(2.59... 총 공모금액은 140억8000만원이다. 제논은 상장을 계기로 AI 에이전트 사업 확장에도 속도를 낸다. 회사는 전일...",
-      "link": "https://www.news2day.co.kr/article/20261224500102",
-      "originallink": "https://www.news2day.co.kr/article/20261224500102",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-24T01:20:00.000Z"
     },
     {
       "id": "32531da400c91d94",
@@ -181,17 +170,6 @@
       "originallink": "https://new.dailypharm.com/user/news/346014?REFERER=NP",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-22T21:02:00.000Z"
-    },
-    {
-      "id": "50e88b5e111321f8",
-      "keyword": "마더스제약",
-      "companyName": "마더스제약",
-      "title": "연말 IPO 줄철회에 FI 회수 '빨간불'…5175억 불발",
-      "description": "(295억원) △마더스제약(264억원) △에이엔에이치스트럭쳐(235억원)다. 높아진 주가 변동성과 올해 공모주... 올해 공모를 거쳐 코스피에 상장한 기업은 지난 3월 케이뱅크 1곳으로 2000년 이후 가장 적다. IPO 대어로...",
-      "link": "https://n.news.naver.com/mnews/article/008/0005458864?sid=101",
-      "originallink": "https://www.mt.co.kr/stock/2026/12/23/2026122213264684359",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-22T06:19:00.000Z"
     },
     {
       "id": "ee3024d862a6885c",

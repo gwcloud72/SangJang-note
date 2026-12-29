@@ -1,18 +1,18 @@
 {
   "metadata": {
-    "updatedAt": "2026-12-28T02:02:58.804Z",
+    "updatedAt": "2026-12-29T04:50:38.268Z",
     "source": "OpenDART",
     "basis": "증권신고서 주요정보 - 지분증권(estkRs), 공시검색(list), 공시원문(document.xml)",
     "dateRange": {
-      "bgnDe": "20260701",
-      "endDe": "20261228"
+      "bgnDe": "20260702",
+      "endDe": "20261229"
     },
     "lookbackDays": 180,
     "lookaheadDays": 120,
-    "totalFilings": 12688,
-    "totalCompanies": 352,
+    "totalFilings": 12681,
+    "totalCompanies": 350,
     "totalItems": 11,
-    "referenceDate": "2026-12-28",
+    "referenceDate": "2026-12-29",
     "status": "ready",
     "candidateItems": 61,
     "futureCandidateItems": 9,
@@ -392,8 +392,8 @@
       "corpCode": "01182790",
       "corpClass": "E",
       "stockCode": "",
-      "receiptNo": "20261224000178",
-      "receiptDate": "2026-12-24",
+      "receiptNo": "20261228000244",
+      "receiptDate": "2026-12-28",
       "reportName": "[기재정정]증권신고서(지분증권)",
       "securityType": "보통주",
       "offeringMethod": "일반공모",
@@ -415,7 +415,7 @@
         "유진증권",
         "BNK투자증권"
       ],
-      "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261224000178",
+      "dartUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261228000244",
       "mainMatterReceiptNo": "",
       "mainMatterUrl": "",
       "status": "청약 예정",

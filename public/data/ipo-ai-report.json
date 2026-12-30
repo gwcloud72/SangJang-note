@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-29T04:50:45.458Z",
+    "generatedAt": "2026-12-30T03:05:18.288Z",
     "source": "local-rules",
     "model": null,
     "scope": "upcoming-45-days",
-    "referenceDate": "2026-12-29"
+    "referenceDate": "2026-12-30"
   },
   "lines": [
     "기준일 이후 가까운 일정은 청약 9건, 환불 3건, 상장 1건입니다.",

@@ -1,11 +1,66 @@
 {
   "metadata": {
     "source": "search-api",
-    "updatedAt": "2027-01-01T03:10:51.148Z",
+    "updatedAt": "2027-01-02T02:34:35.147Z",
     "notice": "최신 IPO 관련 뉴스입니다.",
     "queryCount": 12
   },
   "items": [
+    {
+      "id": "54e5f74d1fadf60b",
+      "keyword": "이나인페이",
+      "companyName": "이나인페이",
+      "title": "새해 첫 주 IPO시장, 제이앤티지 등 3개사 기관 수요예측",
+      "description": "새해 첫 주(4∼8일) 기업공개(IPO) 시장에서는 제이앤티지와 태석광학, 이나인페이 등 3개 기업이 기관투자자 대상 수요예측에 나섭니다. 지난해 공모 일정을 미룬 기업들이 해를 넘겨 잇따라 상장 절차를 재개하는...",
+      "link": "https://n.news.naver.com/mnews/article/374/0000552515?sid=101",
+      "originallink": "https://biz.sbs.co.kr/article_hub/20000356292?division=NAVER",
+      "provider": "뉴스 검색",
+      "publishedAt": "2027-01-02T01:56:00.000Z"
+    },
+    {
+      "id": "63ca7a7ad0187d35",
+      "keyword": "이나인페이",
+      "companyName": "이나인페이",
+      "title": "[IPO챗] 새해 첫 주 제이앤티지 등 3개사 기관 수요예측",
+      "description": "지난해 공모 일정 미룬 기업들, 새해 잇단 상장 재도전 새해 첫 주(4∼8일) 기업공개(IPO) 시장에서는 제이앤티지와 태석광학, 이나인페이 등 3개 기업이 기관투자자 대상 수요예측에 나선다. 지난해 공모 일정을 미룬...",
+      "link": "https://n.news.naver.com/mnews/article/001/0016532018?sid=101",
+      "originallink": "https://www.yna.co.kr/view/AKR20261231144300008?input=1195m",
+      "provider": "뉴스 검색",
+      "publishedAt": "2027-01-02T00:00:00.000Z"
+    },
+    {
+      "id": "f2af981dcb12728c",
+      "keyword": "이나인페이",
+      "companyName": "이나인페이",
+      "title": "[주간 IPO] 새해 첫 주 스팩 합병 상장 2곳⋯제이앤티지 등 3곳 수요예측",
+      "description": "수요예측⋯태석광학ㆍ이나인페이도 잇따라 다음 주 기업공개(IPO) 시장에서는 진단검사 기업 셀트릭스와... 2일 금융감독원 전자공시시스템에 따르면 셀트릭스는 6일 코스닥에 상장할 예정이다. 셀트릭스는 지난달...",
+      "link": "https://www.etoday.co.kr/news/view/2667227",
+      "originallink": "https://www.etoday.co.kr/news/view/2667227",
+      "provider": "뉴스 검색",
+      "publishedAt": "2027-01-02T00:00:00.000Z"
+    },
+    {
+      "id": "62d2d79c83078269",
+      "keyword": "피지티",
+      "companyName": "피지티",
+      "title": "1월 청약 공모주 7곳, 5350억 모은다 … 2133억은 회사 아닌 '최대주주 측...",
+      "description": "다만 구주매출을 하는 5곳의 최대주주는 남은 주식을 상장 후 2년6개월간 의무보유한다. 물량 전부가 신주인 곳은 씨아이에스케미칼(200억원)과 피지티(210억원)다. 두 곳을 합쳐도 410억원으로 전체 공모액의 7.7%다....",
+      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150038.html",
+      "originallink": "https://biz.newdaily.co.kr/site/data/html/2026/12/31/2026123150038.html",
+      "provider": "뉴스 검색",
+      "publishedAt": "2027-01-02T00:00:00.000Z"
+    },
+    {
+      "id": "ca0ad3041fd70872",
+      "keyword": "이나인페이",
+      "companyName": "이나인페이",
+      "title": "막 오른 2027년 공모 시장⋯제이앤티지·태석광학·이나인페이 수요예측...",
+      "description": "올해 기업공개(IPO) 시장은 지난해 공모를 철회하거나 연기했던 기업들의 상장 재도전으로 문을 연다. 다음 주(1월4~8일) 몸값을 기존보다 낮춘 제이앤티지를 비롯해 태석광학·이나인페이가 기관투자자 대상...",
+      "link": "https://n.news.naver.com/mnews/article/031/0001088844?sid=101",
+      "originallink": "http://www.inews24.com/view/9994063",
+      "provider": "뉴스 검색",
+      "publishedAt": "2027-01-01T21:00:00.000Z"
+    },
     {
       "id": "ea927224382377fb",
       "keyword": "피지티",
@@ -16,17 +71,6 @@
       "originallink": "https://www.wikitree.co.kr/articles/1187337",
       "provider": "뉴스 검색",
       "publishedAt": "2027-01-01T00:44:00.000Z"
-    },
-    {
-      "id": "b3f6e779e173e019",
-      "keyword": "제이앤티지",
-      "companyName": "제이앤티지",
-      "title": "12년만에 최저치 기록한 IPO…무신사 등 대어들 증시 입성 준비",
-      "description": "메가존클라우드와 업스테이지, 리벨리온 등 인공지능(AI) 관련 기업들의 증시 입성 여부도 올해 IPO 시장의 관심사다. 흥국증권은 올해 신규 상장 기업이 코스피 9곳, 코스닥 71곳 등 총 80곳에 달하고 연간 공모 규모는...",
-      "link": "https://www.m-i.kr/news/articleView.html?idxno=2036876",
-      "originallink": "https://www.m-i.kr/news/articleView.html?idxno=2036876",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-31T01:00:00.000Z"
     },
     {
       "id": "8281c46b4f420945",
@@ -73,28 +117,6 @@
       "publishedAt": "2026-12-30T21:30:00.000Z"
     },
     {
-      "id": "352ca52bbbff22c9",
-      "keyword": "태석광학",
-      "companyName": "태석광학",
-      "title": "새해 IPO 나서는 패션 기업들…온라인 '신흥' 줄줄이 상장 예고",
-      "description": "하이라이트브랜즈, 태석광학 등 상장 준비 돌입 내년 패션 기업들의 기업공개(IPO)가 잇따를 전망이다. 올해... 무신사, 하이라이트브랜즈, 태석광학, 메디쿼터스 등이 증시 입성이 예상된다. 가장 먼저 공모에 나서는...",
-      "link": "http://www.apparelnews.co.kr/news/news_view/?idx=229947",
-      "originallink": "http://www.apparelnews.co.kr/news/news_view/?idx=229947",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-30T13:02:00.000Z"
-    },
-    {
-      "id": "00b13fe79a7d7d84",
-      "keyword": "이나인페이",
-      "companyName": "이나인페이",
-      "title": "[이나인페이 IPO] 국내 송금 막히면 영업익 '5분의 1' 증발 위험",
-      "description": "코스닥 상장을 앞둔 이나인페이의 미등록 영업 논란이 수익성의 주요 변수로 떠올랐다. 영업이익의 5분의... 희망 공모가는 올해 3분기까지 최근 1년간의 순이익을 토대로 산정됐으며, 국내 송금 사업에서 발생한...",
-      "link": "https://www.topdaily.kr/articles/113698",
-      "originallink": "https://www.topdaily.kr/articles/113698",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-30T05:08:00.000Z"
-    },
-    {
       "id": "d6e5072c320000bc",
       "keyword": "엔키화이트햇",
       "companyName": "엔키화이트햇",
@@ -104,17 +126,6 @@
       "originallink": "https://www.kjdaily.com/article.php?aid=1798603041696741276",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-30T04:00:00.000Z"
-    },
-    {
-      "id": "031124028f5b34b6",
-      "keyword": "태석광학",
-      "companyName": "태석광학",
-      "title": "[2026 IPO 리그테이블] 대신증권, 빙하기에 강했다",
-      "description": "올해 기업공개(IPO) 대표주관 순위는 톱5 바로 아래지만, 사실상 유일한 빅딜이었던 케이뱅크를 빼면 상위... 기업 태석광학(공모 434억~501억원)도 1월 수요예측을 앞뒀다. 세 건이 계획대로 상장하면 같은 가정 아래...",
-      "link": "https://www.the-stock.kr/news/articleView.html?idxno=34201",
-      "originallink": "https://www.the-stock.kr/news/articleView.html?idxno=34201",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-30T02:20:00.000Z"
     },
     {
       "id": "a53caf332acd4d3d",
@@ -129,10 +140,10 @@
     },
     {
       "id": "2e0198734daee4d5",
-      "keyword": "제이앤티지",
-      "companyName": "제이앤티지",
+      "keyword": "마더스제약",
+      "companyName": "마더스제약",
       "title": "[2026 IPO 리그테이블] 빅딜 가뭄에 뒤집힌 판도…삼성증권 왕좌에",
-      "description": "전반적으로 공모 시장이 위축된 가운데 삼성증권이 IPO 대표주관 실적 1위 영예를 안았다. 8개 기업 상장을... 연말 철회신고서를 제출한 제이앤티지도 몸값을 낮춰 1월 다시 수요예측에 나선다. 지휘봉은 지난달...",
+      "description": "신규 상장이 없었다. 미래에셋증권과 반대로 뒷심이 부족했다. 연말에는 ANH스트럭쳐와 케이티이, 마더스제약(공동대표 KB증권)이 잇달아 공모를 철회하며 만회 기회마저 놓쳤다. 수요예측을 마친 뒤 공모를 접은 9곳...",
       "link": "https://www.the-stock.kr/news/articleView.html?idxno=34211",
       "originallink": "https://www.the-stock.kr/news/articleView.html?idxno=34211",
       "provider": "뉴스 검색",
@@ -162,25 +173,14 @@
     },
     {
       "id": "dbae5daa8a997ccd",
-      "keyword": "피지티",
-      "companyName": "피지티",
+      "keyword": "범한메카텍",
+      "companyName": "범한메카텍",
       "title": "[마켓H] 공모주 찬바람…상장 미루고 몸값 낮추는 기업들",
       "description": "내년 초 IPO 시장은 올해 공모 과정에서 어려움을 겪었던 기업들의 재도전 무대가 될 전망이다. 피지티와 범한메카텍을 비롯해 상장 일정을 미룬 기업들이 조정된 공모 조건으로 기관투자자들의 평가를 다시 받게 된다....",
       "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899339",
       "originallink": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899339",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-29T06:06:00.000Z"
-    },
-    {
-      "id": "be19cc3392bf328b",
-      "keyword": "범한메카텍",
-      "companyName": "범한메카텍",
-      "title": "[범한메카텍 IPO] 주주 보호 약속 무색…신고서 신뢰도 '흔들'",
-      "description": "상장 이후 일반주주 보호와 경영 투명성 강화를 약속했지만 정작 공모 단계에서부터 정보 공개의 적시성과... 무엇보다도 범한메카텍은 상장예비심사 과정에서 내부거래 통제 강화를 주요 투자자 보호 방안으로 제시한...",
-      "link": "https://www.the-stock.kr/news/articleView.html?idxno=34195",
-      "originallink": "https://www.the-stock.kr/news/articleView.html?idxno=34195",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-29T04:00:00.000Z"
     },
     {
       "id": "b96b463ce968f585",
@@ -227,17 +227,6 @@
       "publishedAt": "2026-12-28T07:50:00.000Z"
     },
     {
-      "id": "eb2ac4609c36c392",
-      "keyword": "씨아이에스케미칼",
-      "companyName": "씨아이에스케미칼",
-      "title": "케이기술투자, 1000억 블라인드펀드 추진…운용자산 1조원 목표",
-      "description": "코스닥시장에 상장했다.초기 투자기업인 이차전지 핵심광물 재활용 업체 씨아이에스케미칼도 한국거래소의 승인을 받아 내년 1월 공모에 나설 예정이다. 인공지능(AI) 기반 보안과 방산, 반도체 장비 분야...",
-      "link": "https://news.mtn.co.kr/article/2026122811461686758",
-      "originallink": "https://news.mtn.co.kr/article/2026122811461686758",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-28T04:48:00.000Z"
-    },
-    {
       "id": "d278181c1649b358",
       "keyword": "마더스제약",
       "companyName": "마더스제약",
@@ -280,17 +269,6 @@
       "originallink": "https://www.the-stock.kr/news/articleView.html?idxno=34154",
       "provider": "뉴스 검색",
       "publishedAt": "2026-12-22T02:14:00.000Z"
-    },
-    {
-      "id": "3993b071583d3d0d",
-      "keyword": "비앤비코리아",
-      "companyName": "비앤비코리아",
-      "title": "[똑똑한소비] CJ올리브영, 아모레퍼시픽, 센녹, 비앤비코리아, 대봉엘에...",
-      "description": "◇ 비앤비코리아, 코스닥 상장예비심사 승인···IPO 본격화 화장품 제조자개발생산(ODM) 전문기업... 이달에는 '컴플라이언스 문화개선 아이디어 공모전'을 개최했다. 체감형 CP 미션, 인사 이벤트 연동 준법 체크포인트...",
-      "link": "https://www.ekn.kr/web/view.php?key=20261218024535212",
-      "originallink": "https://www.ekn.kr/web/view.php?key=20261218024535212",
-      "provider": "뉴스 검색",
-      "publishedAt": "2026-12-18T04:00:00.000Z"
     },
     {
       "id": "d2d9c18bce6f0c2d",
